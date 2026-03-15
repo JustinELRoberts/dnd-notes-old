@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-race
+publish: true
+aliases: Kobold
+created: 2026-03-09T12:15:33.805-04:00
+modified: 2026-03-09T12:15:33.805-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/race/kobold
-aliases:
-- "Kobold"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/race/kobold
+cssclasses: json5e-race
 ---
+
 # Kobold
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 25*  
 ![](Mechanics/CLI/races/img/kobold.webp#right)

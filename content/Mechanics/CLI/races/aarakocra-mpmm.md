@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-race
+publish: true
+aliases: Aarakocra
+created: 2026-03-09T12:15:34.018-04:00
+modified: 2026-03-09T12:15:34.018-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/race/aarakocra
-aliases:
-- "Aarakocra"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/race/aarakocra
+cssclasses: json5e-race
 ---
+
 # Aarakocra
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 5*  
 ![](Mechanics/CLI/races/img/aarakocra.webp#right)

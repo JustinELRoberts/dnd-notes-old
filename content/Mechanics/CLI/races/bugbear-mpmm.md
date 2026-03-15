@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-race
+publish: true
+aliases: Bugbear
+created: 2026-03-09T12:15:33.788-04:00
+modified: 2026-03-09T12:15:33.788-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/race/bugbear
-aliases:
-- "Bugbear"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/race/bugbear
+cssclasses: json5e-race
 ---
+
 # Bugbear
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 8*  
 ![](Mechanics/CLI/races/img/bugbear.webp#right)

@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-race
+publish: true
+aliases: Kalashtar
+created: 2026-03-09T12:15:34.029-04:00
+modified: 2026-03-09T12:15:34.029-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-- ttrpg-cli/race/kalashtar
-aliases:
-- "Kalashtar"
+  - ttrpg-cli/compendium/src/5e/efa
+  - ttrpg-cli/race/kalashtar
+cssclasses: json5e-race
 ---
+
 # Kalashtar
 *Source: Eberron: Forge of the Artificer p. 35*  
 ![](Mechanics/CLI/races/img/kalashtar.webp#right)

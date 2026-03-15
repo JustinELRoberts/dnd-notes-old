@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-race
+publish: true
+aliases: Harengon
+created: 2026-03-09T12:15:33.872-04:00
+modified: 2026-03-09T12:15:33.872-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/race/harengon
-aliases:
-- "Harengon"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/race/harengon
+cssclasses: json5e-race
 ---
+
 # Harengon
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 22*  
 ![](Mechanics/CLI/races/img/harengon.webp#right)

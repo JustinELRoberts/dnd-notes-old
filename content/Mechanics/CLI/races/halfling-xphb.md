@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-race
+publish: true
+aliases: Halfling
+created: 2026-03-09T12:15:34.117-04:00
+modified: 2026-03-09T12:15:34.117-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/race/halfling
-aliases:
-- "Halfling"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/race/halfling
+cssclasses: json5e-race
 ---
+
 # Halfling
 *Source: Player's Handbook (2024) p. 193. Available in the Free Rules (2024)*  
 ![](Mechanics/CLI/races/img/halfling.webp#right)

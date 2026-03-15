@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-reward
+publish: true
+aliases: Boon of Luck
+created: 2026-03-09T12:15:33.844-04:00
+modified: 2026-03-09T12:15:33.844-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/reward/boon
-aliases:
-- "Boon of Luck"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/reward/boon
+cssclasses: json5e-reward
 ---
+
 # Boon of Luck
 
 

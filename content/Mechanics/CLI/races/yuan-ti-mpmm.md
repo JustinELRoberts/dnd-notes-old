@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-race
+publish: true
+aliases: Yuan-Ti
+created: 2026-03-09T12:15:34.121-04:00
+modified: 2026-03-09T12:15:34.121-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/race/yuan-ti
-aliases:
-- "Yuan-Ti"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/race/yuan-ti
+cssclasses: json5e-race
 ---
+
 # Yuan-Ti
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 36*  
 ![](Mechanics/CLI/races/img/yuan-ti.webp#right)

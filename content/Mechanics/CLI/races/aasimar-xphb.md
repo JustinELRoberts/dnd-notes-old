@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-race
+publish: true
+aliases: Aasimar
+created: 2026-03-09T12:15:33.976-04:00
+modified: 2026-03-09T12:15:33.976-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/race/aasimar
-aliases:
-- "Aasimar"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/race/aasimar
+cssclasses: json5e-race
 ---
+
 # Aasimar
 *Source: Player's Handbook (2024) p. 186*  
 ![](Mechanics/CLI/races/img/aasimar.webp#right)

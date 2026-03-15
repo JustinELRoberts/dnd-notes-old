@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-reward
+publish: true
+aliases: Charm of Heroism
+created: 2026-03-09T12:15:33.878-04:00
+modified: 2026-03-09T12:15:33.878-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/reward/charm
-aliases:
-- "Charm of Heroism"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/reward/charm
+cssclasses: json5e-reward
 ---
+
 # Charm of Heroism
 
 

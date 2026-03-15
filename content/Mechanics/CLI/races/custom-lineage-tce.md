@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-race
+publish: true
+aliases: Custom Lineage
+created: 2026-03-09T12:15:33.834-04:00
+modified: 2026-03-09T12:15:33.834-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/race/custom-lineage
-aliases:
-- "Custom Lineage"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/race/custom-lineage
+cssclasses: json5e-race
 ---
+
 # Custom Lineage
 *Source: Tasha's Cauldron of Everything p. 8*  
 

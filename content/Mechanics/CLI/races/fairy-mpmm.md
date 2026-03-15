@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-race
+publish: true
+aliases: Fairy
+created: 2026-03-09T12:15:34.042-04:00
+modified: 2026-03-09T12:15:34.042-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/race/fairy
-aliases:
-- "Fairy"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/race/fairy
+cssclasses: json5e-race
 ---
+
 # Fairy
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 14*  
 ![](Mechanics/CLI/races/img/fairy.webp#right)

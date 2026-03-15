@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-reward
+publish: true
+aliases: Boon of Magic Resistance
+created: 2026-03-09T12:15:33.797-04:00
+modified: 2026-03-09T12:15:33.797-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/reward/boon
-aliases:
-- "Boon of Magic Resistance"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/reward/boon
+cssclasses: json5e-reward
 ---
+
 # Boon of Magic Resistance
 
 

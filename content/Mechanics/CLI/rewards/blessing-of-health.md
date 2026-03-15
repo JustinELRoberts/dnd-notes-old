@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-reward
+publish: true
+aliases: Blessing of Health
+created: 2026-03-09T12:15:33.809-04:00
+modified: 2026-03-09T12:15:33.809-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/reward/blessing
-aliases:
-- "Blessing of Health"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/reward/blessing
+cssclasses: json5e-reward
 ---
+
 # Blessing of Health
 
 

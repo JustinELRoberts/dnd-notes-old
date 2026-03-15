@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-race
+publish: true
+aliases: Triton
+created: 2026-03-09T12:15:33.925-04:00
+modified: 2026-03-09T12:15:33.925-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/race/triton
-aliases:
-- "Triton"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/race/triton
+cssclasses: json5e-race
 ---
+
 # Triton
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 35*  
 ![](Mechanics/CLI/races/img/triton.webp#right)

@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-race
+publish: true
+aliases: Kenku
+created: 2026-03-09T12:15:33.912-04:00
+modified: 2026-03-09T12:15:33.912-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/race/kenku
-aliases:
-- "Kenku"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/race/kenku
+cssclasses: json5e-race
 ---
+
 # Kenku
 *Source: Dungeon Master's Guide p. 282*  
 

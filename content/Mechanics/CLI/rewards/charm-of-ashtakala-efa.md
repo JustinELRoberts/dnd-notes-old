@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-reward
+publish: true
+aliases: Charm of Ashtakala
+created: 2026-03-09T12:15:34.051-04:00
+modified: 2026-03-09T12:15:34.051-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-- ttrpg-cli/reward/charm
-aliases:
-- "Charm of Ashtakala"
+  - ttrpg-cli/compendium/src/5e/efa
+  - ttrpg-cli/reward/charm
+cssclasses: json5e-reward
 ---
+
 # Charm of Ashtakala
 
 

@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-reward
+publish: true
+aliases: Boon of the Unfettered
+created: 2026-03-09T12:15:33.942-04:00
+modified: 2026-03-09T12:15:33.943-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/reward/boon
-aliases:
-- "Boon of the Unfettered"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/reward/boon
+cssclasses: json5e-reward
 ---
+
 # Boon of the Unfettered
 
 

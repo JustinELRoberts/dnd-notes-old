@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-race
+publish: true
+aliases: Eladrin
+created: 2026-03-09T12:15:33.776-04:00
+modified: 2026-03-09T12:15:33.776-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/race/eladrin
-aliases:
-- "Eladrin"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/race/eladrin
+cssclasses: json5e-race
 ---
+
 # Eladrin
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 13*  
 ![](Mechanics/CLI/races/img/eladrin.webp#right)

@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-race
+publish: true
+aliases: Satyr
+created: 2026-03-09T12:15:33.855-04:00
+modified: 2026-03-09T12:15:33.855-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/race/satyr
-aliases:
-- "Satyr"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/race/satyr
+cssclasses: json5e-race
 ---
+
 # Satyr
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 29*  
 ![](Mechanics/CLI/races/img/satyr.webp#right)

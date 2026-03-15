@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-race
+publish: true
+aliases: Warforged
+created: 2026-03-09T12:15:33.917-04:00
+modified: 2026-03-09T12:15:33.917-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-- ttrpg-cli/race/warforged
-aliases:
-- "Warforged"
+  - ttrpg-cli/compendium/src/5e/efa
+  - ttrpg-cli/race/warforged
+cssclasses: json5e-race
 ---
+
 # Warforged
 *Source: Eberron: Forge of the Artificer p. 38*  
 ![](Mechanics/CLI/races/img/warforged.webp#right)

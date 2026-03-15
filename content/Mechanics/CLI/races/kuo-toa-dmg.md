@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-race
+publish: true
+aliases: Kuo-Toa
+created: 2026-03-09T12:15:34.101-04:00
+modified: 2026-03-09T12:15:34.101-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/race/kuo-toa
-aliases:
-- "Kuo-Toa"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/race/kuo-toa
+cssclasses: json5e-race
 ---
+
 # Kuo-Toa
 *Source: Dungeon Master's Guide p. 282*  
 

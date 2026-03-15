@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-race
+publish: true
+aliases: Genasi (Earth)
+created: 2026-03-09T12:15:33.988-04:00
+modified: 2026-03-09T12:15:33.988-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/race/genasi/earth
-aliases:
-- "Genasi (Earth)"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/race/genasi/earth
+cssclasses: json5e-race
 ---
+
 # Genasi (Earth)
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 17*  
 ![](Mechanics/CLI/races/img/genasi.webp#right)

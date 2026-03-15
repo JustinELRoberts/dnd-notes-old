@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-race
+publish: true
+aliases: Hobgoblin
+created: 2026-03-09T12:15:34.013-04:00
+modified: 2026-03-09T12:15:34.013-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/race/hobgoblin
-aliases:
-- "Hobgoblin"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/race/hobgoblin
+cssclasses: json5e-race
 ---
+
 # Hobgoblin
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 23*  
 ![](Mechanics/CLI/races/img/hobgoblin.webp#right)

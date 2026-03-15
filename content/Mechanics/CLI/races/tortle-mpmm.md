@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-race
+publish: true
+aliases: Tortle
+created: 2026-03-09T12:15:34.053-04:00
+modified: 2026-03-09T12:15:34.053-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/race/tortle
-aliases:
-- "Tortle"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/race/tortle
+cssclasses: json5e-race
 ---
+
 # Tortle
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 34*  
 ![](Mechanics/CLI/races/img/tortle.webp#right)

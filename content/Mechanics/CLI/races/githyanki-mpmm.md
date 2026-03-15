@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-race
+publish: true
+aliases: Githyanki
+created: 2026-03-09T12:15:33.929-04:00
+modified: 2026-03-09T12:15:33.929-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/race/githyanki
-aliases:
-- "Githyanki"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/race/githyanki
+cssclasses: json5e-race
 ---
+
 # Githyanki
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 18*  
 ![](Mechanics/CLI/races/img/githyanki.webp#right)

@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-race
+publish: true
+aliases: Gnome (Deep)
+created: 2026-03-09T12:15:33.974-04:00
+modified: 2026-03-09T12:15:33.974-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/race/gnome/deep
-aliases:
-- "Gnome (Deep)"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/race/gnome/deep
+cssclasses: json5e-race
 ---
+
 # Gnome (Deep)
 *Source: Dungeon Master's Guide p. 282*  
 

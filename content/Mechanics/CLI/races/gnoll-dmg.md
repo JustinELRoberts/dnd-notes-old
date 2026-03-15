@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-race
+publish: true
+aliases: Gnoll
+created: 2026-03-09T12:15:34.131-04:00
+modified: 2026-03-09T12:15:34.131-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/race/gnoll
-aliases:
-- "Gnoll"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/race/gnoll
+cssclasses: json5e-race
 ---
+
 # Gnoll
 *Source: Dungeon Master's Guide p. 282*  
 

@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-race
+publish: true
+aliases: Kobold
+created: 2026-03-09T12:15:34.120-04:00
+modified: 2026-03-09T12:15:34.120-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/race/kobold
-aliases:
-- "Kobold"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/race/kobold
+cssclasses: json5e-race
 ---
+
 # Kobold
 *Source: Dungeon Master's Guide p. 282*  
 

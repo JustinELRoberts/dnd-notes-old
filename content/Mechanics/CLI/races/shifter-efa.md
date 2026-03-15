@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-race
+publish: true
+aliases: Shifter
+created: 2026-03-09T12:15:33.987-04:00
+modified: 2026-03-09T12:15:33.987-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-- ttrpg-cli/race/shifter
-aliases:
-- "Shifter"
+  - ttrpg-cli/compendium/src/5e/efa
+  - ttrpg-cli/race/shifter
+cssclasses: json5e-race
 ---
+
 # Shifter
 *Source: Eberron: Forge of the Artificer p. 37*  
 ![](Mechanics/CLI/races/img/shifter.webp#right)

@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-race
+publish: true
+aliases: Minotaur
+created: 2026-03-09T12:15:34.013-04:00
+modified: 2026-03-09T12:15:34.013-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/race/minotaur
-aliases:
-- "Minotaur"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/race/minotaur
+cssclasses: json5e-race
 ---
+
 # Minotaur
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 27*  
 ![](Mechanics/CLI/races/img/minotaur.webp#right)
