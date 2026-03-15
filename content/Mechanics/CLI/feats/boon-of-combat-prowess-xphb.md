@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Boon of Combat Prowess
+created: 2026-03-09T12:15:33.798-04:00
+modified: 2026-03-09T12:15:33.798-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/feat
-aliases:
-- "Boon of Combat Prowess"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/feat
+cssclasses: json5e-feat
 ---
+
 # Boon of Combat Prowess 
 
 

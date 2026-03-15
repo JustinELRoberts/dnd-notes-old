@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-deity
+publish: true
+aliases: Gaerdal Ironhand
+created: 2026-03-09T12:15:33.836-04:00
+modified: 2026-03-09T12:15:33.836-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/scag
-- ttrpg-cli/deity/gnomish
-- ttrpg-cli/domain/peace
-- ttrpg-cli/domain/war
-aliases:
-- "Gaerdal Ironhand"
+  - ttrpg-cli/compendium/src/5e/scag
+  - ttrpg-cli/deity/gnomish
+  - ttrpg-cli/domain/peace
+  - ttrpg-cli/domain/war
+cssclasses: json5e-deity
 ---
+
 # Gaerdal Ironhand
 
 

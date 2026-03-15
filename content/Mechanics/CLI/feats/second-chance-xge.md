@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Second Chance
+created: 2026-03-09T12:15:33.857-04:00
+modified: 2026-03-09T12:15:33.857-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/feat
-aliases:
-- "Second Chance"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/feat
+cssclasses: json5e-feat
 ---
+
 # Second Chance 
 
 

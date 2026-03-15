@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Mark of Making
+created: 2026-03-09T12:15:33.852-04:00
+modified: 2026-03-09T12:15:33.852-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-- ttrpg-cli/feat
-aliases:
-- "Mark of Making"
+  - ttrpg-cli/compendium/src/5e/efa
+  - ttrpg-cli/feat
+cssclasses: json5e-feat
 ---
+
 # Mark of Making 
 ![](Mechanics/CLI/feats/img/mark-of-making.webp#right)
 

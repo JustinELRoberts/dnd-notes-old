@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-deity
+publish: true
+aliases: Osiris
+created: 2026-03-09T12:15:34.040-04:00
+modified: 2026-03-09T12:15:34.040-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/phb
-- ttrpg-cli/deity/egyptian
-- ttrpg-cli/domain/grave
-- ttrpg-cli/domain/life
-- ttrpg-cli/domain/nature
-aliases:
-- "Osiris"
+  - ttrpg-cli/compendium/src/5e/phb
+  - ttrpg-cli/deity/egyptian
+  - ttrpg-cli/domain/grave
+  - ttrpg-cli/domain/life
+  - ttrpg-cli/domain/nature
+cssclasses: json5e-deity
 ---
+
 # Osiris
 
 

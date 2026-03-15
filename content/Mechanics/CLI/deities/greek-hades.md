@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-deity
+publish: true
+aliases: Hades
+created: 2026-03-09T12:15:34.126-04:00
+modified: 2026-03-09T12:15:34.126-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/phb
-- ttrpg-cli/deity/greek
-- ttrpg-cli/domain/death
-- ttrpg-cli/domain/grave
-aliases:
-- "Hades"
+  - ttrpg-cli/compendium/src/5e/phb
+  - ttrpg-cli/deity/greek
+  - ttrpg-cli/domain/death
+  - ttrpg-cli/domain/grave
+cssclasses: json5e-deity
 ---
+
 # Hades
 
 

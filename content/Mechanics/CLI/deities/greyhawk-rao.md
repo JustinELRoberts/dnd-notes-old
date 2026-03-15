@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-deity
+publish: true
+aliases: Rao
+created: 2026-03-09T12:15:34.051-04:00
+modified: 2026-03-09T12:15:34.051-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/phb
-- ttrpg-cli/deity/greyhawk
-- ttrpg-cli/domain/knowledge
-- ttrpg-cli/domain/peace
-aliases:
-- "Rao"
+  - ttrpg-cli/compendium/src/5e/phb
+  - ttrpg-cli/deity/greyhawk
+  - ttrpg-cli/domain/knowledge
+  - ttrpg-cli/domain/peace
+cssclasses: json5e-deity
 ---
+
 # Rao
 
 

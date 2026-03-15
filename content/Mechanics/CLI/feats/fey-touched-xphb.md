@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Fey-Touched
+created: 2026-03-09T12:15:33.992-04:00
+modified: 2026-03-09T12:15:33.992-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/feat
-aliases:
-- "Fey-Touched"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/feat
+cssclasses: json5e-feat
 ---
+
 # Fey-Touched 
 ![](Mechanics/CLI/feats/img/fey-touched.webp#right)
 

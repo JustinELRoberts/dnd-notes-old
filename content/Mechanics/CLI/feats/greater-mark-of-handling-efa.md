@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Greater Mark of Handling
+created: 2026-03-09T12:15:33.837-04:00
+modified: 2026-03-09T12:15:33.837-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-- ttrpg-cli/feat
-aliases:
-- "Greater Mark of Handling"
+  - ttrpg-cli/compendium/src/5e/efa
+  - ttrpg-cli/feat
+cssclasses: json5e-feat
 ---
+
 # Greater Mark of Handling 
 
 

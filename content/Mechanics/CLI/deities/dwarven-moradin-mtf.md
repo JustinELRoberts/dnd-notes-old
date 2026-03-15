@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-deity
+publish: true
+aliases: Moradin
+created: 2026-03-09T12:15:34.093-04:00
+modified: 2026-03-09T12:15:34.093-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mtf
-- ttrpg-cli/deity/dwarven
-- ttrpg-cli/domain/forge
-- ttrpg-cli/domain/knowledge
-aliases:
-- "Moradin"
+  - ttrpg-cli/compendium/src/5e/mtf
+  - ttrpg-cli/deity/dwarven
+  - ttrpg-cli/domain/forge
+  - ttrpg-cli/domain/knowledge
+cssclasses: json5e-deity
 ---
+
 # Moradin
 
 

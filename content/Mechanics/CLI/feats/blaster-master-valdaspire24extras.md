@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Blaster Master
+created: 2026-03-09T12:15:34.105-04:00
+modified: 2026-03-09T12:15:34.105-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24extras
-- ttrpg-cli/feat
-aliases:
-- "Blaster Master"
+  - ttrpg-cli/compendium/src/5e/valdaspire24extras
+  - ttrpg-cli/feat
+cssclasses: json5e-feat
 ---
+
 # Blaster Master 
 
 

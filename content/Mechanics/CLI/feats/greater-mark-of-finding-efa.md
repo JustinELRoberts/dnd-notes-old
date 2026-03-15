@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Greater Mark of Finding
+created: 2026-03-09T12:15:34.027-04:00
+modified: 2026-03-09T12:15:34.027-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-- ttrpg-cli/feat
-aliases:
-- "Greater Mark of Finding"
+  - ttrpg-cli/compendium/src/5e/efa
+  - ttrpg-cli/feat
+cssclasses: json5e-feat
 ---
+
 # Greater Mark of Finding 
 ![](Mechanics/CLI/feats/img/greater-mark-of-finding.webp#right)
 

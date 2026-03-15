@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Weapon Master
+created: 2026-03-09T12:15:33.895-04:00
+modified: 2026-03-09T12:15:33.895-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/feat
-aliases:
-- "Weapon Master"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/feat
+cssclasses: json5e-feat
 ---
+
 # Weapon Master 
 ![](Mechanics/CLI/feats/img/weapon-master.webp#right)
 

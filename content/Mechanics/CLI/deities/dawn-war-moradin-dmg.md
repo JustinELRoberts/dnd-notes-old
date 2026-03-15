@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-deity
+publish: true
+aliases: Moradin
+created: 2026-03-09T12:15:34.040-04:00
+modified: 2026-03-09T12:15:34.040-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/deity/dawn-war
-- ttrpg-cli/domain/forge
-- ttrpg-cli/domain/knowledge
-- ttrpg-cli/domain/war
-aliases:
-- "Moradin"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/deity/dawn-war
+  - ttrpg-cli/domain/forge
+  - ttrpg-cli/domain/knowledge
+  - ttrpg-cli/domain/war
+cssclasses: json5e-deity
 ---
+
 # Moradin
 
 

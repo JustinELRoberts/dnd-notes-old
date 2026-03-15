@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-deity
+publish: true
+aliases: Celestian
+created: 2026-03-09T12:15:33.903-04:00
+modified: 2026-03-09T12:15:33.903-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/phb
-- ttrpg-cli/deity/greyhawk
-- ttrpg-cli/domain/knowledge
-- ttrpg-cli/domain/twilight
-aliases:
-- "Celestian"
+  - ttrpg-cli/compendium/src/5e/phb
+  - ttrpg-cli/deity/greyhawk
+  - ttrpg-cli/domain/knowledge
+  - ttrpg-cli/domain/twilight
+cssclasses: json5e-deity
 ---
+
 # Celestian
 
 

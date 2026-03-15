@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-deity
+publish: true
+aliases: Ilneval
+created: 2026-03-09T12:15:33.799-04:00
+modified: 2026-03-09T12:15:33.799-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/vgm
-- ttrpg-cli/deity/orc
-- ttrpg-cli/domain/war
-aliases:
-- "Ilneval"
+  - ttrpg-cli/compendium/src/5e/vgm
+  - ttrpg-cli/deity/orc
+  - ttrpg-cli/domain/war
+cssclasses: json5e-deity
 ---
+
 # Ilneval
 
 

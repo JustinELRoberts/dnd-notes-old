@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-deck
+publish: true
+aliases: Deck of Many Things
+created: 2026-03-09T12:15:34.017-04:00
+modified: 2026-03-09T12:15:34.017-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Deck of Many Things"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-deck
 ---
+
 # Deck of Many Things
 
 Usually found in a box or pouch, this deck contains a number of cards made of ivory or vellum. Most (75 percent) of these decks have only thirteen cards, but the rest have twenty-two.

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-deck
+publish: true
+aliases: Condition Cards
+created: 2026-03-09T12:15:33.999-04:00
+modified: 2026-03-09T12:15:33.999-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/esk
-aliases:
-- "Condition Cards"
+  - ttrpg-cli/compendium/src/5e/esk
+cssclasses: json5e-deck
 ---
+
 # Condition Cards
 
 These cards describe various conditions that can affect creatures in the game. A player whose character is suffering from a condition can keep the card as a reminder, giving it back to you when the condition ends for that character; > [!note]

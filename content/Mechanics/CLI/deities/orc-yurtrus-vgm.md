@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-deity
+publish: true
+aliases: Yurtrus
+created: 2026-03-09T12:15:33.931-04:00
+modified: 2026-03-09T12:15:33.931-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/vgm
-- ttrpg-cli/deity/orc
-- ttrpg-cli/domain/death
-aliases:
-- "Yurtrus"
+  - ttrpg-cli/compendium/src/5e/vgm
+  - ttrpg-cli/deity/orc
+  - ttrpg-cli/domain/death
+cssclasses: json5e-deity
 ---
+
 # Yurtrus
 
 

@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-deity
+publish: true
+aliases: Ioun
+created: 2026-03-09T12:15:34.007-04:00
+modified: 2026-03-09T12:15:34.007-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/deity/dawn-war
-- ttrpg-cli/domain/knowledge
-aliases:
-- "Ioun"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/deity/dawn-war
+  - ttrpg-cli/domain/knowledge
+cssclasses: json5e-deity
 ---
+
 # Ioun
 
 

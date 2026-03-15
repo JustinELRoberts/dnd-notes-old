@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Flames of Phlegethos
+created: 2026-03-09T12:15:34.011-04:00
+modified: 2026-03-09T12:15:34.011-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/feat
-aliases:
-- "Flames of Phlegethos"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/feat
+cssclasses: json5e-feat
 ---
+
 # Flames of Phlegethos 
 
 

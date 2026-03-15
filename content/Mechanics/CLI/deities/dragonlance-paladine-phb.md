@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-deity
+publish: true
+aliases: Paladine
+created: 2026-03-09T12:15:33.850-04:00
+modified: 2026-03-09T12:15:33.850-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/phb
-- ttrpg-cli/deity/dragonlance
-- ttrpg-cli/domain/peace
-- ttrpg-cli/domain/war
-aliases:
-- "Paladine"
+  - ttrpg-cli/compendium/src/5e/phb
+  - ttrpg-cli/deity/dragonlance
+  - ttrpg-cli/domain/peace
+  - ttrpg-cli/domain/war
+cssclasses: json5e-deity
 ---
+
 # Paladine
 
 

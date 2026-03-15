@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-deity
+publish: true
+aliases: Onatar
+created: 2026-03-09T12:15:34.082-04:00
+modified: 2026-03-09T12:15:34.082-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/phb
-- ttrpg-cli/deity/eberron
-- ttrpg-cli/domain/forge
-- ttrpg-cli/domain/knowledge
-aliases:
-- "Onatar"
+  - ttrpg-cli/compendium/src/5e/phb
+  - ttrpg-cli/deity/eberron
+  - ttrpg-cli/domain/forge
+  - ttrpg-cli/domain/knowledge
+cssclasses: json5e-deity
 ---
+
 # Onatar
 
 

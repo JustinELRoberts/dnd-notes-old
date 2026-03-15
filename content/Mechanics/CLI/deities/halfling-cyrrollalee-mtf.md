@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-deity
+publish: true
+aliases: Cyrrollalee
+created: 2026-03-09T12:15:33.885-04:00
+modified: 2026-03-09T12:15:33.885-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mtf
-- ttrpg-cli/deity/halfling
-- ttrpg-cli/domain/life
-- ttrpg-cli/domain/peace
-aliases:
-- "Cyrrollalee"
+  - ttrpg-cli/compendium/src/5e/mtf
+  - ttrpg-cli/deity/halfling
+  - ttrpg-cli/domain/life
+  - ttrpg-cli/domain/peace
+cssclasses: json5e-deity
 ---
+
 # Cyrrollalee
 
 

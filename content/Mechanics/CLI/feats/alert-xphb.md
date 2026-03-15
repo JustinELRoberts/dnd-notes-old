@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Alert
+created: 2026-03-09T12:15:33.948-04:00
+modified: 2026-03-09T12:15:33.948-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/feat
-aliases:
-- "Alert"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/feat
+cssclasses: json5e-feat
 ---
+
 # Alert 
 
 

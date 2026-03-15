@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-deck
+publish: true
+aliases: Deck of Illusions
+created: 2026-03-09T12:15:33.998-04:00
+modified: 2026-03-09T12:15:33.998-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Deck of Illusions"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-deck
 ---
+
 # Deck of Illusions
 
 This box contains a set of parchment cards. A full deck has 34 cards. A deck found as treasure is usually missing ` - 1` cards.

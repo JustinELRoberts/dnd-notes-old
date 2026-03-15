@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Medium Armor Master
+created: 2026-03-09T12:15:33.937-04:00
+modified: 2026-03-09T12:15:33.937-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/feat
-aliases:
-- "Medium Armor Master"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/feat
+cssclasses: json5e-feat
 ---
+
 # Medium Armor Master 
 
 

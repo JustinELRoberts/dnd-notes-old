@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Gunner
+created: 2026-03-09T12:15:34.030-04:00
+modified: 2026-03-09T12:15:34.030-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/feat
-aliases:
-- "Gunner"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/feat
+cssclasses: json5e-feat
 ---
+
 # Gunner 
 
 

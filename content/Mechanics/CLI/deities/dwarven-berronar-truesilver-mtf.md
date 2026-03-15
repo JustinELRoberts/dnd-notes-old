@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-deity
+publish: true
+aliases: Berronar Truesilver
+created: 2026-03-09T12:15:33.870-04:00
+modified: 2026-03-09T12:15:33.870-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mtf
-- ttrpg-cli/deity/dwarven
-- ttrpg-cli/domain/life
-- ttrpg-cli/domain/light
-- ttrpg-cli/domain/peace
-aliases:
-- "Berronar Truesilver"
+  - ttrpg-cli/compendium/src/5e/mtf
+  - ttrpg-cli/deity/dwarven
+  - ttrpg-cli/domain/life
+  - ttrpg-cli/domain/light
+  - ttrpg-cli/domain/peace
+cssclasses: json5e-deity
 ---
+
 # Berronar Truesilver
 
 

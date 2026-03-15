@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Dragon Fear
+created: 2026-03-09T12:15:33.894-04:00
+modified: 2026-03-09T12:15:33.894-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/feat
-aliases:
-- "Dragon Fear"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/feat
+cssclasses: json5e-feat
 ---
+
 # Dragon Fear 
 
 
