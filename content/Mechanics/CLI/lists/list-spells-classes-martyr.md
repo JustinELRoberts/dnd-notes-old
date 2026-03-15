@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Martyr Spells
+created: 2026-03-09T12:15:34.420-04:00
+modified: 2026-03-09T12:15:34.420-04:00
 tags:
-- ttrpg-cli/spell/list/class/martyr
-aliases:
-- "Martyr Spells"
+  - ttrpg-cli/spell/list/class/martyr
+cssclasses: json5e-note
 ---
+
 # Martyr Spells
 
 ## 1st Level

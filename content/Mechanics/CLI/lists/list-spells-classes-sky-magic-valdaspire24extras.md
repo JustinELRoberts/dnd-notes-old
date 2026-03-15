@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Sky Magic
+created: 2026-03-09T12:15:34.433-04:00
+modified: 2026-03-09T12:15:34.433-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/sky-magic
-aliases:
-- "Spells for Sky Magic"
+  - ttrpg-cli/spell/list/subclass/sky-magic
+cssclasses: json5e-note
 ---
+
 # Spells for Sky Magic
 
 ## Cantrip

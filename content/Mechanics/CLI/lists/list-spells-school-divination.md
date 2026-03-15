@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Divination Spells
+created: 2026-03-09T12:15:34.419-04:00
+modified: 2026-03-09T12:15:34.419-04:00
 tags:
-- ttrpg-cli/spell/list/school/divination
-aliases:
-- "Divination Spells"
+  - ttrpg-cli/spell/list/school/divination
+cssclasses: json5e-note
 ---
+
 # Divination Spells
 
 ## Cantrip

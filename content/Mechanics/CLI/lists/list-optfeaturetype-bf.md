@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Bomb Formula
+created: 2026-03-09T12:15:34.388-04:00
+modified: 2026-03-09T12:15:34.388-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-aliases:
-- "Bomb Formula"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+cssclasses: json5e-note
 ---
+
 # Bomb Formula
 *Source: Valda's Spire of Secrets (2024)* 
 

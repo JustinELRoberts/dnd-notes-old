@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Gingerbread Magic
+created: 2026-03-09T12:15:34.429-04:00
+modified: 2026-03-09T12:15:34.429-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/gingerbread-magic
-aliases:
-- "Spells for Gingerbread Magic"
+  - ttrpg-cli/spell/list/subclass/gingerbread-magic
+cssclasses: json5e-note
 ---
+
 # Spells for Gingerbread Magic
 
 ## Cantrip

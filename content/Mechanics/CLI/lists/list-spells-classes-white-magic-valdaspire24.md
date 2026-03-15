@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for White Magic
+created: 2026-03-09T12:15:34.430-04:00
+modified: 2026-03-09T12:15:34.430-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/white-magic
-aliases:
-- "Spells for White Magic"
+  - ttrpg-cli/spell/list/subclass/white-magic
+cssclasses: json5e-note
 ---
+
 # Spells for White Magic
 
 ## Cantrip

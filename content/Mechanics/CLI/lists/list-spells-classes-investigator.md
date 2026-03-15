@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Investigator Spells
+created: 2026-03-09T12:15:34.420-04:00
+modified: 2026-03-09T12:15:34.420-04:00
 tags:
-- ttrpg-cli/spell/list/class/investigator
-aliases:
-- "Investigator Spells"
+  - ttrpg-cli/spell/list/class/investigator
+cssclasses: json5e-note
 ---
+
 # Investigator Spells
 
 ## 1st Level

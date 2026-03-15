@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Burden of Fame
+created: 2026-03-09T12:15:34.431-04:00
+modified: 2026-03-09T12:15:34.431-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/burden-of-fame
-aliases:
-- "Spells for Burden of Fame"
+  - ttrpg-cli/spell/list/subclass/burden-of-fame
+cssclasses: json5e-note
 ---
+
 # Spells for Burden of Fame
 
 ## 1st Level

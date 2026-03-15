@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Drow High Magic
+created: 2026-03-09T12:15:34.427-04:00
+modified: 2026-03-09T12:15:34.427-04:00
 tags:
-- ttrpg-cli/spell/list/feat/drow-high-magic
-aliases:
-- "Spells for Drow High Magic"
+  - ttrpg-cli/spell/list/feat/drow-high-magic
+cssclasses: json5e-note
 ---
+
 # Spells for Drow High Magic
 
 ## 1st Level

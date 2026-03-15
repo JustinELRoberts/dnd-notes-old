@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Arcane Archer
+created: 2026-03-09T12:15:34.427-04:00
+modified: 2026-03-09T12:15:34.427-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/arcane-archer
-aliases:
-- "Spells for Arcane Archer"
+  - ttrpg-cli/spell/list/subclass/arcane-archer
+cssclasses: json5e-note
 ---
+
 # Spells for Arcane Archer
 
 ## Cantrip

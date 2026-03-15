@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Mastery Property
+created: 2026-03-09T12:15:34.403-04:00
+modified: 2026-03-09T12:15:34.403-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-aliases:
-- "Mastery Property"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+cssclasses: json5e-note
 ---
+
 # Mastery Property
 *Source: Valda's Spire of Secrets (2024)* 
 

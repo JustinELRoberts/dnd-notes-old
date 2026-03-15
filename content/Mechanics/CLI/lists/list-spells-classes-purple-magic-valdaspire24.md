@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Purple Magic
+created: 2026-03-09T12:15:34.426-04:00
+modified: 2026-03-09T12:15:34.426-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/purple-magic
-aliases:
-- "Spells for Purple Magic"
+  - ttrpg-cli/spell/list/subclass/purple-magic
+cssclasses: json5e-note
 ---
+
 # Spells for Purple Magic
 
 ## Cantrip

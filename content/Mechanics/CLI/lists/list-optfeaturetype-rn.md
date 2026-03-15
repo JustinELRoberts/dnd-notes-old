@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Rune Knight Rune
+created: 2026-03-09T12:15:34.369-04:00
+modified: 2026-03-09T12:15:34.369-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-aliases:
-- "Rune Knight Rune"
+  - ttrpg-cli/compendium/src/5e/tce
+cssclasses: json5e-note
 ---
+
 # Rune Knight Rune
 *Source: Tasha's Cauldron of Everything* 
 

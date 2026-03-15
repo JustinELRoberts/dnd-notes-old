@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Shadow-Touched
+created: 2026-03-09T12:15:34.427-04:00
+modified: 2026-03-09T12:15:34.428-04:00
 tags:
-- ttrpg-cli/spell/list/feat/shadow-touched
-aliases:
-- "Spells for Shadow-Touched"
+  - ttrpg-cli/spell/list/feat/shadow-touched
+cssclasses: json5e-note
 ---
+
 # Spells for Shadow-Touched
 
 ## 1st Level

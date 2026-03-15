@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Burden of Tyranny
+created: 2026-03-09T12:15:34.423-04:00
+modified: 2026-03-09T12:15:34.423-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/burden-of-tyranny
-aliases:
-- "Spells for Burden of Tyranny"
+  - ttrpg-cli/spell/list/subclass/burden-of-tyranny
+cssclasses: json5e-note
 ---
+
 # Spells for Burden of Tyranny
 
 ## 1st Level

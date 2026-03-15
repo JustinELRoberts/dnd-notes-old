@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Red Magic
+created: 2026-03-09T12:15:34.423-04:00
+modified: 2026-03-09T12:15:34.423-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/red-magic
-aliases:
-- "Spells for Red Magic"
+  - ttrpg-cli/spell/list/subclass/red-magic
+cssclasses: json5e-note
 ---
+
 # Spells for Red Magic
 
 ## Cantrip

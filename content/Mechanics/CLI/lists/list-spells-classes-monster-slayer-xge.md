@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Monster Slayer
+created: 2026-03-09T12:15:34.426-04:00
+modified: 2026-03-09T12:15:34.426-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/monster-slayer
-aliases:
-- "Spells for Monster Slayer"
+  - ttrpg-cli/spell/list/subclass/monster-slayer
+cssclasses: json5e-note
 ---
+
 # Spells for Monster Slayer
 
 ## 1st Level

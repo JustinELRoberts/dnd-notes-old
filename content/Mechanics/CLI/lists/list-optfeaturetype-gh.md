@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Grand Hex
+created: 2026-03-09T12:15:34.399-04:00
+modified: 2026-03-09T12:15:34.399-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-aliases:
-- "Grand Hex"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+cssclasses: json5e-note
 ---
+
 # Grand Hex
 *Source: Valda's Spire of Secrets (2024)* 
 

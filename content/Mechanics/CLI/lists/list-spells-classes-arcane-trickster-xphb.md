@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Arcane Trickster
+created: 2026-03-09T12:15:34.430-04:00
+modified: 2026-03-09T12:15:34.430-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/arcane-trickster
-aliases:
-- "Spells for Arcane Trickster"
+  - ttrpg-cli/spell/list/subclass/arcane-trickster
+cssclasses: json5e-note
 ---
+
 # Spells for Arcane Trickster
 
 ## Cantrip

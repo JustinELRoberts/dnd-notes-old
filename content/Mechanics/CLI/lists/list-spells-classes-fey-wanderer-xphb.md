@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Fey Wanderer
+created: 2026-03-09T12:15:34.422-04:00
+modified: 2026-03-09T12:15:34.422-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/fey-wanderer
-aliases:
-- "Spells for Fey Wanderer"
+  - ttrpg-cli/spell/list/subclass/fey-wanderer
+cssclasses: json5e-note
 ---
+
 # Spells for Fey Wanderer
 
 ## 1st Level

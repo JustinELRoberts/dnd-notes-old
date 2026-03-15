@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Armorer
+created: 2026-03-09T12:15:34.432-04:00
+modified: 2026-03-09T12:15:34.432-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/armorer
-aliases:
-- "Spells for Armorer"
+  - ttrpg-cli/spell/list/subclass/armorer
+cssclasses: json5e-note
 ---
+
 # Spells for Armorer
 
 ## 1st Level

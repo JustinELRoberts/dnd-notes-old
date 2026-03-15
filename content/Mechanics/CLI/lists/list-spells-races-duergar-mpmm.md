@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Duergar
+created: 2026-03-09T12:15:34.422-04:00
+modified: 2026-03-09T12:15:34.422-04:00
 tags:
-- ttrpg-cli/spell/list/race/duergar
-aliases:
-- "Spells for Duergar"
+  - ttrpg-cli/spell/list/race/duergar
+cssclasses: json5e-note
 ---
+
 # Spells for Duergar
 
 ## 2nd Level

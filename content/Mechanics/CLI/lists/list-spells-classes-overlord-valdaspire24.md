@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Overlord
+created: 2026-03-09T12:15:34.427-04:00
+modified: 2026-03-09T12:15:34.427-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/overlord
-aliases:
-- "Spells for Overlord"
+  - ttrpg-cli/spell/list/subclass/overlord
+cssclasses: json5e-note
 ---
+
 # Spells for Overlord
 
 ## 1st Level

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Fey Teleportation
+created: 2026-03-09T12:15:34.428-04:00
+modified: 2026-03-09T12:15:34.428-04:00
 tags:
-- ttrpg-cli/spell/list/feat/fey-teleportation
-aliases:
-- "Spells for Fey Teleportation"
+  - ttrpg-cli/spell/list/feat/fey-teleportation
+cssclasses: json5e-note
 ---
+
 # Spells for Fey Teleportation
 
 ## 2nd Level

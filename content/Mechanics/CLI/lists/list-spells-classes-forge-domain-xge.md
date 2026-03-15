@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Forge Domain
+created: 2026-03-09T12:15:34.430-04:00
+modified: 2026-03-09T12:15:34.430-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/forge-domain
-aliases:
-- "Spells for Forge Domain"
+  - ttrpg-cli/spell/list/subclass/forge-domain
+cssclasses: json5e-note
 ---
+
 # Spells for Forge Domain
 
 ## 1st Level

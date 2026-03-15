@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Gnome (Deep)
+created: 2026-03-09T12:15:34.425-04:00
+modified: 2026-03-09T12:15:34.425-04:00
 tags:
-- ttrpg-cli/spell/list/race/gnome-deep
-aliases:
-- "Spells for Gnome (Deep)"
+  - ttrpg-cli/spell/list/race/gnome-deep
+cssclasses: json5e-note
 ---
+
 # Spells for Gnome (Deep)
 
 ## 1st Level

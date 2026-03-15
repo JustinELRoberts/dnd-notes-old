@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Celestial Patron
+created: 2026-03-09T12:15:34.425-04:00
+modified: 2026-03-09T12:15:34.425-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/celestial-patron
-aliases:
-- "Spells for Celestial Patron"
+  - ttrpg-cli/spell/list/subclass/celestial-patron
+cssclasses: json5e-note
 ---
+
 # Spells for Celestial Patron
 
 ## Cantrip

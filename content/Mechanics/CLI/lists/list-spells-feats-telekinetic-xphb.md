@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Telekinetic
+created: 2026-03-09T12:15:34.432-04:00
+modified: 2026-03-09T12:15:34.432-04:00
 tags:
-- ttrpg-cli/spell/list/feat/telekinetic
-aliases:
-- "Spells for Telekinetic"
+  - ttrpg-cli/spell/list/feat/telekinetic
+cssclasses: json5e-note
 ---
+
 # Spells for Telekinetic
 
 ## Cantrip

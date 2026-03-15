@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Burden of Calamity
+created: 2026-03-09T12:15:34.426-04:00
+modified: 2026-03-09T12:15:34.426-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/burden-of-calamity
-aliases:
-- "Spells for Burden of Calamity"
+  - ttrpg-cli/spell/list/subclass/burden-of-calamity
+cssclasses: json5e-note
 ---
+
 # Spells for Burden of Calamity
 
 ## Cantrip

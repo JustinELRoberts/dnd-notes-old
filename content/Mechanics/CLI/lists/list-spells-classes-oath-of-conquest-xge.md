@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Oath of Conquest
+created: 2026-03-09T12:15:34.432-04:00
+modified: 2026-03-09T12:15:34.432-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/oath-of-conquest
-aliases:
-- "Spells for Oath of Conquest"
+  - ttrpg-cli/spell/list/subclass/oath-of-conquest
+cssclasses: json5e-note
 ---
+
 # Spells for Oath of Conquest
 
 ## 1st Level

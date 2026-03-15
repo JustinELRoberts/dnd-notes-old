@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Burden of Mercy
+created: 2026-03-09T12:15:34.421-04:00
+modified: 2026-03-09T12:15:34.421-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/burden-of-mercy
-aliases:
-- "Spells for Burden of Mercy"
+  - ttrpg-cli/spell/list/subclass/burden-of-mercy
+cssclasses: json5e-note
 ---
+
 # Spells for Burden of Mercy
 
 ## 1st Level

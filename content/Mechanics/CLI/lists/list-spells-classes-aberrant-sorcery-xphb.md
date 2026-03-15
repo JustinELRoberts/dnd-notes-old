@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Aberrant Sorcery
+created: 2026-03-09T12:15:34.423-04:00
+modified: 2026-03-09T12:15:34.423-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/aberrant-sorcery
-aliases:
-- "Spells for Aberrant Sorcery"
+  - ttrpg-cli/spell/list/subclass/aberrant-sorcery
+cssclasses: json5e-note
 ---
+
 # Spells for Aberrant Sorcery
 
 ## Cantrip

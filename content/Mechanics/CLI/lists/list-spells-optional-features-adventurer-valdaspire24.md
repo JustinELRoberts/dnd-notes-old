@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Adventurer
+created: 2026-03-09T12:15:34.425-04:00
+modified: 2026-03-09T12:15:34.425-04:00
 tags:
-- ttrpg-cli/spell/list/optfeature/adventurer
-aliases:
-- "Spells for Adventurer"
+  - ttrpg-cli/spell/list/optfeature/adventurer
+cssclasses: json5e-note
 ---
+
 # Spells for Adventurer
 
 ## Cantrip

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Eldritch Knight
+created: 2026-03-09T12:15:34.427-04:00
+modified: 2026-03-09T12:15:34.427-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/eldritch-knight
-aliases:
-- "Spells for Eldritch Knight"
+  - ttrpg-cli/spell/list/subclass/eldritch-knight
+cssclasses: json5e-note
 ---
+
 # Spells for Eldritch Knight
 
 ## Cantrip

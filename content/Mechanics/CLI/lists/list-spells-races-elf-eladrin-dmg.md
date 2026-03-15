@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Elf (Eladrin)
+created: 2026-03-09T12:15:34.423-04:00
+modified: 2026-03-09T12:15:34.423-04:00
 tags:
-- ttrpg-cli/spell/list/subrace/elf-eladrin
-aliases:
-- "Spells for Elf (Eladrin)"
+  - ttrpg-cli/spell/list/subrace/elf-eladrin
+cssclasses: json5e-note
 ---
+
 # Spells for Elf (Eladrin)
 
 ## 2nd Level

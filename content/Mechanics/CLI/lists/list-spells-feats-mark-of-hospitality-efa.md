@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Mark of Hospitality
+created: 2026-03-09T12:15:34.426-04:00
+modified: 2026-03-09T12:15:34.426-04:00
 tags:
-- ttrpg-cli/spell/list/feat/mark-of-hospitality
-aliases:
-- "Spells for Mark of Hospitality"
+  - ttrpg-cli/spell/list/feat/mark-of-hospitality
+cssclasses: json5e-note
 ---
+
 # Spells for Mark of Hospitality
 
 ## 1st Level

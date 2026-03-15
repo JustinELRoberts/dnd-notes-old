@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Reaper
+created: 2026-03-09T12:15:34.422-04:00
+modified: 2026-03-09T12:15:34.422-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/reaper
-aliases:
-- "Spells for Reaper"
+  - ttrpg-cli/spell/list/subclass/reaper
+cssclasses: json5e-note
 ---
+
 # Spells for Reaper
 
 ## 1st Level

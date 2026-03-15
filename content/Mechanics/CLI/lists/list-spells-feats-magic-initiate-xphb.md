@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Magic Initiate
+created: 2026-03-09T12:15:34.423-04:00
+modified: 2026-03-09T12:15:34.423-04:00
 tags:
-- ttrpg-cli/spell/list/feat/magic-initiate
-aliases:
-- "Spells for Magic Initiate"
+  - ttrpg-cli/spell/list/feat/magic-initiate
+cssclasses: json5e-note
 ---
+
 # Spells for Magic Initiate
 
 ## Cantrip

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Mark of Healing
+created: 2026-03-09T12:15:34.424-04:00
+modified: 2026-03-09T12:15:34.424-04:00
 tags:
-- ttrpg-cli/spell/list/feat/mark-of-healing
-aliases:
-- "Spells for Mark of Healing"
+  - ttrpg-cli/spell/list/feat/mark-of-healing
+cssclasses: json5e-note
 ---
+
 # Spells for Mark of Healing
 
 ## 1st Level

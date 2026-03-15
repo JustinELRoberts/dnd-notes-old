@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Life Domain
+created: 2026-03-09T12:15:34.425-04:00
+modified: 2026-03-09T12:15:34.425-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/life-domain
-aliases:
-- "Spells for Life Domain"
+  - ttrpg-cli/spell/list/subclass/life-domain
+cssclasses: json5e-note
 ---
+
 # Spells for Life Domain
 
 ## 1st Level

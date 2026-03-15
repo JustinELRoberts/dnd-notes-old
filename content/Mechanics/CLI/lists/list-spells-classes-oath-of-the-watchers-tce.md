@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Oath of the Watchers
+created: 2026-03-09T12:15:34.433-04:00
+modified: 2026-03-09T12:15:34.433-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/oath-of-the-watchers
-aliases:
-- "Spells for Oath of the Watchers"
+  - ttrpg-cli/spell/list/subclass/oath-of-the-watchers
+cssclasses: json5e-note
 ---
+
 # Spells for Oath of the Watchers
 
 ## 1st Level

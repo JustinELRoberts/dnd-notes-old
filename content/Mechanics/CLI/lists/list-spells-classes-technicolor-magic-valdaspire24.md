@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Technicolor Magic
+created: 2026-03-09T12:15:34.428-04:00
+modified: 2026-03-09T12:15:34.428-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/technicolor-magic
-aliases:
-- "Spells for Technicolor Magic"
+  - ttrpg-cli/spell/list/subclass/technicolor-magic
+cssclasses: json5e-note
 ---
+
 # Spells for Technicolor Magic
 
 ## Cantrip

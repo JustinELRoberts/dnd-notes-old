@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Triton
+created: 2026-03-09T12:15:34.422-04:00
+modified: 2026-03-09T12:15:34.422-04:00
 tags:
-- ttrpg-cli/spell/list/race/triton
-aliases:
-- "Spells for Triton"
+  - ttrpg-cli/spell/list/race/triton
+cssclasses: json5e-note
 ---
+
 # Spells for Triton
 
 ## 1st Level

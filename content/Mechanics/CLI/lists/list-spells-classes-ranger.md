@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Ranger Spells
+created: 2026-03-09T12:15:34.420-04:00
+modified: 2026-03-09T12:15:34.420-04:00
 tags:
-- ttrpg-cli/spell/list/class/ranger
-aliases:
-- "Ranger Spells"
+  - ttrpg-cli/spell/list/class/ranger
+cssclasses: json5e-note
 ---
+
 # Ranger Spells
 
 ## 1st Level

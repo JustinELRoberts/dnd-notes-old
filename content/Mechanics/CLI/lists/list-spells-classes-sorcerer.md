@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Sorcerer Spells
+created: 2026-03-09T12:15:34.420-04:00
+modified: 2026-03-09T12:15:34.420-04:00
 tags:
-- ttrpg-cli/spell/list/class/sorcerer
-aliases:
-- "Sorcerer Spells"
+  - ttrpg-cli/spell/list/class/sorcerer
+cssclasses: json5e-note
 ---
+
 # Sorcerer Spells
 
 ## Cantrip

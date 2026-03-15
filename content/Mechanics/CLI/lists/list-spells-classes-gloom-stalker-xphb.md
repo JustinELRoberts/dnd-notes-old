@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Gloom Stalker
+created: 2026-03-09T12:15:34.423-04:00
+modified: 2026-03-09T12:15:34.423-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/gloom-stalker
-aliases:
-- "Spells for Gloom Stalker"
+  - ttrpg-cli/spell/list/subclass/gloom-stalker
+cssclasses: json5e-note
 ---
+
 # Spells for Gloom Stalker
 
 ## 1st Level

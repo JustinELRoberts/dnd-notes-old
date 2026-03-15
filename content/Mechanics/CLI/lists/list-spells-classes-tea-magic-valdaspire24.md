@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Tea Magic
+created: 2026-03-09T12:15:34.424-04:00
+modified: 2026-03-09T12:15:34.424-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/tea-magic
-aliases:
-- "Spells for Tea Magic"
+  - ttrpg-cli/spell/list/subclass/tea-magic
+cssclasses: json5e-note
 ---
+
 # Spells for Tea Magic
 
 ## Cantrip

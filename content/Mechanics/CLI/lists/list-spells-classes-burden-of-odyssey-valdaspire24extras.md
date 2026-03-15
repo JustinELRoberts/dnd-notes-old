@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Burden of Odyssey
+created: 2026-03-09T12:15:34.425-04:00
+modified: 2026-03-09T12:15:34.425-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/burden-of-odyssey
-aliases:
-- "Spells for Burden of Odyssey"
+  - ttrpg-cli/spell/list/subclass/burden-of-odyssey
+cssclasses: json5e-note
 ---
+
 # Spells for Burden of Odyssey
 
 ## 1st Level

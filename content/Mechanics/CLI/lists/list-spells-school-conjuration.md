@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Conjuration Spells
+created: 2026-03-09T12:15:34.420-04:00
+modified: 2026-03-09T12:15:34.420-04:00
 tags:
-- ttrpg-cli/spell/list/school/conjuration
-aliases:
-- "Conjuration Spells"
+  - ttrpg-cli/spell/list/school/conjuration
+cssclasses: json5e-note
 ---
+
 # Conjuration Spells
 
 ## Cantrip

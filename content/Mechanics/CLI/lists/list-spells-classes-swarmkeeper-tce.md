@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Swarmkeeper
+created: 2026-03-09T12:15:34.433-04:00
+modified: 2026-03-09T12:15:34.433-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/swarmkeeper
-aliases:
-- "Spells for Swarmkeeper"
+  - ttrpg-cli/spell/list/subclass/swarmkeeper
+cssclasses: json5e-note
 ---
+
 # Spells for Swarmkeeper
 
 ## Cantrip

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Maneuver, Captain
+created: 2026-03-09T12:15:34.367-04:00
+modified: 2026-03-09T12:15:34.367-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-aliases:
-- "Maneuver, Captain"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+cssclasses: json5e-note
 ---
+
 # Maneuver, Captain
 *Source: Valda's Spire of Secrets (2024)* 
 

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Way of the Sun Soul
+created: 2026-03-09T12:15:34.424-04:00
+modified: 2026-03-09T12:15:34.424-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/way-of-the-sun-soul
-aliases:
-- "Spells for Way of the Sun Soul"
+  - ttrpg-cli/spell/list/subclass/way-of-the-sun-soul
+cssclasses: json5e-note
 ---
+
 # Spells for Way of the Sun Soul
 
 ## 1st Level

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Pact Boon
+created: 2026-03-09T12:15:34.406-04:00
+modified: 2026-03-09T12:15:34.406-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/phb
-aliases:
-- "Pact Boon"
+  - ttrpg-cli/compendium/src/5e/phb
+cssclasses: json5e-note
 ---
+
 # Pact Boon
 *Source: Player's Handbook, Tasha's Cauldron of Everything p. 71. Available in the <span title='Systems Reference Document (5.2)'>SRD</span>* 
 

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Metamagic
+created: 2026-03-09T12:15:34.418-04:00
+modified: 2026-03-09T12:15:34.418-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/phb
-aliases:
-- "Metamagic"
+  - ttrpg-cli/compendium/src/5e/phb
+cssclasses: json5e-note
 ---
+
 # Metamagic
 *Source: Player's Handbook, Player's Handbook (2024), Tasha's Cauldron of Everything p. 66. Available in the <span title='Systems Reference Document (5.2)'>SRD</span>* 
 

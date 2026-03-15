@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Circle of the Land
+created: 2026-03-09T12:15:34.431-04:00
+modified: 2026-03-09T12:15:34.431-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/circle-of-the-land
-aliases:
-- "Spells for Circle of the Land"
+  - ttrpg-cli/spell/list/subclass/circle-of-the-land
+cssclasses: json5e-note
 ---
+
 # Spells for Circle of the Land
 
 ## Cantrip

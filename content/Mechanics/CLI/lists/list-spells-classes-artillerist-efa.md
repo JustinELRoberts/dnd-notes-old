@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Artillerist
+created: 2026-03-09T12:15:34.431-04:00
+modified: 2026-03-09T12:15:34.431-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/artillerist
-aliases:
-- "Spells for Artillerist"
+  - ttrpg-cli/spell/list/subclass/artillerist
+cssclasses: json5e-note
 ---
+
 # Spells for Artillerist
 
 ## 1st Level

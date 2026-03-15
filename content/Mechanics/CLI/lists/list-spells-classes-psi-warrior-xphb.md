@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Psi Warrior
+created: 2026-03-09T12:15:34.422-04:00
+modified: 2026-03-09T12:15:34.422-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/psi-warrior
-aliases:
-- "Spells for Psi Warrior"
+  - ttrpg-cli/spell/list/subclass/psi-warrior
+cssclasses: json5e-note
 ---
+
 # Spells for Psi Warrior
 
 ## 5th Level

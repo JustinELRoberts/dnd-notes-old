@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Elf
+created: 2026-03-09T12:15:34.430-04:00
+modified: 2026-03-09T12:15:34.430-04:00
 tags:
-- ttrpg-cli/spell/list/race/elf
-aliases:
-- "Spells for Elf"
+  - ttrpg-cli/spell/list/race/elf
+cssclasses: json5e-note
 ---
+
 # Spells for Elf
 
 ## Cantrip

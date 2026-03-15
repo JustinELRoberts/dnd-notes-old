@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Trickster's Escape
+created: 2026-03-09T12:15:34.431-04:00
+modified: 2026-03-09T12:15:34.431-04:00
 tags:
-- ttrpg-cli/spell/list/optfeature/tricksters-escape
-aliases:
-- "Spells for Trickster's Escape"
+  - ttrpg-cli/spell/list/optfeature/tricksters-escape
+cssclasses: json5e-note
 ---
+
 # Spells for Trickster's Escape
 
 ## 4th Level

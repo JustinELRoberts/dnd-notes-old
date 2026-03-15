@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Aberrant Dragonmark
+created: 2026-03-09T12:15:34.431-04:00
+modified: 2026-03-09T12:15:34.431-04:00
 tags:
-- ttrpg-cli/spell/list/feat/aberrant-dragonmark
-aliases:
-- "Spells for Aberrant Dragonmark"
+  - ttrpg-cli/spell/list/feat/aberrant-dragonmark
+cssclasses: json5e-note
 ---
+
 # Spells for Aberrant Dragonmark
 
 ## Cantrip

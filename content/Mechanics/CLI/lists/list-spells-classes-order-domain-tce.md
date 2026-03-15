@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Order Domain
+created: 2026-03-09T12:15:34.426-04:00
+modified: 2026-03-09T12:15:34.426-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/order-domain
-aliases:
-- "Spells for Order Domain"
+  - ttrpg-cli/spell/list/subclass/order-domain
+cssclasses: json5e-note
 ---
+
 # Spells for Order Domain
 
 ## 1st Level

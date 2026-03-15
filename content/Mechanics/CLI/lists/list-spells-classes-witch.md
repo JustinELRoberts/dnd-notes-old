@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Witch Spells
+created: 2026-03-09T12:15:34.421-04:00
+modified: 2026-03-09T12:15:34.421-04:00
 tags:
-- ttrpg-cli/spell/list/class/witch
-aliases:
-- "Witch Spells"
+  - ttrpg-cli/spell/list/class/witch
+cssclasses: json5e-note
 ---
+
 # Witch Spells
 
 ## Cantrip

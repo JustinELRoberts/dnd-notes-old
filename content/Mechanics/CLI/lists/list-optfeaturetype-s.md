@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Secret
+created: 2026-03-09T12:15:34.369-04:00
+modified: 2026-03-09T12:15:34.369-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-aliases:
-- "Secret"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+cssclasses: json5e-note
 ---
+
 # Secret
 *Source: Valda's Spire of Secrets (2024), Valda's Spire of Secrets Extras (2024)* 
 

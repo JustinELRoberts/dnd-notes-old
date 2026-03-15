@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Druidic Warrior
+created: 2026-03-09T12:15:34.432-04:00
+modified: 2026-03-09T12:15:34.432-04:00
 tags:
-- ttrpg-cli/spell/list/feat/druidic-warrior
-aliases:
-- "Spells for Druidic Warrior"
+  - ttrpg-cli/spell/list/feat/druidic-warrior
+cssclasses: json5e-note
 ---
+
 # Spells for Druidic Warrior
 
 ## Cantrip

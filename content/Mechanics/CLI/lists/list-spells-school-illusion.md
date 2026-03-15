@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Illusion Spells
+created: 2026-03-09T12:15:34.419-04:00
+modified: 2026-03-09T12:15:34.419-04:00
 tags:
-- ttrpg-cli/spell/list/school/illusion
-aliases:
-- "Illusion Spells"
+  - ttrpg-cli/spell/list/school/illusion
+cssclasses: json5e-note
 ---
+
 # Illusion Spells
 
 ## Cantrip

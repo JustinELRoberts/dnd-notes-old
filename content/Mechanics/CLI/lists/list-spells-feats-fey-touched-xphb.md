@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Fey-Touched
+created: 2026-03-09T12:15:34.422-04:00
+modified: 2026-03-09T12:15:34.422-04:00
 tags:
-- ttrpg-cli/spell/list/feat/fey-touched
-aliases:
-- "Spells for Fey-Touched"
+  - ttrpg-cli/spell/list/feat/fey-touched
+cssclasses: json5e-note
 ---
+
 # Spells for Fey-Touched
 
 ## 1st Level

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Transmutation Spells
+created: 2026-03-09T12:15:34.419-04:00
+modified: 2026-03-09T12:15:34.419-04:00
 tags:
-- ttrpg-cli/spell/list/school/transmutation
-aliases:
-- "Transmutation Spells"
+  - ttrpg-cli/spell/list/school/transmutation
+cssclasses: json5e-note
 ---
+
 # Transmutation Spells
 
 ## Cantrip

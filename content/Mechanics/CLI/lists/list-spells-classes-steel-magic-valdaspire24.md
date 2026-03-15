@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Steel Magic
+created: 2026-03-09T12:15:34.422-04:00
+modified: 2026-03-09T12:15:34.422-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/steel-magic
-aliases:
-- "Spells for Steel Magic"
+  - ttrpg-cli/spell/list/subclass/steel-magic
+cssclasses: json5e-note
 ---
+
 # Spells for Steel Magic
 
 ## Cantrip

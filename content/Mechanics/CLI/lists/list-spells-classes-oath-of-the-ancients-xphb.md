@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Oath of the Ancients
+created: 2026-03-09T12:15:34.428-04:00
+modified: 2026-03-09T12:15:34.428-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/oath-of-the-ancients
-aliases:
-- "Spells for Oath of the Ancients"
+  - ttrpg-cli/spell/list/subclass/oath-of-the-ancients
+cssclasses: json5e-note
 ---
+
 # Spells for Oath of the Ancients
 
 ## 1st Level

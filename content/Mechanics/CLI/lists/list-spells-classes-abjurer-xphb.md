@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Abjurer
+created: 2026-03-09T12:15:34.430-04:00
+modified: 2026-03-09T12:15:34.430-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/abjurer
-aliases:
-- "Spells for Abjurer"
+  - ttrpg-cli/spell/list/subclass/abjurer
+cssclasses: json5e-note
 ---
+
 # Spells for Abjurer
 
 ## Cantrip

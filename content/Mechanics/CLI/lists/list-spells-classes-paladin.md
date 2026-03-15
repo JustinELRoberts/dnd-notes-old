@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Paladin Spells
+created: 2026-03-09T12:15:34.421-04:00
+modified: 2026-03-09T12:15:34.421-04:00
 tags:
-- ttrpg-cli/spell/list/class/paladin
-aliases:
-- "Paladin Spells"
+  - ttrpg-cli/spell/list/class/paladin
+cssclasses: json5e-note
 ---
+
 # Paladin Spells
 
 ## 1st Level

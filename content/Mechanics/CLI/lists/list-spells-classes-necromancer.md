@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Necromancer Spells
+created: 2026-03-09T12:15:34.420-04:00
+modified: 2026-03-09T12:15:34.420-04:00
 tags:
-- ttrpg-cli/spell/list/class/necromancer
-aliases:
-- "Necromancer Spells"
+  - ttrpg-cli/spell/list/class/necromancer
+cssclasses: json5e-note
 ---
+
 # Necromancer Spells
 
 ## Cantrip

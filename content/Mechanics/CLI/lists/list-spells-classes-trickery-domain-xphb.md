@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Trickery Domain
+created: 2026-03-09T12:15:34.425-04:00
+modified: 2026-03-09T12:15:34.425-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/trickery-domain
-aliases:
-- "Spells for Trickery Domain"
+  - ttrpg-cli/spell/list/subclass/trickery-domain
+cssclasses: json5e-note
 ---
+
 # Spells for Trickery Domain
 
 ## 1st Level

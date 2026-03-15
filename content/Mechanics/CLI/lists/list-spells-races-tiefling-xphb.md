@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Tiefling
+created: 2026-03-09T12:15:34.426-04:00
+modified: 2026-03-09T12:15:34.426-04:00
 tags:
-- ttrpg-cli/spell/list/race/tiefling
-aliases:
-- "Spells for Tiefling"
+  - ttrpg-cli/spell/list/race/tiefling
+cssclasses: json5e-note
 ---
+
 # Spells for Tiefling
 
 ## Cantrip

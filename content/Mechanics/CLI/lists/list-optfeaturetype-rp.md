@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Renown Perk
+created: 2026-03-09T12:15:34.405-04:00
+modified: 2026-03-09T12:15:34.405-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/phb
-aliases:
-- "Renown Perk"
+  - ttrpg-cli/compendium/src/5e/phb
+cssclasses: json5e-note
 ---
+
 # Renown Perk
 *Source: Player's Handbook, Eberron: Forge of the Artificer* 
 

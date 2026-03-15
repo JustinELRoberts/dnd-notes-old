@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Mark of Sentinel
+created: 2026-03-09T12:15:34.429-04:00
+modified: 2026-03-09T12:15:34.429-04:00
 tags:
-- ttrpg-cli/spell/list/feat/mark-of-sentinel
-aliases:
-- "Spells for Mark of Sentinel"
+  - ttrpg-cli/spell/list/feat/mark-of-sentinel
+cssclasses: json5e-note
 ---
+
 # Spells for Mark of Sentinel
 
 ## 1st Level

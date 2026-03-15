@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Commander's Steed
+created: 2026-03-09T12:15:34.432-04:00
+modified: 2026-03-09T12:15:34.432-04:00
 tags:
-- ttrpg-cli/spell/list/optfeature/commanders-steed
-aliases:
-- "Spells for Commander's Steed"
+  - ttrpg-cli/spell/list/optfeature/commanders-steed
+cssclasses: json5e-note
 ---
+
 # Spells for Commander's Steed
 
 ## 2nd Level

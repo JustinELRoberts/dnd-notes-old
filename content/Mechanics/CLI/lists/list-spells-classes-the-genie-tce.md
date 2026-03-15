@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for The Genie
+created: 2026-03-09T12:15:34.425-04:00
+modified: 2026-03-09T12:15:34.425-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/the-genie
-aliases:
-- "Spells for The Genie"
+  - ttrpg-cli/spell/list/subclass/the-genie
+cssclasses: json5e-note
 ---
+
 # Spells for The Genie
 
 ## 1st Level

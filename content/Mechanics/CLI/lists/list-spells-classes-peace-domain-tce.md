@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Peace Domain
+created: 2026-03-09T12:15:34.430-04:00
+modified: 2026-03-09T12:15:34.430-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/peace-domain
-aliases:
-- "Spells for Peace Domain"
+  - ttrpg-cli/spell/list/subclass/peace-domain
+cssclasses: json5e-note
 ---
+
 # Spells for Peace Domain
 
 ## 1st Level

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Warmage Spells
+created: 2026-03-09T12:15:34.421-04:00
+modified: 2026-03-09T12:15:34.421-04:00
 tags:
-- ttrpg-cli/spell/list/class/warmage
-aliases:
-- "Warmage Spells"
+  - ttrpg-cli/spell/list/class/warmage
+cssclasses: json5e-note
 ---
+
 # Warmage Spells
 
 ## Cantrip

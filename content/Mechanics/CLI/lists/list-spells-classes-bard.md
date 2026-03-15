@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Bard Spells
+created: 2026-03-09T12:15:34.421-04:00
+modified: 2026-03-09T12:15:34.421-04:00
 tags:
-- ttrpg-cli/spell/list/class/bard
-aliases:
-- "Bard Spells"
+  - ttrpg-cli/spell/list/class/bard
+cssclasses: json5e-note
 ---
+
 # Bard Spells
 
 ## Cantrip

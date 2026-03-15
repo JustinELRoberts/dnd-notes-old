@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Kobold
+created: 2026-03-09T12:15:34.429-04:00
+modified: 2026-03-09T12:15:34.429-04:00
 tags:
-- ttrpg-cli/spell/list/race/kobold
-aliases:
-- "Spells for Kobold"
+  - ttrpg-cli/spell/list/race/kobold
+cssclasses: json5e-note
 ---
+
 # Spells for Kobold
 
 ## Cantrip

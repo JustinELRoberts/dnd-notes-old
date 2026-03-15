@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Mark of Detection
+created: 2026-03-09T12:15:34.433-04:00
+modified: 2026-03-09T12:15:34.433-04:00
 tags:
-- ttrpg-cli/spell/list/feat/mark-of-detection
-aliases:
-- "Spells for Mark of Detection"
+  - ttrpg-cli/spell/list/feat/mark-of-detection
+cssclasses: json5e-note
 ---
+
 # Spells for Mark of Detection
 
 ## 1st Level

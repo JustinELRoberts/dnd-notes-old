@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Misty Visions
+created: 2026-03-09T12:15:34.430-04:00
+modified: 2026-03-09T12:15:34.430-04:00
 tags:
-- ttrpg-cli/spell/list/optfeature/misty-visions
-aliases:
-- "Spells for Misty Visions"
+  - ttrpg-cli/spell/list/optfeature/misty-visions
+cssclasses: json5e-note
 ---
+
 # Spells for Misty Visions
 
 ## 1st Level

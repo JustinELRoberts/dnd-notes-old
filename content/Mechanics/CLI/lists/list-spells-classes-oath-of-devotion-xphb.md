@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Oath of Devotion
+created: 2026-03-09T12:15:34.424-04:00
+modified: 2026-03-09T12:15:34.424-04:00
 tags:
-- ttrpg-cli/spell/list/subclass/oath-of-devotion
-aliases:
-- "Spells for Oath of Devotion"
+  - ttrpg-cli/spell/list/subclass/oath-of-devotion
+cssclasses: json5e-note
 ---
+
 # Spells for Oath of Devotion
 
 ## 1st Level

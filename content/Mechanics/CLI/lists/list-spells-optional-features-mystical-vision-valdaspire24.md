@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells for Mystical Vision
+created: 2026-03-09T12:15:34.430-04:00
+modified: 2026-03-09T12:15:34.430-04:00
 tags:
-- ttrpg-cli/spell/list/optfeature/mystical-vision
-aliases:
-- "Spells for Mystical Vision"
+  - ttrpg-cli/spell/list/optfeature/mystical-vision
+cssclasses: json5e-note
 ---
+
 # Spells for Mystical Vision
 
 ## 1st Level
