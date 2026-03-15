@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-background
+publish: true
+aliases: House Vadalis Heir
+created: 2026-03-09T12:15:34.041-04:00
+modified: 2026-03-09T12:15:34.041-04:00
 tags:
-- ttrpg-cli/background
-- ttrpg-cli/compendium/src/5e/efa
-aliases:
-- "House Vadalis Heir"
+  - ttrpg-cli/background
+  - ttrpg-cli/compendium/src/5e/efa
+cssclasses: json5e-background
 ---
+
 # House Vadalis Heir
 *Source: Eberron: Forge of the Artificer p. 33*  
 ![](Mechanics/CLI/backgrounds/img/house-vadalis-heir.webp#right)

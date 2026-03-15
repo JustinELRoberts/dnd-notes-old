@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-background
+publish: true
+aliases: Sailor
+created: 2026-03-09T12:15:34.052-04:00
+modified: 2026-03-09T12:15:34.052-04:00
 tags:
-- ttrpg-cli/background
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Sailor"
+  - ttrpg-cli/background
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-background
 ---
+
 # Sailor
 *Source: Player's Handbook (2024) p. 184*  
 ![](Mechanics/CLI/backgrounds/img/sailor.webp#right)

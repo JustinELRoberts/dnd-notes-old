@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-background
+publish: true
+aliases: House Lyrandar Heir
+created: 2026-03-09T12:15:33.867-04:00
+modified: 2026-03-09T12:15:33.867-04:00
 tags:
-- ttrpg-cli/background
-- ttrpg-cli/compendium/src/5e/efa
-aliases:
-- "House Lyrandar Heir"
+  - ttrpg-cli/background
+  - ttrpg-cli/compendium/src/5e/efa
+cssclasses: json5e-background
 ---
+
 # House Lyrandar Heir
 *Source: Eberron: Forge of the Artificer p. 29*  
 ![](Mechanics/CLI/backgrounds/img/house-lyrandar-heir.webp#right)

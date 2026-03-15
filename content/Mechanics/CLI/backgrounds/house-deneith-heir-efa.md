@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-background
+publish: true
+aliases: House Deneith Heir
+created: 2026-03-09T12:15:33.888-04:00
+modified: 2026-03-09T12:15:33.888-04:00
 tags:
-- ttrpg-cli/background
-- ttrpg-cli/compendium/src/5e/efa
-aliases:
-- "House Deneith Heir"
+  - ttrpg-cli/background
+  - ttrpg-cli/compendium/src/5e/efa
+cssclasses: json5e-background
 ---
+
 # House Deneith Heir
 *Source: Eberron: Forge of the Artificer p. 27*  
 ![](Mechanics/CLI/backgrounds/img/house-deneith-heir.webp#right)

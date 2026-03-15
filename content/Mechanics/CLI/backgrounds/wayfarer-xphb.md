@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-background
+publish: true
+aliases: Wayfarer
+created: 2026-03-09T12:15:34.011-04:00
+modified: 2026-03-09T12:15:34.011-04:00
 tags:
-- ttrpg-cli/background
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Wayfarer"
+  - ttrpg-cli/background
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-background
 ---
+
 # Wayfarer
 *Source: Player's Handbook (2024) p. 185*  
 ![](Mechanics/CLI/backgrounds/img/wayfarer.webp#right)

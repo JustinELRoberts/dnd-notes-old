@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-background
+publish: true
+aliases: Soldier
+created: 2026-03-09T12:15:33.890-04:00
+modified: 2026-03-09T12:15:33.890-04:00
 tags:
-- ttrpg-cli/background
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Soldier"
+  - ttrpg-cli/background
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-background
 ---
+
 # Soldier
 *Source: Player's Handbook (2024) p. 185. Available in the Free Rules (2024)*  
 ![](Mechanics/CLI/backgrounds/img/soldier.webp#right)

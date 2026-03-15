@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-background
+publish: true
+aliases: Aberrant Heir
+created: 2026-03-09T12:15:34.100-04:00
+modified: 2026-03-09T12:15:34.100-04:00
 tags:
-- ttrpg-cli/background
-- ttrpg-cli/compendium/src/5e/efa
-aliases:
-- "Aberrant Heir"
+  - ttrpg-cli/background
+  - ttrpg-cli/compendium/src/5e/efa
+cssclasses: json5e-background
 ---
+
 # Aberrant Heir
 *Source: Eberron: Forge of the Artificer p. 25*  
 ![](Mechanics/CLI/backgrounds/img/aberrant-heir.webp#right)

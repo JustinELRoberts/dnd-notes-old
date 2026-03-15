@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-background
+publish: true
+aliases: House Cannith Heir
+created: 2026-03-09T12:15:33.791-04:00
+modified: 2026-03-09T12:15:33.791-04:00
 tags:
-- ttrpg-cli/background
-- ttrpg-cli/compendium/src/5e/efa
-aliases:
-- "House Cannith Heir"
+  - ttrpg-cli/background
+  - ttrpg-cli/compendium/src/5e/efa
+cssclasses: json5e-background
 ---
+
 # House Cannith Heir
 *Source: Eberron: Forge of the Artificer p. 27*  
 ![](Mechanics/CLI/backgrounds/img/house-cannith-heir.webp#right)

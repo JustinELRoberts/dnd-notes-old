@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-background
+publish: true
+aliases: Farmer
+created: 2026-03-09T12:15:34.010-04:00
+modified: 2026-03-09T12:15:34.010-04:00
 tags:
-- ttrpg-cli/background
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Farmer"
+  - ttrpg-cli/background
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-background
 ---
+
 # Farmer
 *Source: Player's Handbook (2024) p. 180*  
 ![](Mechanics/CLI/backgrounds/img/farmer.webp#right)

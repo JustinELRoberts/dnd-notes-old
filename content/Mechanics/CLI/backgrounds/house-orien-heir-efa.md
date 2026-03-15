@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-background
+publish: true
+aliases: House Orien Heir
+created: 2026-03-09T12:15:33.909-04:00
+modified: 2026-03-09T12:15:33.909-04:00
 tags:
-- ttrpg-cli/background
-- ttrpg-cli/compendium/src/5e/efa
-aliases:
-- "House Orien Heir"
+  - ttrpg-cli/background
+  - ttrpg-cli/compendium/src/5e/efa
+cssclasses: json5e-background
 ---
+
 # House Orien Heir
 *Source: Eberron: Forge of the Artificer p. 30*  
 ![](Mechanics/CLI/backgrounds/img/house-orien-heir.webp#right)
