@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Ring of Resistance
+created: 2026-03-09T12:15:34.129-04:00
+modified: 2026-03-09T12:15:34.129-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/rare
-- ttrpg-cli/item/tier/major
-- ttrpg-cli/item/wondrous/ring
-aliases:
-- "Ring of Resistance"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/rare
+  - ttrpg-cli/item/tier/major
+  - ttrpg-cli/item/wondrous/ring
+cssclasses: json5e-item
 ---
+
 # Ring of Resistance
 *Ring, major, rare (requires attunement)*  
 ![](Mechanics/CLI/items/img/ring-of-resistance.webp#right)

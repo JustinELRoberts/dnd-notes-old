@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Mace of Smiting
+created: 2026-03-09T12:15:34.047-04:00
+modified: 2026-03-09T12:15:34.047-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/rare
-- ttrpg-cli/item/tier/major
-- ttrpg-cli/item/weapon/melee
-- ttrpg-cli/item/weapon/simple
-aliases:
-- "Mace of Smiting"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/rare
+  - ttrpg-cli/item/tier/major
+  - ttrpg-cli/item/weapon/melee
+  - ttrpg-cli/item/weapon/simple
+cssclasses: json5e-item
 ---
+
 # Mace of Smiting
 *Weapon ([mace](Mechanics/CLI/items/mace-xphb.md)), major, rare*  
 ![](Mechanics/CLI/items/img/mace-of-smiting.webp#right)

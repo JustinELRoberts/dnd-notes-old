@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Crimson Compass
+created: 2026-03-09T12:15:33.899-04:00
+modified: 2026-03-09T12:15:33.899-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/item/rarity/uncommon
-aliases:
-- "Crimson Compass"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/item/rarity/uncommon
+cssclasses: json5e-item
 ---
+
 # Crimson Compass
 *Wondrous item, uncommon*  
 

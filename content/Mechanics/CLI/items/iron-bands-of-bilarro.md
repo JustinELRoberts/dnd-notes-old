@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Iron Bands of Bilarro
+created: 2026-03-09T12:15:34.049-04:00
+modified: 2026-03-09T12:15:34.049-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/rare
-- ttrpg-cli/item/tier/major
-aliases:
-- "Iron Bands of Bilarro"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/rare
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # Iron Bands of Bilarro
 *Wondrous item, major, rare*  
 ![](Mechanics/CLI/items/img/iron-bands-of-bilarro.webp#right)

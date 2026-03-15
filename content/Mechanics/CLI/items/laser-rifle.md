@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Laser Rifle
+created: 2026-03-09T12:15:34.119-04:00
+modified: 2026-03-09T12:15:34.119-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/age/futuristic
-- ttrpg-cli/item/rarity/none
-- ttrpg-cli/item/weapon/martial
-- ttrpg-cli/item/weapon/ranged
-aliases:
-- "Laser Rifle"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/age/futuristic
+  - ttrpg-cli/item/rarity/none
+  - ttrpg-cli/item/weapon/martial
+  - ttrpg-cli/item/weapon/ranged
+cssclasses: json5e-item
 ---
+
 # Laser Rifle
 *Weapon*  
 

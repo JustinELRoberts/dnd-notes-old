@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Sled
+created: 2026-03-09T12:15:33.953-04:00
+modified: 2026-03-09T12:15:33.953-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/item/rarity/none
-- ttrpg-cli/item/vehicle/land
-aliases:
-- "Sled"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/item/rarity/none
+  - ttrpg-cli/item/vehicle/land
+cssclasses: json5e-item
 ---
+
 # Sled
 *Vehicle (land)*  
 

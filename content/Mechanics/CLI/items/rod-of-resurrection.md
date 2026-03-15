@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Rod of Resurrection
+created: 2026-03-09T12:15:34.032-04:00
+modified: 2026-03-09T12:15:34.032-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/legendary
-- ttrpg-cli/item/tier/major
-- ttrpg-cli/item/wondrous/rod
-aliases:
-- "Rod of Resurrection"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/legendary
+  - ttrpg-cli/item/tier/major
+  - ttrpg-cli/item/wondrous/rod
+cssclasses: json5e-item
 ---
+
 # Rod of Resurrection
 *Rod, major, legendary (requires attunement by a cleric, druid, or paladin)*  
 ![](Mechanics/CLI/items/img/rod-of-resurrection.webp#right)

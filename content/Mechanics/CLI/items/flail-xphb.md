@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Flail
+created: 2026-03-09T12:15:33.890-04:00
+modified: 2026-03-09T12:15:33.890-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/item/rarity/none
-- ttrpg-cli/item/weapon/martial
-- ttrpg-cli/item/weapon/melee
-aliases:
-- "Flail"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/item/rarity/none
+  - ttrpg-cli/item/weapon/martial
+  - ttrpg-cli/item/weapon/melee
+cssclasses: json5e-item
 ---
+
 # Flail
 *Weapon*  
 ![](Mechanics/CLI/items/img/flail.webp#right)

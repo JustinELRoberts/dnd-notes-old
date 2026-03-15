@@ -1,24 +1,19 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Defender Defender Double-Bladed Scimitar Defender Greatsword Defender Longsword Defender Rapier Defender Scimitar Defender Shortsword
+created: 2026-03-09T12:15:33.931-04:00
+modified: 2026-03-09T12:15:33.931-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/legendary
-- ttrpg-cli/item/tier/major
-- ttrpg-cli/item/weapon/martial
-- ttrpg-cli/item/weapon/melee
-- ttrpg-cli/item/wondrous/generic-variant
-aliases:
-- "Defender"
-- "Defender Double-Bladed Scimitar"
-- "Defender Greatsword"
-- "Defender Longsword"
-- "Defender Rapier"
-- "Defender Scimitar"
-- "Defender Shortsword"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/legendary
+  - ttrpg-cli/item/tier/major
+  - ttrpg-cli/item/weapon/martial
+  - ttrpg-cli/item/weapon/melee
+  - ttrpg-cli/item/wondrous/generic-variant
+cssclasses: json5e-item
 ---
+
 # Defender
 *Major, legendary (requires attunement)*  
 ![Defender (Greatsword)](Mechanics/CLI/items/img/defender.webp#right)

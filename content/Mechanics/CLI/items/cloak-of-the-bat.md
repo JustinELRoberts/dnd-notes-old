@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Cloak of the Bat
+created: 2026-03-09T12:15:33.978-04:00
+modified: 2026-03-09T12:15:33.978-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/rare
-- ttrpg-cli/item/tier/major
-aliases:
-- "Cloak of the Bat"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/rare
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # Cloak of the Bat
 *Wondrous item, major, rare (requires attunement)*  
 

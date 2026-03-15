@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Exotic Saddle
+created: 2026-03-09T12:15:33.998-04:00
+modified: 2026-03-09T12:15:33.998-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/item/gear/tack-and-harness
-- ttrpg-cli/item/rarity/none
-aliases:
-- "Exotic Saddle"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/item/gear/tack-and-harness
+  - ttrpg-cli/item/rarity/none
+cssclasses: json5e-item
 ---
+
 # Exotic Saddle
 *Tack and harness*  
 

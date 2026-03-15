@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Survival Mantle
+created: 2026-03-09T12:15:33.853-04:00
+modified: 2026-03-09T12:15:33.853-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/vgm
-- ttrpg-cli/item/armor/medium
-- ttrpg-cli/item/rarity/unknown
-aliases:
-- "Survival Mantle"
+  - ttrpg-cli/compendium/src/5e/vgm
+  - ttrpg-cli/item/armor/medium
+  - ttrpg-cli/item/rarity/unknown
+cssclasses: json5e-item
 ---
+
 # Survival Mantle
 *Medium armor*  
 

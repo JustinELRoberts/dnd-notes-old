@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Stone of Controlling Earth Elementals
+created: 2026-03-09T12:15:34.061-04:00
+modified: 2026-03-09T12:15:34.061-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/rare
-- ttrpg-cli/item/tier/major
-aliases:
-- "Stone of Controlling Earth Elementals"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/rare
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # Stone of Controlling Earth Elementals
 *Wondrous item, major, rare*  
 ![](Mechanics/CLI/items/img/stone-of-controlling-earth-elementals.webp#right)

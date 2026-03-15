@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Fate Deck
+created: 2026-03-09T12:15:34.122-04:00
+modified: 2026-03-09T12:15:34.122-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/item/rarity/very-rare
-aliases:
-- "Fate Deck"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/item/rarity/very-rare
+cssclasses: json5e-item
 ---
+
 # Fate Deck
 *Wondrous item, very rare*  
 

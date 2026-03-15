@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Dice Set
+created: 2026-03-09T12:15:34.050-04:00
+modified: 2026-03-09T12:15:34.050-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/item/gear/gaming-set
-- ttrpg-cli/item/rarity/none
-aliases:
-- "Dice Set"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/item/gear/gaming-set
+  - ttrpg-cli/item/rarity/none
+cssclasses: json5e-item
 ---
+
 # Dice Set
 *Gaming set*  
 

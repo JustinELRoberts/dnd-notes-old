@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: +1 Moon Sickle
+created: 2026-03-09T12:15:33.923-04:00
+modified: 2026-03-09T12:15:33.923-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/uncommon
-- ttrpg-cli/item/weapon/melee
-- ttrpg-cli/item/weapon/simple
-aliases:
-- "+1 Moon Sickle"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/uncommon
+  - ttrpg-cli/item/weapon/melee
+  - ttrpg-cli/item/weapon/simple
+cssclasses: json5e-item
 ---
+
 # +1 Moon Sickle
 *Weapon ([sickle](Mechanics/CLI/items/sickle-xphb.md)), uncommon (requires attunement by a druid or ranger)*  
 

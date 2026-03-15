@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Lightning Absorbing Tattoo
+created: 2026-03-09T12:15:34.091-04:00
+modified: 2026-03-09T12:15:34.091-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/very-rare
-- ttrpg-cli/item/wondrous/tattoo
-aliases:
-- "Lightning Absorbing Tattoo"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/very-rare
+  - ttrpg-cli/item/wondrous/tattoo
+cssclasses: json5e-item
 ---
+
 # Lightning Absorbing Tattoo
 *Wondrous item (tattoo), very rare (requires attunement)*  
 

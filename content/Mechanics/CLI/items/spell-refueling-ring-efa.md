@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Spell-Refueling Ring
+created: 2026-03-09T12:15:33.923-04:00
+modified: 2026-03-09T12:15:33.923-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/uncommon
-- ttrpg-cli/item/wondrous/ring
-aliases:
-- "Spell-Refueling Ring"
+  - ttrpg-cli/compendium/src/5e/efa
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/uncommon
+  - ttrpg-cli/item/wondrous/ring
+cssclasses: json5e-item
 ---
+
 # Spell-Refueling Ring
 *Ring, uncommon (requires attunement by a spellcaster)*  
 

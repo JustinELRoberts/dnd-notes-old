@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Pipes of Haunting
+created: 2026-03-09T12:15:33.892-04:00
+modified: 2026-03-09T12:15:33.892-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/gear/instrument
-- ttrpg-cli/item/rarity/uncommon
-- ttrpg-cli/item/tier/major
-aliases:
-- "Pipes of Haunting"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/gear/instrument
+  - ttrpg-cli/item/rarity/uncommon
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # Pipes of Haunting
 *Wondrous item, instrument, major, uncommon*  
 ![](Mechanics/CLI/items/img/pipes-of-haunting.webp#right)

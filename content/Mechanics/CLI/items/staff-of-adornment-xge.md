@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Staff of Adornment
+created: 2026-03-09T12:15:33.997-04:00
+modified: 2026-03-09T12:15:33.997-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/item/rarity/common
-- ttrpg-cli/item/tier/minor
-- ttrpg-cli/item/weapon/simple
-aliases:
-- "Staff of Adornment"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/item/rarity/common
+  - ttrpg-cli/item/tier/minor
+  - ttrpg-cli/item/weapon/simple
+cssclasses: json5e-item
 ---
+
 # Staff of Adornment
 *Staff, weapon, minor, common*  
 

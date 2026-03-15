@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Efreeti Chain
+created: 2026-03-09T12:15:33.802-04:00
+modified: 2026-03-09T12:15:33.802-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/armor/heavy
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/legendary
-- ttrpg-cli/item/tier/major
-aliases:
-- "Efreeti Chain"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/armor/heavy
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/legendary
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # Efreeti Chain
 *Heavy armor ([chain mail](Mechanics/CLI/items/chain-mail-xphb.md)), major, legendary (requires attunement)*  
 ![](Mechanics/CLI/items/img/efreeti-chain.webp#right)

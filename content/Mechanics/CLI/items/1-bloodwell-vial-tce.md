@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: +1 Bloodwell Vial
+created: 2026-03-09T12:15:34.127-04:00
+modified: 2026-03-09T12:15:34.127-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/gear/spellcasting-focus
-- ttrpg-cli/item/rarity/uncommon
-aliases:
-- "+1 Bloodwell Vial"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/gear/spellcasting-focus
+  - ttrpg-cli/item/rarity/uncommon
+cssclasses: json5e-item
 ---
+
 # +1 Bloodwell Vial
 *Wondrous item, spellcasting focus, uncommon (requires attunement by a sorcerer)*  
 

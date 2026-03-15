@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Avia-Ra Sunstaff
+created: 2026-03-09T12:15:34.009-04:00
+modified: 2026-03-09T12:15:34.009-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24extras
-- ttrpg-cli/item/rarity/none
-- ttrpg-cli/item/weapon/ranged
-- ttrpg-cli/item/weapon/simple
-aliases:
-- "Avia-Ra Sunstaff"
+  - ttrpg-cli/compendium/src/5e/valdaspire24extras
+  - ttrpg-cli/item/rarity/none
+  - ttrpg-cli/item/weapon/ranged
+  - ttrpg-cli/item/weapon/simple
+cssclasses: json5e-item
 ---
+
 # Avia-Ra Sunstaff
 *Weapon*  
 

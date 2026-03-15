@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Soul Bag
+created: 2026-03-09T12:15:33.771-04:00
+modified: 2026-03-09T12:15:33.771-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/item/rarity/very-rare
-- ttrpg-cli/item/wondrous/other
-aliases:
-- "Soul Bag"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/item/rarity/very-rare
+  - ttrpg-cli/item/wondrous/other
+cssclasses: json5e-item
 ---
+
 # Soul Bag
 *Very rare*  
 

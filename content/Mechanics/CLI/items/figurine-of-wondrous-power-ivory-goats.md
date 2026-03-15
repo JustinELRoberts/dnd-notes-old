@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Figurine of Wondrous Power, Ivory Goats
+created: 2026-03-09T12:15:34.088-04:00
+modified: 2026-03-09T12:15:34.088-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/rare
-- ttrpg-cli/item/tier/major
-aliases:
-- "Figurine of Wondrous Power, Ivory Goats"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/rare
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # Figurine of Wondrous Power, Ivory Goats
 *Wondrous item, major, rare*  
 

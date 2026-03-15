@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Platinum bracelet set with a sapphire
+created: 2026-03-09T12:15:34.052-04:00
+modified: 2026-03-09T12:15:34.052-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/gear/treasure-art-object
-- ttrpg-cli/item/rarity/none
-aliases:
-- "Platinum bracelet set with a sapphire"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/gear/treasure-art-object
+  - ttrpg-cli/item/rarity/none
+cssclasses: json5e-item
 ---
+
 # Platinum bracelet set with a sapphire
 *Treasure (art object)*  
 

@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Potions of Healing
+created: 2026-03-09T12:15:33.830-04:00
+modified: 2026-03-09T12:15:33.830-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/varies
-- ttrpg-cli/item/wondrous/potion
-aliases:
-- "Potions of Healing"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/varies
+  - ttrpg-cli/item/wondrous/potion
+cssclasses: json5e-item
 ---
+
 # Potions of Healing
 *Potion*  
 

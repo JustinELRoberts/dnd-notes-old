@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Boots of the Winding Path
+created: 2026-03-09T12:15:33.888-04:00
+modified: 2026-03-09T12:15:33.888-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/uncommon
-aliases:
-- "Boots of the Winding Path"
+  - ttrpg-cli/compendium/src/5e/efa
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/uncommon
+cssclasses: json5e-item
 ---
+
 # Boots of the Winding Path
 *Wondrous item, uncommon (requires attunement)*  
 

@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Cheese (wedge)
+created: 2026-03-09T12:15:34.039-04:00
+modified: 2026-03-09T12:15:34.039-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/item/gear/food-and-drink
-- ttrpg-cli/item/rarity/none
-aliases:
-- "Cheese (wedge)"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/item/gear/food-and-drink
+  - ttrpg-cli/item/rarity/none
+cssclasses: json5e-item
 ---
+
 # Cheese (wedge)
 *Food and drink*  
 

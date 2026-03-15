@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Turquoise
+created: 2026-03-09T12:15:33.817-04:00
+modified: 2026-03-09T12:15:33.817-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/gear/treasure-gemstone
-- ttrpg-cli/item/rarity/none
-aliases:
-- "Turquoise"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/gear/treasure-gemstone
+  - ttrpg-cli/item/rarity/none
+cssclasses: json5e-item
 ---
+
 # Turquoise
 *Treasure (gemstone)*  
 

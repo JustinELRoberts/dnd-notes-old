@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Manual of Bodily Health
+created: 2026-03-09T12:15:33.868-04:00
+modified: 2026-03-09T12:15:33.868-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/very-rare
-- ttrpg-cli/item/tier/major
-aliases:
-- "Manual of Bodily Health"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/very-rare
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # Manual of Bodily Health
 *Wondrous item, major, very rare*  
 ![](Mechanics/CLI/items/img/manual-of-bodily-health.webp#right)

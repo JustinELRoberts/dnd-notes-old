@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Truth Serum
+created: 2026-03-09T12:15:34.104-04:00
+modified: 2026-03-09T12:15:34.104-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/gear/
-- ttrpg-cli/item/rarity/none
-aliases:
-- "Truth Serum"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/gear/
+  - ttrpg-cli/item/rarity/none
+cssclasses: json5e-item
 ---
+
 # Truth Serum
 *Adventuring gear, poison (ingested)*  
 

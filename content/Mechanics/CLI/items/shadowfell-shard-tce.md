@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Shadowfell Shard
+created: 2026-03-09T12:15:34.091-04:00
+modified: 2026-03-09T12:15:34.091-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/gear/spellcasting-focus
-- ttrpg-cli/item/rarity/rare
-aliases:
-- "Shadowfell Shard"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/gear/spellcasting-focus
+  - ttrpg-cli/item/rarity/rare
+cssclasses: json5e-item
 ---
+
 # Shadowfell Shard
 *Wondrous item, spellcasting focus, rare (requires attunement by a sorcerer)*  
 ![](Mechanics/CLI/items/img/shadowfell-shard.webp#right)

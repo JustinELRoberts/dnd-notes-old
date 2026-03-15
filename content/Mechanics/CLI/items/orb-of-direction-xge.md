@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Orb of Direction
+created: 2026-03-09T12:15:33.940-04:00
+modified: 2026-03-09T12:15:33.940-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/item/rarity/common
-- ttrpg-cli/item/tier/minor
-aliases:
-- "Orb of Direction"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/item/rarity/common
+  - ttrpg-cli/item/tier/minor
+cssclasses: json5e-item
 ---
+
 # Orb of Direction
 *Wondrous item, minor, common*  
 ![](Mechanics/CLI/items/img/orb-of-direction.webp#right)

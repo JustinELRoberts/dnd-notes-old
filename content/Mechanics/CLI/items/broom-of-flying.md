@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Broom of Flying
+created: 2026-03-09T12:15:33.854-04:00
+modified: 2026-03-09T12:15:33.854-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/uncommon
-- ttrpg-cli/item/tier/major
-aliases:
-- "Broom of Flying"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/uncommon
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # Broom of Flying
 *Wondrous item, major, uncommon*  
 ![](Mechanics/CLI/items/img/broom-of-flying.webp#right)

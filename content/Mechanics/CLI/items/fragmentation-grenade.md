@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Fragmentation Grenade
+created: 2026-03-09T12:15:33.946-04:00
+modified: 2026-03-09T12:15:33.947-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/age/modern
-- ttrpg-cli/item/rarity/none
-- ttrpg-cli/item/weapon/explosive
-aliases:
-- "Fragmentation Grenade"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/age/modern
+  - ttrpg-cli/item/rarity/none
+  - ttrpg-cli/item/weapon/explosive
+cssclasses: json5e-item
 ---
+
 # Fragmentation Grenade
 *Explosive*  
 

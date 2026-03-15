@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Climber's Kit
+created: 2026-03-09T12:15:34.125-04:00
+modified: 2026-03-09T12:15:34.125-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/item/gear/
-- ttrpg-cli/item/rarity/none
-aliases:
-- "Climber's Kit"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/item/gear/
+  - ttrpg-cli/item/rarity/none
+cssclasses: json5e-item
 ---
+
 # Climber's Kit
 *Adventuring gear*  
 

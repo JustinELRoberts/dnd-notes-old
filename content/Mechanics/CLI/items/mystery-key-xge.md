@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Mystery Key
+created: 2026-03-09T12:15:33.827-04:00
+modified: 2026-03-09T12:15:33.827-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/item/rarity/common
-- ttrpg-cli/item/tier/minor
-aliases:
-- "Mystery Key"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/item/rarity/common
+  - ttrpg-cli/item/tier/minor
+cssclasses: json5e-item
 ---
+
 # Mystery Key
 *Wondrous item, minor, common*  
 

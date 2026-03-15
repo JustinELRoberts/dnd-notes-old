@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Embroidered glove set with jewel chips
+created: 2026-03-09T12:15:33.797-04:00
+modified: 2026-03-09T12:15:33.797-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/gear/treasure-art-object
-- ttrpg-cli/item/rarity/none
-aliases:
-- "Embroidered glove set with jewel chips"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/gear/treasure-art-object
+  - ttrpg-cli/item/rarity/none
+cssclasses: json5e-item
 ---
+
 # Embroidered glove set with jewel chips
 *Treasure (art object)*  
 

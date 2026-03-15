@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Nolzur's Marvelous Pigments
+created: 2026-03-09T12:15:33.886-04:00
+modified: 2026-03-09T12:15:33.886-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/very-rare
-- ttrpg-cli/item/tier/minor
-aliases:
-- "Nolzur's Marvelous Pigments"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/very-rare
+  - ttrpg-cli/item/tier/minor
+cssclasses: json5e-item
 ---
+
 # Nolzur's Marvelous Pigments
 *Wondrous item, minor, very rare*  
 ![](Mechanics/CLI/items/img/nolzurs-marvelous-pigments.webp#right)

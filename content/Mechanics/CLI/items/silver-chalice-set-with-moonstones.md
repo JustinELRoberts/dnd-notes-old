@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Silver chalice set with moonstones
+created: 2026-03-09T12:15:33.808-04:00
+modified: 2026-03-09T12:15:33.808-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/gear/treasure-art-object
-- ttrpg-cli/item/rarity/none
-aliases:
-- "Silver chalice set with moonstones"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/gear/treasure-art-object
+  - ttrpg-cli/item/rarity/none
+cssclasses: json5e-item
 ---
+
 # Silver chalice set with moonstones
 *Treasure (art object)*  
 

@@ -1,32 +1,20 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Armor of Necrotic Resistance Breastplate of Necrotic Resistance Chain Mail of Necrotic Resistance Chain Shirt of Necrotic Resistance Half Plate Armor of Necrotic Resistance Hide Armor of Necrotic Resistance Leather Armor of Necrotic Resistance Padded Armor of Necrotic Resistance Plate Armor of Necrotic Resistance Ring Mail of Necrotic Resistance Scale Mail of Necrotic Resistance Spiked Armor of Necrotic Resistance Splint Armor of Necrotic Resistance Studded Leather Armor of Necrotic Resistance
+created: 2026-03-09T12:15:33.805-04:00
+modified: 2026-03-09T12:15:33.805-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/armor/heavy
-- ttrpg-cli/item/armor/light
-- ttrpg-cli/item/armor/medium
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/rare
-- ttrpg-cli/item/tier/major
-- ttrpg-cli/item/wondrous/generic-variant
-aliases:
-- "Armor of Necrotic Resistance"
-- "Breastplate of Necrotic Resistance"
-- "Chain Mail of Necrotic Resistance"
-- "Chain Shirt of Necrotic Resistance"
-- "Half Plate Armor of Necrotic Resistance"
-- "Hide Armor of Necrotic Resistance"
-- "Leather Armor of Necrotic Resistance"
-- "Padded Armor of Necrotic Resistance"
-- "Plate Armor of Necrotic Resistance"
-- "Ring Mail of Necrotic Resistance"
-- "Scale Mail of Necrotic Resistance"
-- "Spiked Armor of Necrotic Resistance"
-- "Splint Armor of Necrotic Resistance"
-- "Studded Leather Armor of Necrotic Resistance"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/armor/heavy
+  - ttrpg-cli/item/armor/light
+  - ttrpg-cli/item/armor/medium
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/rare
+  - ttrpg-cli/item/tier/major
+  - ttrpg-cli/item/wondrous/generic-variant
+cssclasses: json5e-item
 ---
+
 # Armor of Necrotic Resistance
 *Major, rare (requires attunement)*  
 

@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Plate Armor of Etherealness
+created: 2026-03-09T12:15:34.022-04:00
+modified: 2026-03-09T12:15:34.022-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/armor/heavy
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/legendary
-- ttrpg-cli/item/tier/major
-aliases:
-- "Plate Armor of Etherealness"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/armor/heavy
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/legendary
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # Plate Armor of Etherealness
 *Heavy armor ([plate armor](Mechanics/CLI/items/plate-armor-xphb.md)), major, legendary (requires attunement)*  
 

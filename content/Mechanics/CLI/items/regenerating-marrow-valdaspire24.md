@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Regenerating Marrow
+created: 2026-03-09T12:15:33.974-04:00
+modified: 2026-03-09T12:15:33.974-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/item/gear/monstrous-graft
-- ttrpg-cli/item/rarity/rare
-aliases:
-- "Regenerating Marrow"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/item/gear/monstrous-graft
+  - ttrpg-cli/item/rarity/rare
+cssclasses: json5e-item
 ---
+
 # Regenerating Marrow
 *Monstrous graft, rare*  
 

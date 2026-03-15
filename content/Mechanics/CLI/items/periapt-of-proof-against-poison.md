@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Periapt of Proof against Poison
+created: 2026-03-09T12:15:33.963-04:00
+modified: 2026-03-09T12:15:33.963-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/rare
-- ttrpg-cli/item/tier/major
-aliases:
-- "Periapt of Proof against Poison"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/rare
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # Periapt of Proof against Poison
 *Wondrous item, major, rare*  
 

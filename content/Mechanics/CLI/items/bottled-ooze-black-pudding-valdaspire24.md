@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Bottled Ooze (Black Pudding)
+created: 2026-03-09T12:15:34.097-04:00
+modified: 2026-03-09T12:15:34.097-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/item/rarity/uncommon
-aliases:
-- "Bottled Ooze (Black Pudding)"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/item/rarity/uncommon
+cssclasses: json5e-item
 ---
+
 # Bottled Ooze (Black Pudding)
 *Wondrous item, uncommon*  
 

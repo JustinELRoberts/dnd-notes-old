@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Essence of Ether
+created: 2026-03-09T12:15:33.805-04:00
+modified: 2026-03-09T12:15:33.805-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/gear/
-- ttrpg-cli/item/rarity/none
-aliases:
-- "Essence of Ether"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/gear/
+  - ttrpg-cli/item/rarity/none
+cssclasses: json5e-item
 ---
+
 # Essence of Ether
 *Adventuring gear, poison (inhaled)*  
 

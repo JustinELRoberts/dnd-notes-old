@@ -1,24 +1,19 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Holy Avenger Holy Avenger Double-Bladed Scimitar Holy Avenger Greatsword Holy Avenger Longsword Holy Avenger Rapier Holy Avenger Scimitar Holy Avenger Shortsword
+created: 2026-03-09T12:15:34.129-04:00
+modified: 2026-03-09T12:15:34.129-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/legendary
-- ttrpg-cli/item/tier/major
-- ttrpg-cli/item/weapon/martial
-- ttrpg-cli/item/weapon/melee
-- ttrpg-cli/item/wondrous/generic-variant
-aliases:
-- "Holy Avenger"
-- "Holy Avenger Double-Bladed Scimitar"
-- "Holy Avenger Greatsword"
-- "Holy Avenger Longsword"
-- "Holy Avenger Rapier"
-- "Holy Avenger Scimitar"
-- "Holy Avenger Shortsword"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/legendary
+  - ttrpg-cli/item/tier/major
+  - ttrpg-cli/item/weapon/martial
+  - ttrpg-cli/item/weapon/melee
+  - ttrpg-cli/item/wondrous/generic-variant
+cssclasses: json5e-item
 ---
+
 # Holy Avenger
 *Major, legendary (requires attunement by a paladin)*  
 ![Holy Avenger (Greatsword)](Mechanics/CLI/items/img/holy-avenger.webp#right)

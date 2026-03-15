@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Wand of Polymorph
+created: 2026-03-09T12:15:33.975-04:00
+modified: 2026-03-09T12:15:33.975-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/very-rare
-- ttrpg-cli/item/tier/major
-- ttrpg-cli/item/wondrous/wand
-aliases:
-- "Wand of Polymorph"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/very-rare
+  - ttrpg-cli/item/tier/major
+  - ttrpg-cli/item/wondrous/wand
+cssclasses: json5e-item
 ---
+
 # Wand of Polymorph
 *Wand, major, very rare (requires attunement by a spellcaster)*  
 ![](Mechanics/CLI/items/img/wand-of-polymorph.webp#right)

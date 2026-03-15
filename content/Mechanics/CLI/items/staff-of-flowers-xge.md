@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Staff of Flowers
+created: 2026-03-09T12:15:33.969-04:00
+modified: 2026-03-09T12:15:33.969-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/item/rarity/common
-- ttrpg-cli/item/tier/minor
-- ttrpg-cli/item/weapon/simple
-aliases:
-- "Staff of Flowers"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/item/rarity/common
+  - ttrpg-cli/item/tier/minor
+  - ttrpg-cli/item/weapon/simple
+cssclasses: json5e-item
 ---
+
 # Staff of Flowers
 *Staff, weapon, minor, common*  
 

@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Cap of Water Breathing
+created: 2026-03-09T12:15:34.008-04:00
+modified: 2026-03-09T12:15:34.008-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/uncommon
-- ttrpg-cli/item/tier/minor
-aliases:
-- "Cap of Water Breathing"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/uncommon
+  - ttrpg-cli/item/tier/minor
+cssclasses: json5e-item
 ---
+
 # Cap of Water Breathing
 *Wondrous item, minor, uncommon*  
 

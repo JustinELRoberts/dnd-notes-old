@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Silk robe with gold embroidery
+created: 2026-03-09T12:15:33.916-04:00
+modified: 2026-03-09T12:15:33.916-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/gear/treasure-art-object
-- ttrpg-cli/item/rarity/none
-aliases:
-- "Silk robe with gold embroidery"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/gear/treasure-art-object
+  - ttrpg-cli/item/rarity/none
+cssclasses: json5e-item
 ---
+
 # Silk robe with gold embroidery
 *Treasure (art object)*  
 

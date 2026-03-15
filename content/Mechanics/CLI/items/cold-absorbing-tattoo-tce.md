@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Cold Absorbing Tattoo
+created: 2026-03-09T12:15:34.135-04:00
+modified: 2026-03-09T12:15:34.135-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/very-rare
-- ttrpg-cli/item/wondrous/tattoo
-aliases:
-- "Cold Absorbing Tattoo"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/very-rare
+  - ttrpg-cli/item/wondrous/tattoo
+cssclasses: json5e-item
 ---
+
 # Cold Absorbing Tattoo
 *Wondrous item (tattoo), very rare (requires attunement)*  
 

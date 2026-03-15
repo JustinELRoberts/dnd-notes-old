@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Heward's Handy Haversack
+created: 2026-03-09T12:15:34.045-04:00
+modified: 2026-03-09T12:15:34.045-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/rare
-- ttrpg-cli/item/tier/minor
-aliases:
-- "Heward's Handy Haversack"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/rare
+  - ttrpg-cli/item/tier/minor
+cssclasses: json5e-item
 ---
+
 # Heward's Handy Haversack
 *Wondrous item, minor, rare*  
 ![](Mechanics/CLI/items/img/hewards-handy-haversack.webp#right)

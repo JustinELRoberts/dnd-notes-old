@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Helm of Brilliance
+created: 2026-03-09T12:15:33.793-04:00
+modified: 2026-03-09T12:15:33.793-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/very-rare
-- ttrpg-cli/item/tier/major
-aliases:
-- "Helm of Brilliance"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/very-rare
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # Helm of Brilliance
 *Wondrous item, major, very rare (requires attunement)*  
 ![](Mechanics/CLI/items/img/helm-of-brilliance.webp#right)

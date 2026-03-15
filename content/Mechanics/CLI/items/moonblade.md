@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Moonblade
+created: 2026-03-09T12:15:33.775-04:00
+modified: 2026-03-09T12:15:33.775-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/legendary
-- ttrpg-cli/item/weapon/martial
-- ttrpg-cli/item/weapon/melee
-aliases:
-- "Moonblade"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/legendary
+  - ttrpg-cli/item/weapon/martial
+  - ttrpg-cli/item/weapon/melee
+cssclasses: json5e-item
 ---
+
 # Moonblade
 *Weapon ([longsword](Mechanics/CLI/items/longsword-xphb.md)), legendary (requires attunement by an elf or half-elf of neutral good alignment)*  
 ![Moonblade (Longsword)](Mechanics/CLI/items/img/moonblade.webp#right)

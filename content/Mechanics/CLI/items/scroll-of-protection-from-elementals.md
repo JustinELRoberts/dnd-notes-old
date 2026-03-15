@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Scroll of Protection from Elementals
+created: 2026-03-09T12:15:33.885-04:00
+modified: 2026-03-09T12:15:33.885-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/rare
-- ttrpg-cli/item/tier/minor
-- ttrpg-cli/item/wondrous/scroll
-aliases:
-- "Scroll of Protection from Elementals"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/rare
+  - ttrpg-cli/item/tier/minor
+  - ttrpg-cli/item/wondrous/scroll
+cssclasses: json5e-item
 ---
+
 # Scroll of Protection from Elementals
 *Scroll, minor, rare*  
 

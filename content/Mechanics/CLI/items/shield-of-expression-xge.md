@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Shield of Expression
+created: 2026-03-09T12:15:33.958-04:00
+modified: 2026-03-09T12:15:33.958-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/item/rarity/common
-- ttrpg-cli/item/shield/
-- ttrpg-cli/item/tier/minor
-aliases:
-- "Shield of Expression"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/item/rarity/common
+  - ttrpg-cli/item/shield/
+  - ttrpg-cli/item/tier/minor
+cssclasses: json5e-item
 ---
+
 # Shield of Expression
 *Armor ([shield](Mechanics/CLI/items/shield-xphb.md)), minor, common*  
 

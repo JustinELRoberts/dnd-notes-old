@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Helm of Comprehending Languages
+created: 2026-03-09T12:15:34.031-04:00
+modified: 2026-03-09T12:15:34.031-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/uncommon
-- ttrpg-cli/item/tier/minor
-aliases:
-- "Helm of Comprehending Languages"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/uncommon
+  - ttrpg-cli/item/tier/minor
+cssclasses: json5e-item
 ---
+
 # Helm of Comprehending Languages
 *Wondrous item, minor, uncommon*  
 ![](Mechanics/CLI/items/img/helm-of-comprehending-languages.webp#right)

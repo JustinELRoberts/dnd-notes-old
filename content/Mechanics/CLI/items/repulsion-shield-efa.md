@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Repulsion Shield
+created: 2026-03-09T12:15:33.883-04:00
+modified: 2026-03-09T12:15:33.883-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-- ttrpg-cli/item/rarity/uncommon
-- ttrpg-cli/item/shield/
-aliases:
-- "Repulsion Shield"
+  - ttrpg-cli/compendium/src/5e/efa
+  - ttrpg-cli/item/rarity/uncommon
+  - ttrpg-cli/item/shield/
+cssclasses: json5e-item
 ---
+
 # Repulsion Shield
 *Armor ([shield](Mechanics/CLI/items/shield-xphb.md)), uncommon*  
 

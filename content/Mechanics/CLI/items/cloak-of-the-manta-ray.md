@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Cloak of the Manta Ray
+created: 2026-03-09T12:15:34.028-04:00
+modified: 2026-03-09T12:15:34.028-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/uncommon
-- ttrpg-cli/item/tier/minor
-aliases:
-- "Cloak of the Manta Ray"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/uncommon
+  - ttrpg-cli/item/tier/minor
+cssclasses: json5e-item
 ---
+
 # Cloak of the Manta Ray
 *Wondrous item, minor, uncommon*  
 ![](Mechanics/CLI/items/img/cloak-of-the-manta-ray.webp#right)

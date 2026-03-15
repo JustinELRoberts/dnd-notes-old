@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Horn of Silent Alarm
+created: 2026-03-09T12:15:33.797-04:00
+modified: 2026-03-09T12:15:33.797-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/item/gear/instrument
-- ttrpg-cli/item/rarity/common
-- ttrpg-cli/item/tier/minor
-aliases:
-- "Horn of Silent Alarm"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/item/gear/instrument
+  - ttrpg-cli/item/rarity/common
+  - ttrpg-cli/item/tier/minor
+cssclasses: json5e-item
 ---
+
 # Horn of Silent Alarm
 *Wondrous item, instrument ([horn](Mechanics/CLI/items/horn-xphb.md)), minor, common*  
 

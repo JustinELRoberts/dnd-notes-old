@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Potion of Vitality
+created: 2026-03-09T12:15:33.974-04:00
+modified: 2026-03-09T12:15:33.974-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/very-rare
-- ttrpg-cli/item/tier/minor
-- ttrpg-cli/item/wondrous/potion
-aliases:
-- "Potion of Vitality"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/very-rare
+  - ttrpg-cli/item/tier/minor
+  - ttrpg-cli/item/wondrous/potion
+cssclasses: json5e-item
 ---
+
 # Potion of Vitality
 *Potion, minor, very rare*  
 

@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Boots of False Tracks
+created: 2026-03-09T12:15:33.991-04:00
+modified: 2026-03-09T12:15:33.991-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/item/rarity/common
-- ttrpg-cli/item/tier/minor
-aliases:
-- "Boots of False Tracks"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/item/rarity/common
+  - ttrpg-cli/item/tier/minor
+cssclasses: json5e-item
 ---
+
 # Boots of False Tracks
 *Wondrous item, minor, common*  
 

@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Talking Doll
+created: 2026-03-09T12:15:33.815-04:00
+modified: 2026-03-09T12:15:33.815-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/common
-- ttrpg-cli/item/tier/minor
-aliases:
-- "Talking Doll"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/common
+  - ttrpg-cli/item/tier/minor
+cssclasses: json5e-item
 ---
+
 # Talking Doll
 *Wondrous item, minor, common (requires attunement)*  
 ![](Mechanics/CLI/items/img/talking-doll.webp#right)

@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Barrier Tattoo (Small)
+created: 2026-03-09T12:15:34.046-04:00
+modified: 2026-03-09T12:15:34.046-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/uncommon
-- ttrpg-cli/item/wondrous/tattoo
-aliases:
-- "Barrier Tattoo (Small)"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/uncommon
+  - ttrpg-cli/item/wondrous/tattoo
+cssclasses: json5e-item
 ---
+
 # Barrier Tattoo (Small)
 *Wondrous item (tattoo), uncommon (requires attunement)*  
 

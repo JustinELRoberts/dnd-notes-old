@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Reveler's Concertina
+created: 2026-03-09T12:15:34.002-04:00
+modified: 2026-03-09T12:15:34.002-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/gear/instrument
-- ttrpg-cli/item/rarity/rare
-aliases:
-- "Reveler's Concertina"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/gear/instrument
+  - ttrpg-cli/item/rarity/rare
+cssclasses: json5e-item
 ---
+
 # Reveler's Concertina
 *Wondrous item, instrument, rare (requires attunement by a bard)*  
 

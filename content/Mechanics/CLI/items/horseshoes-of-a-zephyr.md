@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Horseshoes of a Zephyr
+created: 2026-03-09T12:15:33.787-04:00
+modified: 2026-03-09T12:15:33.787-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/very-rare
-- ttrpg-cli/item/tier/minor
-aliases:
-- "Horseshoes of a Zephyr"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/very-rare
+  - ttrpg-cli/item/tier/minor
+cssclasses: json5e-item
 ---
+
 # Horseshoes of a Zephyr
 *Wondrous item, minor, very rare*  
 

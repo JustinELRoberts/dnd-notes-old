@@ -1,32 +1,20 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Armor of Poison Resistance Breastplate of Poison Resistance Chain Mail of Poison Resistance Chain Shirt of Poison Resistance Half Plate Armor of Poison Resistance Hide Armor of Poison Resistance Leather Armor of Poison Resistance Padded Armor of Poison Resistance Plate Armor of Poison Resistance Ring Mail of Poison Resistance Scale Mail of Poison Resistance Spiked Armor of Poison Resistance Splint Armor of Poison Resistance Studded Leather Armor of Poison Resistance
+created: 2026-03-09T12:15:34.047-04:00
+modified: 2026-03-09T12:15:34.047-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/armor/heavy
-- ttrpg-cli/item/armor/light
-- ttrpg-cli/item/armor/medium
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/rare
-- ttrpg-cli/item/tier/major
-- ttrpg-cli/item/wondrous/generic-variant
-aliases:
-- "Armor of Poison Resistance"
-- "Breastplate of Poison Resistance"
-- "Chain Mail of Poison Resistance"
-- "Chain Shirt of Poison Resistance"
-- "Half Plate Armor of Poison Resistance"
-- "Hide Armor of Poison Resistance"
-- "Leather Armor of Poison Resistance"
-- "Padded Armor of Poison Resistance"
-- "Plate Armor of Poison Resistance"
-- "Ring Mail of Poison Resistance"
-- "Scale Mail of Poison Resistance"
-- "Spiked Armor of Poison Resistance"
-- "Splint Armor of Poison Resistance"
-- "Studded Leather Armor of Poison Resistance"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/armor/heavy
+  - ttrpg-cli/item/armor/light
+  - ttrpg-cli/item/armor/medium
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/rare
+  - ttrpg-cli/item/tier/major
+  - ttrpg-cli/item/wondrous/generic-variant
+cssclasses: json5e-item
 ---
+
 # Armor of Poison Resistance
 *Major, rare (requires attunement)*  
 

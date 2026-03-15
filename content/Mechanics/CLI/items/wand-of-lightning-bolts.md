@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Wand of Lightning Bolts
+created: 2026-03-09T12:15:33.941-04:00
+modified: 2026-03-09T12:15:33.941-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/rare
-- ttrpg-cli/item/tier/major
-- ttrpg-cli/item/wondrous/wand
-aliases:
-- "Wand of Lightning Bolts"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/rare
+  - ttrpg-cli/item/tier/major
+  - ttrpg-cli/item/wondrous/wand
+cssclasses: json5e-item
 ---
+
 # Wand of Lightning Bolts
 *Wand, major, rare (requires attunement by a spellcaster)*  
 ![](Mechanics/CLI/items/img/wand-of-lightning-bolts.webp#right)

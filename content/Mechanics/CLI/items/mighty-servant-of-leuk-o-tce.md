@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Mighty Servant of Leuk-o
+created: 2026-03-09T12:15:33.960-04:00
+modified: 2026-03-09T12:15:33.960-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/artifact
-aliases:
-- "Mighty Servant of Leuk-o"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/artifact
+cssclasses: json5e-item
 ---
+
 # Mighty Servant of Leuk-o
 *Wondrous item, artifact (requires attunement)*  
 ![](Mechanics/CLI/items/img/mighty-servant-of-leuk-o.webp#right)

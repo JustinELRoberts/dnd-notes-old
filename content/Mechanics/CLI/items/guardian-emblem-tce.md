@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Guardian Emblem
+created: 2026-03-09T12:15:33.809-04:00
+modified: 2026-03-09T12:15:33.809-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/uncommon
-aliases:
-- "Guardian Emblem"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/uncommon
+cssclasses: json5e-item
 ---
+
 # Guardian Emblem
 *Wondrous item, uncommon (requires attunement by a cleric or paladin)*  
 

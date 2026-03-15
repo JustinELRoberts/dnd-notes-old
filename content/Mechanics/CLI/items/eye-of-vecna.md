@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Eye of Vecna
+created: 2026-03-09T12:15:33.948-04:00
+modified: 2026-03-09T12:15:33.948-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/artifact
-aliases:
-- "Eye of Vecna"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/artifact
+cssclasses: json5e-item
 ---
+
 # Eye of Vecna
 *Wondrous item, artifact (requires attunement)*  
 ![](Mechanics/CLI/items/img/eye-and-hand-of-vecna.webp#right)

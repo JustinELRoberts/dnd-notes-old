@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Wand of Magic Missiles
+created: 2026-03-09T12:15:34.078-04:00
+modified: 2026-03-09T12:15:34.078-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/uncommon
-- ttrpg-cli/item/tier/major
-- ttrpg-cli/item/wondrous/wand
-aliases:
-- "Wand of Magic Missiles"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/uncommon
+  - ttrpg-cli/item/tier/major
+  - ttrpg-cli/item/wondrous/wand
+cssclasses: json5e-item
 ---
+
 # Wand of Magic Missiles
 *Wand, major, uncommon*  
 ![](Mechanics/CLI/items/img/wand-of-magic-missiles.webp#right)

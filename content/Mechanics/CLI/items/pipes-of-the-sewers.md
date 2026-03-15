@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Pipes of the Sewers
+created: 2026-03-09T12:15:34.123-04:00
+modified: 2026-03-09T12:15:34.123-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/gear/instrument
-- ttrpg-cli/item/rarity/uncommon
-- ttrpg-cli/item/tier/major
-aliases:
-- "Pipes of the Sewers"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/gear/instrument
+  - ttrpg-cli/item/rarity/uncommon
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # Pipes of the Sewers
 *Wondrous item, instrument, major, uncommon (requires attunement)*  
 ![](Mechanics/CLI/items/img/pipes-of-the-sewers.webp#right)

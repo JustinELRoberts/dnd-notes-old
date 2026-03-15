@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Baba Yaga's Pestle
+created: 2026-03-09T12:15:34.111-04:00
+modified: 2026-03-09T12:15:34.111-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/artifact
-- ttrpg-cli/item/weapon/melee
-- ttrpg-cli/item/weapon/simple
-aliases:
-- "Baba Yaga's Pestle"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/artifact
+  - ttrpg-cli/item/weapon/melee
+  - ttrpg-cli/item/weapon/simple
+cssclasses: json5e-item
 ---
+
 # Baba Yaga's Pestle
 *Weapon ([quarterstaff](Mechanics/CLI/items/quarterstaff-xphb.md)), artifact (requires attunement)*  
 

@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Instrument of the Bards, Ollamh Harp
+created: 2026-03-09T12:15:33.943-04:00
+modified: 2026-03-09T12:15:33.943-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/gear/instrument
-- ttrpg-cli/item/rarity/legendary
-- ttrpg-cli/item/tier/major
-aliases:
-- "Instrument of the Bards, Ollamh Harp"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/gear/instrument
+  - ttrpg-cli/item/rarity/legendary
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # Instrument of the Bards, Ollamh Harp
 *Wondrous item, instrument, major, legendary (requires attunement by a bard)*  
 ![](Mechanics/CLI/items/img/instrument-of-the-bards-ollamh-harp.webp#right)

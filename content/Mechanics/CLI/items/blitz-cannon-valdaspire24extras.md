@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Blitz Cannon
+created: 2026-03-09T12:15:34.104-04:00
+modified: 2026-03-09T12:15:34.104-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24extras
-- ttrpg-cli/item/rarity/none
-- ttrpg-cli/item/weapon/martial
-- ttrpg-cli/item/weapon/ranged
-aliases:
-- "Blitz Cannon"
+  - ttrpg-cli/compendium/src/5e/valdaspire24extras
+  - ttrpg-cli/item/rarity/none
+  - ttrpg-cli/item/weapon/martial
+  - ttrpg-cli/item/weapon/ranged
+cssclasses: json5e-item
 ---
+
 # Blitz Cannon
 *Weapon*  
 

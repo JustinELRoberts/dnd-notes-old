@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Horn of Valhalla, Silver
+created: 2026-03-09T12:15:34.058-04:00
+modified: 2026-03-09T12:15:34.058-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/gear/instrument
-- ttrpg-cli/item/rarity/rare
-- ttrpg-cli/item/tier/major
-aliases:
-- "Horn of Valhalla, Silver"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/gear/instrument
+  - ttrpg-cli/item/rarity/rare
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # Horn of Valhalla, Silver
 *Wondrous item, instrument ([horn](Mechanics/CLI/items/horn-xphb.md)), major, rare*  
 

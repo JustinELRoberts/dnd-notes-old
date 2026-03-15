@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Shield
+created: 2026-03-09T12:15:34.088-04:00
+modified: 2026-03-09T12:15:34.088-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/item/rarity/none
-- ttrpg-cli/item/shield/
-aliases:
-- "Shield"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/item/rarity/none
+  - ttrpg-cli/item/shield/
+cssclasses: json5e-item
 ---
+
 # Shield
 *Armor ([shield](Mechanics/CLI/items/shield-xphb.md))*  
 ![](Mechanics/CLI/items/img/shield.webp#right)

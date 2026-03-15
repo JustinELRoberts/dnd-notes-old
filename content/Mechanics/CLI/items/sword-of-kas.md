@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Sword of Kas
+created: 2026-03-09T12:15:33.806-04:00
+modified: 2026-03-09T12:15:33.806-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/artifact
-- ttrpg-cli/item/weapon/martial
-- ttrpg-cli/item/weapon/melee
-aliases:
-- "Sword of Kas"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/artifact
+  - ttrpg-cli/item/weapon/martial
+  - ttrpg-cli/item/weapon/melee
+cssclasses: json5e-item
 ---
+
 # Sword of Kas
 *Weapon ([longsword](Mechanics/CLI/items/longsword-xphb.md)), artifact (requires attunement)*  
 ![](Mechanics/CLI/items/img/sword-of-kas.webp#right)

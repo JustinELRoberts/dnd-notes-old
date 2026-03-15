@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Ooze Infusion
+created: 2026-03-09T12:15:33.868-04:00
+modified: 2026-03-09T12:15:33.868-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/item/gear/monstrous-graft
-- ttrpg-cli/item/rarity/uncommon
-aliases:
-- "Ooze Infusion"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/item/gear/monstrous-graft
+  - ttrpg-cli/item/rarity/uncommon
+cssclasses: json5e-item
 ---
+
 # Ooze Infusion
 *Monstrous graft, uncommon*  
 

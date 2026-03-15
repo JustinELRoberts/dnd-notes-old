@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Outer Essence Shard (Good)
+created: 2026-03-09T12:15:33.866-04:00
+modified: 2026-03-09T12:15:33.866-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/gear/spellcasting-focus
-- ttrpg-cli/item/rarity/rare
-aliases:
-- "Outer Essence Shard (Good)"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/gear/spellcasting-focus
+  - ttrpg-cli/item/rarity/rare
+cssclasses: json5e-item
 ---
+
 # Outer Essence Shard (Good)
 *Wondrous item, spellcasting focus, rare (requires attunement by a sorcerer)*  
 

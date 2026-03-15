@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Cloak of Many Fashions
+created: 2026-03-09T12:15:33.839-04:00
+modified: 2026-03-09T12:15:33.839-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/item/rarity/common
-- ttrpg-cli/item/tier/minor
-aliases:
-- "Cloak of Many Fashions"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/item/rarity/common
+  - ttrpg-cli/item/tier/minor
+cssclasses: json5e-item
 ---
+
 # Cloak of Many Fashions
 *Wondrous item, minor, common*  
 ![](Mechanics/CLI/items/img/cloak-of-many-fashions.webp#right)

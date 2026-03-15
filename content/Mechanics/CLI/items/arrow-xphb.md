@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Arrow
+created: 2026-03-09T12:15:33.994-04:00
+modified: 2026-03-09T12:15:33.994-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/item/gear/ammunition
-- ttrpg-cli/item/rarity/none
-aliases:
-- "Arrow"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/item/gear/ammunition
+  - ttrpg-cli/item/rarity/none
+cssclasses: json5e-item
 ---
+
 # Arrow
 *Ammunition*  
 

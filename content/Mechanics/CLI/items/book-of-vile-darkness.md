@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Book of Vile Darkness
+created: 2026-03-09T12:15:33.791-04:00
+modified: 2026-03-09T12:15:33.791-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/artifact
-aliases:
-- "Book of Vile Darkness"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/artifact
+cssclasses: json5e-item
 ---
+
 # Book of Vile Darkness
 *Wondrous item, artifact (requires attunement)*  
 ![](Mechanics/CLI/items/img/book-of-vile-darkness.webp#right)

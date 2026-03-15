@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Energy Cell
+created: 2026-03-09T12:15:34.027-04:00
+modified: 2026-03-09T12:15:34.027-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/age/futuristic
-- ttrpg-cli/item/gear/ammunition-firearm
-- ttrpg-cli/item/rarity/none
-aliases:
-- "Energy Cell"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/age/futuristic
+  - ttrpg-cli/item/gear/ammunition-firearm
+  - ttrpg-cli/item/rarity/none
+cssclasses: json5e-item
 ---
+
 # Energy Cell
 *Ammunition (firearm)*  
 

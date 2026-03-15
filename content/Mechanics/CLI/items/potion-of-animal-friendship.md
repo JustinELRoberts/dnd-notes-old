@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Potion of Animal Friendship
+created: 2026-03-09T12:15:34.000-04:00
+modified: 2026-03-09T12:15:34.001-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/uncommon
-- ttrpg-cli/item/tier/minor
-- ttrpg-cli/item/wondrous/potion
-aliases:
-- "Potion of Animal Friendship"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/uncommon
+  - ttrpg-cli/item/tier/minor
+  - ttrpg-cli/item/wondrous/potion
+cssclasses: json5e-item
 ---
+
 # Potion of Animal Friendship
 *Potion, minor, uncommon*  
 

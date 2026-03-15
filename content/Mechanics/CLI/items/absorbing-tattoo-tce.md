@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Absorbing Tattoo
+created: 2026-03-09T12:15:33.894-04:00
+modified: 2026-03-09T12:15:33.894-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/very-rare
-- ttrpg-cli/item/wondrous/tattoo
-aliases:
-- "Absorbing Tattoo"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/very-rare
+  - ttrpg-cli/item/wondrous/tattoo
+cssclasses: json5e-item
 ---
+
 # Absorbing Tattoo
 *Wondrous item (tattoo), very rare (requires attunement)*  
 

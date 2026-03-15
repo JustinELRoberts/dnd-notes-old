@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Oil of Taggit
+created: 2026-03-09T12:15:33.957-04:00
+modified: 2026-03-09T12:15:33.957-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/gear/
-- ttrpg-cli/item/rarity/none
-aliases:
-- "Oil of Taggit"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/gear/
+  - ttrpg-cli/item/rarity/none
+cssclasses: json5e-item
 ---
+
 # Oil of Taggit
 *Adventuring gear, poison (contact)*  
 

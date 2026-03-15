@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Elemental Essence Shard (Water)
+created: 2026-03-09T12:15:34.012-04:00
+modified: 2026-03-09T12:15:34.012-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/gear/spellcasting-focus
-- ttrpg-cli/item/rarity/rare
-aliases:
-- "Elemental Essence Shard (Water)"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/gear/spellcasting-focus
+  - ttrpg-cli/item/rarity/rare
+cssclasses: json5e-item
 ---
+
 # Elemental Essence Shard (Water)
 *Wondrous item, spellcasting focus, rare (requires attunement by a sorcerer)*  
 

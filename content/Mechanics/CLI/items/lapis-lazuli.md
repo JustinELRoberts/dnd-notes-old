@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Lapis Lazuli
+created: 2026-03-09T12:15:34.082-04:00
+modified: 2026-03-09T12:15:34.082-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/gear/treasure-gemstone
-- ttrpg-cli/item/rarity/none
-aliases:
-- "Lapis Lazuli"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/gear/treasure-gemstone
+  - ttrpg-cli/item/rarity/none
+cssclasses: json5e-item
 ---
+
 # Lapis Lazuli
 *Treasure (gemstone)*  
 

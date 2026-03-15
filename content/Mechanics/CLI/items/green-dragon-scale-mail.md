@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Green Dragon Scale Mail
+created: 2026-03-09T12:15:34.033-04:00
+modified: 2026-03-09T12:15:34.033-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/armor/medium
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/very-rare
-- ttrpg-cli/item/tier/major
-aliases:
-- "Green Dragon Scale Mail"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/armor/medium
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/very-rare
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # Green Dragon Scale Mail
 *Medium armor, major, very rare (requires attunement)*  
 

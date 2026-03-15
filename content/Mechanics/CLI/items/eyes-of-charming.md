@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Eyes of Charming
+created: 2026-03-09T12:15:34.137-04:00
+modified: 2026-03-09T12:15:34.137-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/uncommon
-- ttrpg-cli/item/tier/major
-aliases:
-- "Eyes of Charming"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/uncommon
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # Eyes of Charming
 *Wondrous item, major, uncommon (requires attunement)*  
 ![](Mechanics/CLI/items/img/eyes-of-charming.webp#right)

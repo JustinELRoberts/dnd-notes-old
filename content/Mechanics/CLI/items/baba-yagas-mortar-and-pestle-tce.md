@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Baba Yaga's Mortar and Pestle
+created: 2026-03-09T12:15:34.113-04:00
+modified: 2026-03-09T12:15:34.113-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/artifact
-aliases:
-- "Baba Yaga's Mortar and Pestle"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/artifact
+cssclasses: json5e-item
 ---
+
 # Baba Yaga's Mortar and Pestle
 *Wondrous item, artifact (requires attunement)*  
 ![](Mechanics/CLI/items/img/baba-yagas-mortar-and-pestle.webp#right)

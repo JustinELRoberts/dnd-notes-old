@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Shield of Far Sight
+created: 2026-03-09T12:15:34.083-04:00
+modified: 2026-03-09T12:15:34.083-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/vgm
-- ttrpg-cli/item/rarity/rare
-- ttrpg-cli/item/shield/
-aliases:
-- "Shield of Far Sight"
+  - ttrpg-cli/compendium/src/5e/vgm
+  - ttrpg-cli/item/rarity/rare
+  - ttrpg-cli/item/shield/
+cssclasses: json5e-item
 ---
+
 # Shield of Far Sight
 *Armor ([shield](Mechanics/CLI/items/shield-xphb.md)), rare*  
 

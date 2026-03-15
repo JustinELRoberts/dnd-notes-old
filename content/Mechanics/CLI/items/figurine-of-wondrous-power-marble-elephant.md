@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Figurine of Wondrous Power, Marble Elephant
+created: 2026-03-09T12:15:34.042-04:00
+modified: 2026-03-09T12:15:34.042-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/rare
-- ttrpg-cli/item/tier/major
-aliases:
-- "Figurine of Wondrous Power, Marble Elephant"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/rare
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # Figurine of Wondrous Power, Marble Elephant
 *Wondrous item, major, rare*  
 

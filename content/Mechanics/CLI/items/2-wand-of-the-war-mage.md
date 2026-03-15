@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: +2 Wand of the War Mage
+created: 2026-03-09T12:15:33.843-04:00
+modified: 2026-03-09T12:15:33.843-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/rare
-- ttrpg-cli/item/tier/major
-- ttrpg-cli/item/wondrous/wand
-aliases:
-- "+2 Wand of the War Mage"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/rare
+  - ttrpg-cli/item/tier/major
+  - ttrpg-cli/item/wondrous/wand
+cssclasses: json5e-item
 ---
+
 # +2 Wand of the War Mage
 *Wand, major, rare (requires attunement by a spellcaster)*  
 

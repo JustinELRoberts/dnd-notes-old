@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Sphere of Annihilation
+created: 2026-03-09T12:15:33.883-04:00
+modified: 2026-03-09T12:15:33.883-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/legendary
-- ttrpg-cli/item/tier/major
-aliases:
-- "Sphere of Annihilation"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/legendary
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # Sphere of Annihilation
 *Wondrous item, major, legendary*  
 

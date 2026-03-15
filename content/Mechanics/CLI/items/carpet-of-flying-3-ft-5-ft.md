@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Carpet of Flying, 3 ft. × 5 ft.
+created: 2026-03-09T12:15:34.019-04:00
+modified: 2026-03-09T12:15:34.019-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/very-rare
-- ttrpg-cli/item/tier/major
-aliases:
-- "Carpet of Flying, 3 ft. × 5 ft."
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/very-rare
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # Carpet of Flying, 3 ft. × 5 ft.
 *Wondrous item, major, very rare*  
 

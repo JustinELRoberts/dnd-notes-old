@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Arrows (20)
+created: 2026-03-09T12:15:33.998-04:00
+modified: 2026-03-09T12:15:33.998-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/item/gear/ammunition
-- ttrpg-cli/item/rarity/none
-aliases:
-- "Arrows (20)"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/item/gear/ammunition
+  - ttrpg-cli/item/rarity/none
+cssclasses: json5e-item
 ---
+
 # Arrows (20)
 *Ammunition*  
 

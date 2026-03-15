@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Wand of Magic Detection
+created: 2026-03-09T12:15:33.913-04:00
+modified: 2026-03-09T12:15:33.913-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/uncommon
-- ttrpg-cli/item/tier/minor
-- ttrpg-cli/item/wondrous/wand
-aliases:
-- "Wand of Magic Detection"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/uncommon
+  - ttrpg-cli/item/tier/minor
+  - ttrpg-cli/item/wondrous/wand
+cssclasses: json5e-item
 ---
+
 # Wand of Magic Detection
 *Wand, minor, uncommon*  
 ![](Mechanics/CLI/items/img/wand-of-magic-detection.webp#right)

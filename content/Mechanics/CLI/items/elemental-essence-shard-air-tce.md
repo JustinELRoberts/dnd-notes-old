@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Elemental Essence Shard (Air)
+created: 2026-03-09T12:15:33.901-04:00
+modified: 2026-03-09T12:15:33.901-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/gear/spellcasting-focus
-- ttrpg-cli/item/rarity/rare
-aliases:
-- "Elemental Essence Shard (Air)"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/gear/spellcasting-focus
+  - ttrpg-cli/item/rarity/rare
+cssclasses: json5e-item
 ---
+
 # Elemental Essence Shard (Air)
 *Wondrous item, spellcasting focus, rare (requires attunement by a sorcerer)*  
 

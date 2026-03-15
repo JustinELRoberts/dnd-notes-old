@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Brooch of Shielding
+created: 2026-03-09T12:15:34.118-04:00
+modified: 2026-03-09T12:15:34.118-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/uncommon
-- ttrpg-cli/item/tier/major
-aliases:
-- "Brooch of Shielding"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/uncommon
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # Brooch of Shielding
 *Wondrous item, major, uncommon (requires attunement)*  
 ![](Mechanics/CLI/items/img/brooch-of-shielding.webp#right)

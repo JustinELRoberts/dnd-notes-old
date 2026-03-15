@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Driftglobe
+created: 2026-03-09T12:15:33.821-04:00
+modified: 2026-03-09T12:15:33.821-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/uncommon
-- ttrpg-cli/item/tier/minor
-aliases:
-- "Driftglobe"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/uncommon
+  - ttrpg-cli/item/tier/minor
+cssclasses: json5e-item
 ---
+
 # Driftglobe
 *Wondrous item, minor, uncommon*  
 ![](Mechanics/CLI/items/img/driftglobe.webp#right)

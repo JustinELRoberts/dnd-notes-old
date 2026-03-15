@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Alchemist's Supplies
+created: 2026-03-09T12:15:33.954-04:00
+modified: 2026-03-09T12:15:33.954-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/item/gear/artisans-tools
-- ttrpg-cli/item/rarity/none
-aliases:
-- "Alchemist's Supplies"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/item/gear/artisans-tools
+  - ttrpg-cli/item/rarity/none
+cssclasses: json5e-item
 ---
+
 # Alchemist's Supplies
 *Artisan's tools*  
 

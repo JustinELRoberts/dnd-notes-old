@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Spellwrought Tattoo (1st Level)
+created: 2026-03-09T12:15:33.848-04:00
+modified: 2026-03-09T12:15:33.848-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/item/rarity/common
-- ttrpg-cli/item/wondrous/tattoo
-aliases:
-- "Spellwrought Tattoo (1st Level)"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/item/rarity/common
+  - ttrpg-cli/item/wondrous/tattoo
+cssclasses: json5e-item
 ---
+
 # Spellwrought Tattoo (1st Level)
 *Wondrous item (tattoo), common*  
 

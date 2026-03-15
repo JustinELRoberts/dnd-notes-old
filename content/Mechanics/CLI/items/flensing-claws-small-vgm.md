@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Flensing Claws (Small)
+created: 2026-03-09T12:15:33.997-04:00
+modified: 2026-03-09T12:15:33.997-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/vgm
-- ttrpg-cli/item/rarity/unknown
-- ttrpg-cli/item/wondrous/other
-aliases:
-- "Flensing Claws (Small)"
+  - ttrpg-cli/compendium/src/5e/vgm
+  - ttrpg-cli/item/rarity/unknown
+  - ttrpg-cli/item/wondrous/other
+cssclasses: json5e-item
 ---
+
 # Flensing Claws (Small)
 
 

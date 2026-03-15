@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Figurine of Wondrous Power
+created: 2026-03-09T12:15:33.822-04:00
+modified: 2026-03-09T12:15:33.822-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/varies
-aliases:
-- "Figurine of Wondrous Power"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/varies
+cssclasses: json5e-item
 ---
+
 # Figurine of Wondrous Power
 *Wondrous item*  
 ![](Mechanics/CLI/items/img/figurine-of-wondrous-power.webp#right)

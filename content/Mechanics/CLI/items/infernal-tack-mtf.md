@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Infernal Tack
+created: 2026-03-09T12:15:33.931-04:00
+modified: 2026-03-09T12:15:33.931-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mtf
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/legendary
-aliases:
-- "Infernal Tack"
+  - ttrpg-cli/compendium/src/5e/mtf
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/legendary
+cssclasses: json5e-item
 ---
+
 # Infernal Tack
 *Wondrous item, legendary (requires attunement by a creature of evil alignment.)*  
 

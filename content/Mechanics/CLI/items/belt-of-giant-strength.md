@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Belt of Giant Strength
+created: 2026-03-09T12:15:34.124-04:00
+modified: 2026-03-09T12:15:34.124-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/varies
-aliases:
-- "Belt of Giant Strength"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/varies
+cssclasses: json5e-item
 ---
+
 # Belt of Giant Strength
 *Wondrous item (requires attunement)*  
 ![](Mechanics/CLI/items/img/belt-of-giant-strength.webp#right)

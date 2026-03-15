@@ -1,32 +1,20 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Armor of Fire Resistance Breastplate of Fire Resistance Chain Mail of Fire Resistance Chain Shirt of Fire Resistance Half Plate Armor of Fire Resistance Hide Armor of Fire Resistance Leather Armor of Fire Resistance Padded Armor of Fire Resistance Plate Armor of Fire Resistance Ring Mail of Fire Resistance Scale Mail of Fire Resistance Spiked Armor of Fire Resistance Splint Armor of Fire Resistance Studded Leather Armor of Fire Resistance
+created: 2026-03-09T12:15:34.063-04:00
+modified: 2026-03-09T12:15:34.063-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/armor/heavy
-- ttrpg-cli/item/armor/light
-- ttrpg-cli/item/armor/medium
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/rare
-- ttrpg-cli/item/tier/major
-- ttrpg-cli/item/wondrous/generic-variant
-aliases:
-- "Armor of Fire Resistance"
-- "Breastplate of Fire Resistance"
-- "Chain Mail of Fire Resistance"
-- "Chain Shirt of Fire Resistance"
-- "Half Plate Armor of Fire Resistance"
-- "Hide Armor of Fire Resistance"
-- "Leather Armor of Fire Resistance"
-- "Padded Armor of Fire Resistance"
-- "Plate Armor of Fire Resistance"
-- "Ring Mail of Fire Resistance"
-- "Scale Mail of Fire Resistance"
-- "Spiked Armor of Fire Resistance"
-- "Splint Armor of Fire Resistance"
-- "Studded Leather Armor of Fire Resistance"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/armor/heavy
+  - ttrpg-cli/item/armor/light
+  - ttrpg-cli/item/armor/medium
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/rare
+  - ttrpg-cli/item/tier/major
+  - ttrpg-cli/item/wondrous/generic-variant
+cssclasses: json5e-item
 ---
+
 # Armor of Fire Resistance
 *Major, rare (requires attunement)*  
 

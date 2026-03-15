@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Blue Quartz
+created: 2026-03-09T12:15:33.992-04:00
+modified: 2026-03-09T12:15:33.992-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/gear/treasure-gemstone
-- ttrpg-cli/item/rarity/none
-aliases:
-- "Blue Quartz"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/gear/treasure-gemstone
+  - ttrpg-cli/item/rarity/none
+cssclasses: json5e-item
 ---
+
 # Blue Quartz
 *Treasure (gemstone)*  
 

@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Elemental Gem
+created: 2026-03-09T12:15:33.817-04:00
+modified: 2026-03-09T12:15:33.817-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/uncommon
-- ttrpg-cli/item/tier/minor
-aliases:
-- "Elemental Gem"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/uncommon
+  - ttrpg-cli/item/tier/minor
+cssclasses: json5e-item
 ---
+
 # Elemental Gem
 *Wondrous item, minor, uncommon*  
 ![](Mechanics/CLI/items/img/elemental-gem.webp#right)

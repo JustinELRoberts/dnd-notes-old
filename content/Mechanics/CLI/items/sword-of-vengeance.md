@@ -1,24 +1,19 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Sword of Vengeance Double-Bladed Scimitar of Vengeance Greatsword of Vengeance Longsword of Vengeance Rapier of Vengeance Scimitar of Vengeance Shortsword of Vengeance
+created: 2026-03-09T12:15:34.100-04:00
+modified: 2026-03-09T12:15:34.100-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/uncommon
-- ttrpg-cli/item/tier/major
-- ttrpg-cli/item/weapon/martial
-- ttrpg-cli/item/weapon/melee
-- ttrpg-cli/item/wondrous/generic-variant
-aliases:
-- "Sword of Vengeance"
-- "Double-Bladed Scimitar of Vengeance"
-- "Greatsword of Vengeance"
-- "Longsword of Vengeance"
-- "Rapier of Vengeance"
-- "Scimitar of Vengeance"
-- "Shortsword of Vengeance"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/uncommon
+  - ttrpg-cli/item/tier/major
+  - ttrpg-cli/item/weapon/martial
+  - ttrpg-cli/item/weapon/melee
+  - ttrpg-cli/item/wondrous/generic-variant
+cssclasses: json5e-item
 ---
+
 # Sword of Vengeance
 *Cursed item, major, uncommon (requires attunement)*  
 

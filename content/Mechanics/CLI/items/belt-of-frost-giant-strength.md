@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Belt of Frost Giant Strength
+created: 2026-03-09T12:15:34.016-04:00
+modified: 2026-03-09T12:15:34.016-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/very-rare
-- ttrpg-cli/item/tier/major
-aliases:
-- "Belt of Frost Giant Strength"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/very-rare
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # Belt of Frost Giant Strength
 *Wondrous item, major, very rare (requires attunement)*  
 

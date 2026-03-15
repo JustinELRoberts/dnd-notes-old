@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Spell Scroll (9th Level)
+created: 2026-03-09T12:15:33.835-04:00
+modified: 2026-03-09T12:15:33.835-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/legendary
-- ttrpg-cli/item/tier/minor
-- ttrpg-cli/item/wondrous/scroll
-aliases:
-- "Spell Scroll (9th Level)"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/legendary
+  - ttrpg-cli/item/tier/minor
+  - ttrpg-cli/item/wondrous/scroll
+cssclasses: json5e-item
 ---
+
 # Spell Scroll (9th Level)
 *Scroll, minor, legendary*  
 

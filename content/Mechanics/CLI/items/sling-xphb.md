@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Sling
+created: 2026-03-09T12:15:33.993-04:00
+modified: 2026-03-09T12:15:33.993-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/item/rarity/none
-- ttrpg-cli/item/weapon/ranged
-- ttrpg-cli/item/weapon/simple
-aliases:
-- "Sling"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/item/rarity/none
+  - ttrpg-cli/item/weapon/ranged
+  - ttrpg-cli/item/weapon/simple
+cssclasses: json5e-item
 ---
+
 # Sling
 *Weapon*  
 ![](Mechanics/CLI/items/img/sling.webp#right)

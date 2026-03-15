@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Periapt of Health
+created: 2026-03-09T12:15:33.837-04:00
+modified: 2026-03-09T12:15:33.837-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/uncommon
-- ttrpg-cli/item/tier/minor
-aliases:
-- "Periapt of Health"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/uncommon
+  - ttrpg-cli/item/tier/minor
+cssclasses: json5e-item
 ---
+
 # Periapt of Health
 *Wondrous item, minor, uncommon*  
 ![](Mechanics/CLI/items/img/periapt-of-health.webp#right)

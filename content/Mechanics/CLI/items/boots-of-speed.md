@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Boots of Speed
+created: 2026-03-09T12:15:33.864-04:00
+modified: 2026-03-09T12:15:33.864-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/rare
-- ttrpg-cli/item/tier/major
-aliases:
-- "Boots of Speed"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/rare
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # Boots of Speed
 *Wondrous item, major, rare (requires attunement)*  
 ![](Mechanics/CLI/items/img/boots-of-speed.webp#right)

@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Elemental Gem, Red Corundum
+created: 2026-03-09T12:15:33.806-04:00
+modified: 2026-03-09T12:15:33.806-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/uncommon
-- ttrpg-cli/item/tier/minor
-aliases:
-- "Elemental Gem, Red Corundum"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/uncommon
+  - ttrpg-cli/item/tier/minor
+cssclasses: json5e-item
 ---
+
 # Elemental Gem, Red Corundum
 *Wondrous item, minor, uncommon*  
 

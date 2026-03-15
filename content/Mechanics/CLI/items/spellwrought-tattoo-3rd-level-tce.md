@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Spellwrought Tattoo (3rd Level)
+created: 2026-03-09T12:15:34.057-04:00
+modified: 2026-03-09T12:15:34.057-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/item/rarity/uncommon
-- ttrpg-cli/item/wondrous/tattoo
-aliases:
-- "Spellwrought Tattoo (3rd Level)"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/item/rarity/uncommon
+  - ttrpg-cli/item/wondrous/tattoo
+cssclasses: json5e-item
 ---
+
 # Spellwrought Tattoo (3rd Level)
 *Wondrous item (tattoo), uncommon*  
 

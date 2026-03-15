@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Crystalline Chronicle
+created: 2026-03-09T12:15:33.907-04:00
+modified: 2026-03-09T12:15:33.907-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/gear/spellcasting-focus
-- ttrpg-cli/item/rarity/very-rare
-aliases:
-- "Crystalline Chronicle"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/gear/spellcasting-focus
+  - ttrpg-cli/item/rarity/very-rare
+cssclasses: json5e-item
 ---
+
 # Crystalline Chronicle
 *Wondrous item, spellcasting focus, very rare (requires attunement by a wizard)*  
 ![](Mechanics/CLI/items/img/crystalline-chronicle.webp#right)

@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Bomb
+created: 2026-03-09T12:15:33.880-04:00
+modified: 2026-03-09T12:15:33.880-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/age/renaissance
-- ttrpg-cli/item/rarity/none
-- ttrpg-cli/item/weapon/explosive
-aliases:
-- "Bomb"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/age/renaissance
+  - ttrpg-cli/item/rarity/none
+  - ttrpg-cli/item/weapon/explosive
+cssclasses: json5e-item
 ---
+
 # Bomb
 *Explosive*  
 

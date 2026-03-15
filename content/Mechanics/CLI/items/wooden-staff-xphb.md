@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Wooden Staff
+created: 2026-03-09T12:15:33.964-04:00
+modified: 2026-03-09T12:15:33.964-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/item/gear/spellcasting-focus
-- ttrpg-cli/item/rarity/none
-- ttrpg-cli/item/weapon/simple
-aliases:
-- "Wooden Staff"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/item/gear/spellcasting-focus
+  - ttrpg-cli/item/rarity/none
+  - ttrpg-cli/item/weapon/simple
+cssclasses: json5e-item
 ---
+
 # Wooden Staff
 *Weapon, spellcasting focus*  
 

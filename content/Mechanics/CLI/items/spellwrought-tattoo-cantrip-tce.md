@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Spellwrought Tattoo (Cantrip)
+created: 2026-03-09T12:15:33.870-04:00
+modified: 2026-03-09T12:15:33.870-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/item/rarity/common
-- ttrpg-cli/item/wondrous/tattoo
-aliases:
-- "Spellwrought Tattoo (Cantrip)"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/item/rarity/common
+  - ttrpg-cli/item/wondrous/tattoo
+cssclasses: json5e-item
 ---
+
 # Spellwrought Tattoo (Cantrip)
 *Wondrous item (tattoo), common*  
 

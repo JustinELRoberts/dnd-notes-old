@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Staff of the Woodlands
+created: 2026-03-09T12:15:33.962-04:00
+modified: 2026-03-09T12:15:33.962-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/rare
-- ttrpg-cli/item/tier/major
-- ttrpg-cli/item/weapon/simple
-aliases:
-- "Staff of the Woodlands"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/rare
+  - ttrpg-cli/item/tier/major
+  - ttrpg-cli/item/weapon/simple
+cssclasses: json5e-item
 ---
+
 # Staff of the Woodlands
 *Staff, weapon, major, rare (requires attunement by a druid)*  
 ![](Mechanics/CLI/items/img/staff-of-the-woodlands.webp#right)

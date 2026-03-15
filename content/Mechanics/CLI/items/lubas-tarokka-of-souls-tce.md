@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Luba's Tarokka of Souls
+created: 2026-03-09T12:15:34.109-04:00
+modified: 2026-03-09T12:15:34.109-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/artifact
-aliases:
-- "Luba's Tarokka of Souls"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/artifact
+cssclasses: json5e-item
 ---
+
 # Luba's Tarokka of Souls
 *Wondrous item, artifact (requires attunement)*  
 ![](Mechanics/CLI/items/img/lubas-tarokka-of-souls.webp#right)

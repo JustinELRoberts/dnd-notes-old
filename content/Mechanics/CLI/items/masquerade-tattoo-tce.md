@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Masquerade Tattoo
+created: 2026-03-09T12:15:33.777-04:00
+modified: 2026-03-09T12:15:33.777-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/common
-- ttrpg-cli/item/wondrous/tattoo
-aliases:
-- "Masquerade Tattoo"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/common
+  - ttrpg-cli/item/wondrous/tattoo
+cssclasses: json5e-item
 ---
+
 # Masquerade Tattoo
 *Wondrous item (tattoo), common (requires attunement)*  
 

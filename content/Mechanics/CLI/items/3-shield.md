@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: +3 Shield
+created: 2026-03-09T12:15:33.822-04:00
+modified: 2026-03-09T12:15:33.822-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/very-rare
-- ttrpg-cli/item/shield/
-- ttrpg-cli/item/tier/major
-aliases:
-- "+3 Shield"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/very-rare
+  - ttrpg-cli/item/shield/
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # +3 Shield
 *Armor ([shield](Mechanics/CLI/items/shield-xphb.md)), major, very rare*  
 

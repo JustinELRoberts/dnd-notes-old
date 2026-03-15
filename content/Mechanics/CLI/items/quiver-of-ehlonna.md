@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Quiver of Ehlonna
+created: 2026-03-09T12:15:34.126-04:00
+modified: 2026-03-09T12:15:34.126-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/uncommon
-- ttrpg-cli/item/tier/major
-aliases:
-- "Quiver of Ehlonna"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/uncommon
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # Quiver of Ehlonna
 *Wondrous item, major, uncommon*  
 ![](Mechanics/CLI/items/img/quiver-of-ehlonna.webp#right)

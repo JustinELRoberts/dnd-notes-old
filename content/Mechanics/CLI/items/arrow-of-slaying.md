@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Arrow of Slaying
+created: 2026-03-09T12:15:33.828-04:00
+modified: 2026-03-09T12:15:33.828-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/gear/ammunition
-- ttrpg-cli/item/rarity/very-rare
-- ttrpg-cli/item/tier/minor
-aliases:
-- "Arrow of Slaying"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/gear/ammunition
+  - ttrpg-cli/item/rarity/very-rare
+  - ttrpg-cli/item/tier/minor
+cssclasses: json5e-item
 ---
+
 # Arrow of Slaying
 *Ammunition, minor, very rare*  
 ![](Mechanics/CLI/items/img/arrow-of-slaying.webp#right)

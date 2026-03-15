@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: +2 Rhythm-Maker's Drum
+created: 2026-03-09T12:15:33.872-04:00
+modified: 2026-03-09T12:15:33.872-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/gear/instrument
-- ttrpg-cli/item/rarity/rare
-aliases:
-- "+2 Rhythm-Maker's Drum"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/gear/instrument
+  - ttrpg-cli/item/rarity/rare
+cssclasses: json5e-item
 ---
+
 # +2 Rhythm-Maker's Drum
 *Wondrous item, instrument ([drum](Mechanics/CLI/items/drum-xphb.md)), rare (requires attunement by a bard)*  
 

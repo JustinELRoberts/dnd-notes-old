@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Ring Mail
+created: 2026-03-09T12:15:33.842-04:00
+modified: 2026-03-09T12:15:33.842-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/item/armor/heavy
-- ttrpg-cli/item/rarity/none
-aliases:
-- "Ring Mail"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/item/armor/heavy
+  - ttrpg-cli/item/rarity/none
+cssclasses: json5e-item
 ---
+
 # Ring Mail
 *Heavy armor*  
 ![](Mechanics/CLI/items/img/ring-mail.webp#right)

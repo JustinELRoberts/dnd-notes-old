@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Manifold Tool
+created: 2026-03-09T12:15:33.928-04:00
+modified: 2026-03-09T12:15:33.928-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/common
-aliases:
-- "Manifold Tool"
+  - ttrpg-cli/compendium/src/5e/efa
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/common
+cssclasses: json5e-item
 ---
+
 # Manifold Tool
 *Wondrous item, common (requires attunement)*  
 

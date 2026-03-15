@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Sovereign Glue
+created: 2026-03-09T12:15:33.994-04:00
+modified: 2026-03-09T12:15:33.994-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/legendary
-- ttrpg-cli/item/tier/minor
-aliases:
-- "Sovereign Glue"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/legendary
+  - ttrpg-cli/item/tier/minor
+cssclasses: json5e-item
 ---
+
 # Sovereign Glue
 *Wondrous item, minor, legendary*  
 ![](Mechanics/CLI/items/img/sovereign-glue.webp#right)

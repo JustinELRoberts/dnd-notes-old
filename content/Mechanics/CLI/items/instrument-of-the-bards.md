@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Instrument of the Bards
+created: 2026-03-09T12:15:34.002-04:00
+modified: 2026-03-09T12:15:34.002-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/gear/instrument
-- ttrpg-cli/item/rarity/varies
-aliases:
-- "Instrument of the Bards"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/gear/instrument
+  - ttrpg-cli/item/rarity/varies
+cssclasses: json5e-item
 ---
+
 # Instrument of the Bards
 *Wondrous item, instrument (requires attunement by a bard)*  
 

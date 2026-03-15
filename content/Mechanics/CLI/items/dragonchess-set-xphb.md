@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Dragonchess Set
+created: 2026-03-09T12:15:33.894-04:00
+modified: 2026-03-09T12:15:33.894-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/item/gear/gaming-set
-- ttrpg-cli/item/rarity/none
-aliases:
-- "Dragonchess Set"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/item/gear/gaming-set
+  - ttrpg-cli/item/rarity/none
+cssclasses: json5e-item
 ---
+
 # Dragonchess Set
 *Gaming set*  
 

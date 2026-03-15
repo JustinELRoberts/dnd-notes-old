@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Master's Amulet
+created: 2026-03-09T12:15:34.044-04:00
+modified: 2026-03-09T12:15:34.044-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/item/rarity/unknown/magic
-- ttrpg-cli/item/wondrous/other
-aliases:
-- "Master's Amulet"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/item/rarity/unknown/magic
+  - ttrpg-cli/item/wondrous/other
+cssclasses: json5e-item
 ---
+
 # Master's Amulet
 
 

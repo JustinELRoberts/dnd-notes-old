@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Viol
+created: 2026-03-09T12:15:34.134-04:00
+modified: 2026-03-09T12:15:34.134-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/item/gear/instrument
-- ttrpg-cli/item/rarity/none
-aliases:
-- "Viol"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/item/gear/instrument
+  - ttrpg-cli/item/rarity/none
+cssclasses: json5e-item
 ---
+
 # Viol
 *Instrument*  
 

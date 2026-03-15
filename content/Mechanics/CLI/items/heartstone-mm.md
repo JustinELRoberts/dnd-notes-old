@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Heartstone
+created: 2026-03-09T12:15:33.942-04:00
+modified: 2026-03-09T12:15:33.942-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/item/rarity/very-rare
-- ttrpg-cli/item/wondrous/other
-aliases:
-- "Heartstone"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/item/rarity/very-rare
+  - ttrpg-cli/item/wondrous/other
+cssclasses: json5e-item
 ---
+
 # Heartstone
 *Very rare*  
 

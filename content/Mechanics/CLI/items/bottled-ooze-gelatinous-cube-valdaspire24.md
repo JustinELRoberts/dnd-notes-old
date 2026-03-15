@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Bottled Ooze (Gelatinous Cube)
+created: 2026-03-09T12:15:33.941-04:00
+modified: 2026-03-09T12:15:33.942-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/item/rarity/uncommon
-aliases:
-- "Bottled Ooze (Gelatinous Cube)"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/item/rarity/uncommon
+cssclasses: json5e-item
 ---
+
 # Bottled Ooze (Gelatinous Cube)
 *Wondrous item, uncommon*  
 

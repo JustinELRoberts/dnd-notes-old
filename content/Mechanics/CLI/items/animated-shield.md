@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Animated Shield
+created: 2026-03-09T12:15:33.964-04:00
+modified: 2026-03-09T12:15:33.964-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/attunement/required
-- ttrpg-cli/item/rarity/very-rare
-- ttrpg-cli/item/shield/
-- ttrpg-cli/item/tier/major
-aliases:
-- "Animated Shield"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/attunement/required
+  - ttrpg-cli/item/rarity/very-rare
+  - ttrpg-cli/item/shield/
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # Animated Shield
 *Armor ([shield](Mechanics/CLI/items/shield-xphb.md)), major, very rare (requires attunement)*  
 ![](Mechanics/CLI/items/img/animated-shield.webp#right)

@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Bag of Beans
+created: 2026-03-09T12:15:33.893-04:00
+modified: 2026-03-09T12:15:33.893-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/rare
-- ttrpg-cli/item/tier/minor
-aliases:
-- "Bag of Beans"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/rare
+  - ttrpg-cli/item/tier/minor
+cssclasses: json5e-item
 ---
+
 # Bag of Beans
 *Wondrous item, minor, rare*  
 ![](Mechanics/CLI/items/img/bag-of-beans.webp#right)

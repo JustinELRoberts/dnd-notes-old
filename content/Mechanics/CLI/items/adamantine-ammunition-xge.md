@@ -1,22 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Adamantine Ammunition Adamantine Arrow Adamantine Bolt Adamantine Firearm Bullet Adamantine Grenade Adamantine Needle Adamantine Sling Bullet
+created: 2026-03-09T12:15:34.106-04:00
+modified: 2026-03-09T12:15:34.106-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/item/gear/ammunition
-- ttrpg-cli/item/rarity/unknown
-- ttrpg-cli/item/tier/minor
-- ttrpg-cli/item/wondrous/generic-variant
-aliases:
-- "Adamantine Ammunition"
-- "Adamantine Arrow"
-- "Adamantine Bolt"
-- "Adamantine Firearm Bullet"
-- "Adamantine Grenade"
-- "Adamantine Needle"
-- "Adamantine Sling Bullet"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/item/gear/ammunition
+  - ttrpg-cli/item/rarity/unknown
+  - ttrpg-cli/item/tier/minor
+  - ttrpg-cli/item/wondrous/generic-variant
+cssclasses: json5e-item
 ---
+
 # Adamantine Ammunition
 *Ammunition, minor*  
 

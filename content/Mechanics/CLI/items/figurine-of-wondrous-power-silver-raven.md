@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Figurine of Wondrous Power, Silver Raven
+created: 2026-03-09T12:15:33.889-04:00
+modified: 2026-03-09T12:15:33.889-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/rarity/uncommon
-- ttrpg-cli/item/tier/major
-aliases:
-- "Figurine of Wondrous Power, Silver Raven"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/rarity/uncommon
+  - ttrpg-cli/item/tier/major
+cssclasses: json5e-item
 ---
+
 # Figurine of Wondrous Power, Silver Raven
 *Wondrous item, major, uncommon*  
 

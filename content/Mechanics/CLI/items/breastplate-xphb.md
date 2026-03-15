@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Breastplate
+created: 2026-03-09T12:15:33.870-04:00
+modified: 2026-03-09T12:15:33.870-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/item/armor/medium
-- ttrpg-cli/item/rarity/none
-aliases:
-- "Breastplate"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/item/armor/medium
+  - ttrpg-cli/item/rarity/none
+cssclasses: json5e-item
 ---
+
 # Breastplate
 *Medium armor*  
 ![](Mechanics/CLI/items/img/breastplate.webp#right)

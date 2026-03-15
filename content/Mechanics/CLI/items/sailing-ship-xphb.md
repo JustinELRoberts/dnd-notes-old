@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Sailing Ship
+created: 2026-03-09T12:15:33.990-04:00
+modified: 2026-03-09T12:15:33.990-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/item/rarity/none
-- ttrpg-cli/item/vehicle/ship-water
-aliases:
-- "Sailing Ship"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/item/rarity/none
+  - ttrpg-cli/item/vehicle/ship-water
+cssclasses: json5e-item
 ---
+
 # Sailing Ship
 *Ship, vehicle (water)*  
 

@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Bagpipes
+created: 2026-03-09T12:15:33.832-04:00
+modified: 2026-03-09T12:15:33.832-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/item/gear/instrument
-- ttrpg-cli/item/rarity/none
-aliases:
-- "Bagpipes"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/item/gear/instrument
+  - ttrpg-cli/item/rarity/none
+cssclasses: json5e-item
 ---
+
 # Bagpipes
 *Instrument*  
 

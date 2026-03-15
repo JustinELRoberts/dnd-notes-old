@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Pan Flute
+created: 2026-03-09T12:15:33.977-04:00
+modified: 2026-03-09T12:15:33.977-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/item/gear/instrument
-- ttrpg-cli/item/rarity/none
-aliases:
-- "Pan Flute"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/item/gear/instrument
+  - ttrpg-cli/item/rarity/none
+cssclasses: json5e-item
 ---
+
 # Pan Flute
 *Instrument*  
 

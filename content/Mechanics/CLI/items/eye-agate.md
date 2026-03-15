@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-item
+publish: true
+aliases: Eye Agate
+created: 2026-03-09T12:15:34.093-04:00
+modified: 2026-03-09T12:15:34.093-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/item/gear/treasure-gemstone
-- ttrpg-cli/item/rarity/none
-aliases:
-- "Eye Agate"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/item/gear/treasure-gemstone
+  - ttrpg-cli/item/rarity/none
+cssclasses: json5e-item
 ---
+
 # Eye Agate
 *Treasure (gemstone)*  
 
