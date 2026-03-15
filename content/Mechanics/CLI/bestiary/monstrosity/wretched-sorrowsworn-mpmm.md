@@ -1,18 +1,19 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Wretched Sorrowsworn
+created: 2026-03-09T12:15:33.928-04:00
+modified: 2026-03-09T12:15:33.928-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/1-4
-- ttrpg-cli/monster/environment/swamp
-- ttrpg-cli/monster/environment/underdark
-- ttrpg-cli/monster/environment/urban
-- ttrpg-cli/monster/size/small
-- ttrpg-cli/monster/type/monstrosity
-aliases:
-- "Wretched Sorrowsworn"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/1-4
+  - ttrpg-cli/monster/environment/swamp
+  - ttrpg-cli/monster/environment/underdark
+  - ttrpg-cli/monster/environment/urban
+  - ttrpg-cli/monster/size/small
+  - ttrpg-cli/monster/type/monstrosity
+cssclasses: json5e-monster
 ---
+
 # Wretched Sorrowsworn
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 224*  
 ![](Mechanics/CLI/bestiary/monstrosity/img/wretched-sorrowsworn.webp#right)

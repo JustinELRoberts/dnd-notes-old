@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Ogre Zombie
+created: 2026-03-09T12:15:33.899-04:00
+modified: 2026-03-09T12:15:33.899-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/2
-- ttrpg-cli/monster/size/large
-- ttrpg-cli/monster/type/undead
-aliases:
-- "Ogre Zombie"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/2
+  - ttrpg-cli/monster/size/large
+  - ttrpg-cli/monster/type/undead
+cssclasses: json5e-monster
 ---
+
 # Ogre Zombie
 *Source: Monster Manual p. 316. Available in the <span title='Systems Reference Document (5.1)'>SRD</span>*  
 ![](Mechanics/CLI/bestiary/undead/img/ogre-zombie.webp#right)

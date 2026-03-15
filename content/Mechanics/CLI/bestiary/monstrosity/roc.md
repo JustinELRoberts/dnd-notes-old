@@ -1,20 +1,21 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Roc
+created: 2026-03-09T12:15:33.797-04:00
+modified: 2026-03-09T12:15:33.798-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/11
-- ttrpg-cli/monster/environment/arctic
-- ttrpg-cli/monster/environment/coastal
-- ttrpg-cli/monster/environment/desert
-- ttrpg-cli/monster/environment/hill
-- ttrpg-cli/monster/environment/mountain
-- ttrpg-cli/monster/size/gargantuan
-- ttrpg-cli/monster/type/monstrosity
-aliases:
-- "Roc"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/11
+  - ttrpg-cli/monster/environment/arctic
+  - ttrpg-cli/monster/environment/coastal
+  - ttrpg-cli/monster/environment/desert
+  - ttrpg-cli/monster/environment/hill
+  - ttrpg-cli/monster/environment/mountain
+  - ttrpg-cli/monster/size/gargantuan
+  - ttrpg-cli/monster/type/monstrosity
+cssclasses: json5e-monster
 ---
+
 # Roc
 *Source: Monster Manual p. 260. Available in the <span title='Systems Reference Document (5.1)'>SRD</span>*  
 ![](Mechanics/CLI/bestiary/monstrosity/img/roc.webp#right)

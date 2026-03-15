@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Fraz-Urb'luu
+created: 2026-03-09T12:15:34.026-04:00
+modified: 2026-03-09T12:15:34.026-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/23
-- ttrpg-cli/monster/size/large
-- ttrpg-cli/monster/type/fiend/demon
-aliases:
-- "Fraz-Urb'luu"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/23
+  - ttrpg-cli/monster/size/large
+  - ttrpg-cli/monster/type/fiend/demon
+cssclasses: json5e-monster
 ---
+
 # Fraz-Urb'luu
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 129*  
 ![](Mechanics/CLI/bestiary/npc/img/fraz-urbluu.webp#right)

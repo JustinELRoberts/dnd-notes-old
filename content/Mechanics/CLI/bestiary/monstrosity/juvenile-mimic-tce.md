@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Juvenile Mimic
+created: 2026-03-09T12:15:34.095-04:00
+modified: 2026-03-09T12:15:34.095-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/monster/cr/0
-- ttrpg-cli/monster/size/tiny
-- ttrpg-cli/monster/type/monstrosity/shapechanger
-aliases:
-- "Juvenile Mimic"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/monster/cr/0
+  - ttrpg-cli/monster/size/tiny
+  - ttrpg-cli/monster/type/monstrosity/shapechanger
+cssclasses: json5e-monster
 ---
+
 # Juvenile Mimic
 *Source: Tasha's Cauldron of Everything p. 167*  
 

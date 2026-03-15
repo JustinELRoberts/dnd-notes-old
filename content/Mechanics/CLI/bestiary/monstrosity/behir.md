@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Behir
+created: 2026-03-09T12:15:33.903-04:00
+modified: 2026-03-09T12:15:33.903-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/11
-- ttrpg-cli/monster/environment/underdark
-- ttrpg-cli/monster/size/huge
-- ttrpg-cli/monster/type/monstrosity
-aliases:
-- "Behir"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/11
+  - ttrpg-cli/monster/environment/underdark
+  - ttrpg-cli/monster/size/huge
+  - ttrpg-cli/monster/type/monstrosity
+cssclasses: json5e-monster
 ---
+
 # Behir
 *Source: Monster Manual p. 25. Available in the <span title='Systems Reference Document (5.1)'>SRD</span>*  
 ![](Mechanics/CLI/bestiary/monstrosity/img/behir.webp#right)

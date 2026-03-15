@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Demilich (Trap Soul)
+created: 2026-03-09T12:15:34.029-04:00
+modified: 2026-03-09T12:15:34.029-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/21
-- ttrpg-cli/monster/size/tiny
-- ttrpg-cli/monster/type/undead
-aliases:
-- "Demilich (Trap Soul)"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/21
+  - ttrpg-cli/monster/size/tiny
+  - ttrpg-cli/monster/type/undead
+cssclasses: json5e-monster
 ---
+
 # Demilich (Trap Soul)
 *Source: Monster Manual p. 48*  
 

@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Zuggtmoy
+created: 2026-03-09T12:15:33.991-04:00
+modified: 2026-03-09T12:15:33.991-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/23
-- ttrpg-cli/monster/size/large
-- ttrpg-cli/monster/type/fiend/demon
-aliases:
-- "Zuggtmoy"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/23
+  - ttrpg-cli/monster/size/large
+  - ttrpg-cli/monster/type/fiend/demon
+cssclasses: json5e-monster
 ---
+
 # Zuggtmoy
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 281*  
 ![](Mechanics/CLI/bestiary/npc/img/zuggtmoy.webp#right)

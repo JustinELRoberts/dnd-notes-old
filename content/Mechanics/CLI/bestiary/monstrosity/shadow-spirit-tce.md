@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Shadow Spirit
+created: 2026-03-09T12:15:33.919-04:00
+modified: 2026-03-09T12:15:33.919-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/monster/cr/
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/monstrosity
-aliases:
-- "Shadow Spirit"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/monster/cr/
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/monstrosity
+cssclasses: json5e-monster
 ---
+
 # Shadow Spirit
 *Source: Tasha's Cauldron of Everything p. 114*  
 ![](Mechanics/CLI/bestiary/monstrosity/img/summon-shadowspawn.webp#center)

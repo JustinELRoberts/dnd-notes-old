@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Cockatrice
+created: 2026-03-09T12:15:33.786-04:00
+modified: 2026-03-09T12:15:33.786-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/1-2
-- ttrpg-cli/monster/environment/grassland
-- ttrpg-cli/monster/size/small
-- ttrpg-cli/monster/type/monstrosity
-aliases:
-- "Cockatrice"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/1-2
+  - ttrpg-cli/monster/environment/grassland
+  - ttrpg-cli/monster/size/small
+  - ttrpg-cli/monster/type/monstrosity
+cssclasses: json5e-monster
 ---
+
 # Cockatrice
 *Source: Monster Manual p. 42. Available in the <span title='Systems Reference Document (5.1)'>SRD</span> and the Basic Rules (2014)*  
 ![](Mechanics/CLI/bestiary/monstrosity/img/cockatrice.webp#right)

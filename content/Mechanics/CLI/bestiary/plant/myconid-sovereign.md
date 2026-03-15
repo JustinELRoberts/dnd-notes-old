@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Myconid Sovereign
+created: 2026-03-09T12:15:34.045-04:00
+modified: 2026-03-09T12:15:34.045-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/2
-- ttrpg-cli/monster/environment/underdark
-- ttrpg-cli/monster/size/large
-- ttrpg-cli/monster/type/plant
-aliases:
-- "Myconid Sovereign"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/2
+  - ttrpg-cli/monster/environment/underdark
+  - ttrpg-cli/monster/size/large
+  - ttrpg-cli/monster/type/plant
+cssclasses: json5e-monster
 ---
+
 # Myconid Sovereign
 *Source: Monster Manual p. 232*  
 ![](Mechanics/CLI/bestiary/plant/img/myconids.webp#right)

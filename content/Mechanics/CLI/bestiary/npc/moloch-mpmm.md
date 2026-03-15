@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Moloch
+created: 2026-03-09T12:15:34.100-04:00
+modified: 2026-03-09T12:15:34.100-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/21
-- ttrpg-cli/monster/size/large
-- ttrpg-cli/monster/type/fiend/devil
-aliases:
-- "Moloch"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/21
+  - ttrpg-cli/monster/size/large
+  - ttrpg-cli/monster/type/fiend/devil
+cssclasses: json5e-monster
 ---
+
 # Moloch
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 183*  
 ![](Mechanics/CLI/bestiary/npc/img/moloch.webp#right)

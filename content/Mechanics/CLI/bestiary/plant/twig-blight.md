@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Twig Blight
+created: 2026-03-09T12:15:33.961-04:00
+modified: 2026-03-09T12:15:33.961-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/1-8
-- ttrpg-cli/monster/environment/forest
-- ttrpg-cli/monster/size/small
-- ttrpg-cli/monster/type/plant
-aliases:
-- "Twig Blight"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/1-8
+  - ttrpg-cli/monster/environment/forest
+  - ttrpg-cli/monster/size/small
+  - ttrpg-cli/monster/type/plant
+cssclasses: json5e-monster
 ---
+
 # Twig Blight
 *Source: Monster Manual p. 32. Available in the Basic Rules (2014)*  
 ![](Mechanics/CLI/bestiary/plant/img/twig-blight.webp#right)

@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Demilich
+created: 2026-03-09T12:15:33.908-04:00
+modified: 2026-03-09T12:15:33.908-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/18
-- ttrpg-cli/monster/size/tiny
-- ttrpg-cli/monster/type/undead
-aliases:
-- "Demilich"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/18
+  - ttrpg-cli/monster/size/tiny
+  - ttrpg-cli/monster/type/undead
+cssclasses: json5e-monster
 ---
+
 # Demilich
 *Source: Monster Manual p. 48*  
 ![](Mechanics/CLI/bestiary/undead/img/demilich.webp#right)

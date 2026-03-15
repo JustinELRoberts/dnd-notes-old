@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Grep
+created: 2026-03-09T12:15:33.810-04:00
+modified: 2026-03-09T12:15:33.810-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/monster/cr/1-2
-- ttrpg-cli/monster/size/tiny
-- ttrpg-cli/monster/type/monstrosity/familiar
-aliases:
-- "Grep"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/monster/cr/1-2
+  - ttrpg-cli/monster/size/tiny
+  - ttrpg-cli/monster/type/monstrosity/familiar
+cssclasses: json5e-monster
 ---
+
 # Grep
 *Source: Valda's Spire of Secrets (2024) p. 0*  
 ![](https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/ValdaWitch/Creatures/Grep.webp#right)

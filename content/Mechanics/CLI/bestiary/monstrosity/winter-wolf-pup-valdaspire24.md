@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Winter Wolf Pup
+created: 2026-03-09T12:15:34.046-04:00
+modified: 2026-03-09T12:15:34.046-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/monster/cr/1-8
-- ttrpg-cli/monster/size/small
-- ttrpg-cli/monster/type/monstrosity/familiar
-aliases:
-- "Winter Wolf Pup"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/monster/cr/1-8
+  - ttrpg-cli/monster/size/small
+  - ttrpg-cli/monster/type/monstrosity/familiar
+cssclasses: json5e-monster
 ---
+
 # Winter Wolf Pup
 *Source: Valda's Spire of Secrets (2024) p. 0*  
 

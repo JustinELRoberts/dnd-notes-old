@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Titivilus
+created: 2026-03-09T12:15:34.018-04:00
+modified: 2026-03-09T12:15:34.018-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/16
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/fiend/devil
-aliases:
-- "Titivilus"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/16
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/fiend/devil
+cssclasses: json5e-monster
 ---
+
 # Titivilus
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 242*  
 ![](Mechanics/CLI/bestiary/npc/img/titivilus.webp#right)

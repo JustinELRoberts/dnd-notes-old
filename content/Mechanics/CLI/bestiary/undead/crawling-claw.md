@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Crawling Claw
+created: 2026-03-09T12:15:33.859-04:00
+modified: 2026-03-09T12:15:33.860-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/0
-- ttrpg-cli/monster/size/tiny
-- ttrpg-cli/monster/type/undead
-aliases:
-- "Crawling Claw"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/0
+  - ttrpg-cli/monster/size/tiny
+  - ttrpg-cli/monster/type/undead
+cssclasses: json5e-monster
 ---
+
 # Crawling Claw
 *Source: Monster Manual p. 44*  
 ![](Mechanics/CLI/bestiary/undead/img/crawling-claw.webp#right)

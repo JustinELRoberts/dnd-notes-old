@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Bael
+created: 2026-03-09T12:15:34.103-04:00
+modified: 2026-03-09T12:15:34.103-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/19
-- ttrpg-cli/monster/size/large
-- ttrpg-cli/monster/type/fiend/devil
-aliases:
-- "Bael"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/19
+  - ttrpg-cli/monster/size/large
+  - ttrpg-cli/monster/type/fiend/devil
+cssclasses: json5e-monster
 ---
+
 # Bael
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 54*  
 ![](Mechanics/CLI/bestiary/npc/img/bael.webp#right)

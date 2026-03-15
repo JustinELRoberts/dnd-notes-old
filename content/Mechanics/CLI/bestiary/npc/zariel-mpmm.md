@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Zariel
+created: 2026-03-09T12:15:34.031-04:00
+modified: 2026-03-09T12:15:34.031-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/26
-- ttrpg-cli/monster/size/large
-- ttrpg-cli/monster/type/fiend/devil
-aliases:
-- "Zariel"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/26
+  - ttrpg-cli/monster/size/large
+  - ttrpg-cli/monster/type/fiend/devil
+cssclasses: json5e-monster
 ---
+
 # Zariel
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 280*  
 ![](Mechanics/CLI/bestiary/npc/img/zariel.webp#right)

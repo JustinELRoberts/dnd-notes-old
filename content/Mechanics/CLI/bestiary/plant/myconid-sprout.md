@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Myconid Sprout
+created: 2026-03-09T12:15:34.015-04:00
+modified: 2026-03-09T12:15:34.015-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/0
-- ttrpg-cli/monster/environment/underdark
-- ttrpg-cli/monster/size/small
-- ttrpg-cli/monster/type/plant
-aliases:
-- "Myconid Sprout"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/0
+  - ttrpg-cli/monster/environment/underdark
+  - ttrpg-cli/monster/size/small
+  - ttrpg-cli/monster/type/plant
+cssclasses: json5e-monster
 ---
+
 # Myconid Sprout
 *Source: Monster Manual p. 230*  
 ![](Mechanics/CLI/bestiary/plant/img/myconids.webp#right)

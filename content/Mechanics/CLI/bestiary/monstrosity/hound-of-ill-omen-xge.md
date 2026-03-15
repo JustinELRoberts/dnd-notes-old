@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Hound of Ill Omen
+created: 2026-03-09T12:15:33.795-04:00
+modified: 2026-03-09T12:15:33.796-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/monster/cr/1
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/monstrosity
-aliases:
-- "Hound of Ill Omen"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/monster/cr/1
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/monstrosity
+cssclasses: json5e-monster
 ---
+
 # Hound of Ill Omen
 *Source: Xanathar's Guide to Everything p. 50*  
 

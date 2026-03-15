@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Vampire Warrior
+created: 2026-03-09T12:15:33.822-04:00
+modified: 2026-03-09T12:15:33.822-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/15
-- ttrpg-cli/monster/environment/urban
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/undead/shapechanger
-aliases:
-- "Vampire Warrior"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/15
+  - ttrpg-cli/monster/environment/urban
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/undead/shapechanger
+cssclasses: json5e-monster
 ---
+
 # Vampire Warrior
 *Source: Monster Manual p. 298*  
 ![](Mechanics/CLI/bestiary/undead/img/vampire.webp#right)

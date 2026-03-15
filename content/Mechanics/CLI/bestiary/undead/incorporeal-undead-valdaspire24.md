@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Incorporeal Undead
+created: 2026-03-09T12:15:34.096-04:00
+modified: 2026-03-09T12:15:34.096-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/monster/cr/
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/undead/cohort
-- ttrpg-cli/monster/type/undead/skull-banner-subclass
-aliases:
-- "Incorporeal Undead"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/monster/cr/
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/undead/cohort
+  - ttrpg-cli/monster/type/undead/skull-banner-subclass
+cssclasses: json5e-monster
 ---
+
 # Incorporeal Undead
 *Source: Valda's Spire of Secrets (2024)*  
 

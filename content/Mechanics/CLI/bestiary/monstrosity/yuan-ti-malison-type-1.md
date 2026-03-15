@@ -1,19 +1,20 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Yuan-ti Malison (Type 1)
+created: 2026-03-09T12:15:34.048-04:00
+modified: 2026-03-09T12:15:34.048-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/3
-- ttrpg-cli/monster/environment/desert
-- ttrpg-cli/monster/environment/forest
-- ttrpg-cli/monster/environment/swamp
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/monstrosity/shapechanger
-- ttrpg-cli/monster/type/monstrosity/yuan-ti
-aliases:
-- "Yuan-ti Malison (Type 1)"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/3
+  - ttrpg-cli/monster/environment/desert
+  - ttrpg-cli/monster/environment/forest
+  - ttrpg-cli/monster/environment/swamp
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/monstrosity/shapechanger
+  - ttrpg-cli/monster/type/monstrosity/yuan-ti
+cssclasses: json5e-monster
 ---
+
 # Yuan-ti Malison (Type 1)
 *Source: Monster Manual p. 309*  
 ![](Mechanics/CLI/bestiary/monstrosity/img/yuan-ti-malison.webp#right)

@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Vine Blight
+created: 2026-03-09T12:15:33.863-04:00
+modified: 2026-03-09T12:15:33.863-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/1-2
-- ttrpg-cli/monster/environment/forest
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/plant
-aliases:
-- "Vine Blight"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/1-2
+  - ttrpg-cli/monster/environment/forest
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/plant
+cssclasses: json5e-monster
 ---
+
 # Vine Blight
 *Source: Monster Manual p. 32*  
 ![](Mechanics/CLI/bestiary/plant/img/vine-blight.webp#right)

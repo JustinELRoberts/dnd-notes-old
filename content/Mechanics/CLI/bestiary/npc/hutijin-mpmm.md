@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Hutijin
+created: 2026-03-09T12:15:33.815-04:00
+modified: 2026-03-09T12:15:33.815-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/21
-- ttrpg-cli/monster/size/large
-- ttrpg-cli/monster/type/fiend/devil
-aliases:
-- "Hutijin"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/21
+  - ttrpg-cli/monster/size/large
+  - ttrpg-cli/monster/type/fiend/devil
+cssclasses: json5e-monster
 ---
+
 # Hutijin
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 157*  
 ![](Mechanics/CLI/bestiary/npc/img/hutijin.webp#right)

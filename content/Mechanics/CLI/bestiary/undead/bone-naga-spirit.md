@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Bone Naga (Spirit)
+created: 2026-03-09T12:15:33.871-04:00
+modified: 2026-03-09T12:15:33.871-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/4
-- ttrpg-cli/monster/environment/underdark
-- ttrpg-cli/monster/size/large
-- ttrpg-cli/monster/type/undead
-aliases:
-- "Bone Naga (Spirit)"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/4
+  - ttrpg-cli/monster/environment/underdark
+  - ttrpg-cli/monster/size/large
+  - ttrpg-cli/monster/type/undead
+cssclasses: json5e-monster
 ---
+
 # Bone Naga (Spirit)
 *Source: Monster Manual p. 233*  
 ![](Mechanics/CLI/bestiary/undead/img/bone-naga.webp#right)

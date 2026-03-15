@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Baphomet
+created: 2026-03-09T12:15:33.847-04:00
+modified: 2026-03-09T12:15:33.847-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/23
-- ttrpg-cli/monster/size/huge
-- ttrpg-cli/monster/type/fiend/demon
-aliases:
-- "Baphomet"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/23
+  - ttrpg-cli/monster/size/huge
+  - ttrpg-cli/monster/type/fiend/demon
+cssclasses: json5e-monster
 ---
+
 # Baphomet
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 58*  
 ![](Mechanics/CLI/bestiary/npc/img/baphomet.webp#right)

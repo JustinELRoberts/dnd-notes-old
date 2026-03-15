@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Abominable Yeti
+created: 2026-03-09T12:15:33.907-04:00
+modified: 2026-03-09T12:15:33.907-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/9
-- ttrpg-cli/monster/environment/arctic
-- ttrpg-cli/monster/size/huge
-- ttrpg-cli/monster/type/monstrosity
-aliases:
-- "Abominable Yeti"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/9
+  - ttrpg-cli/monster/environment/arctic
+  - ttrpg-cli/monster/size/huge
+  - ttrpg-cli/monster/type/monstrosity
+cssclasses: json5e-monster
 ---
+
 # Abominable Yeti
 *Source: Monster Manual p. 306*  
 ![](Mechanics/CLI/bestiary/monstrosity/img/yeti.webp#right)
