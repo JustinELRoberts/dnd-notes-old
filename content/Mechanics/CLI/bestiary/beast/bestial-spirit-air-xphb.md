@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Bestial Spirit (Air)
+created: 2026-03-09T12:15:34.081-04:00
+modified: 2026-03-09T12:15:34.081-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/monster/cr/
-- ttrpg-cli/monster/size/small
-- ttrpg-cli/monster/type/beast
-aliases:
-- "Bestial Spirit (Air)"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/monster/cr/
+  - ttrpg-cli/monster/size/small
+  - ttrpg-cli/monster/type/beast
+cssclasses: json5e-monster
 ---
+
 # Bestial Spirit (Air)
 *Source: Player's Handbook (2024) p. 323*  
 

@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Giant Insect (Centipede)
+created: 2026-03-09T12:15:33.838-04:00
+modified: 2026-03-09T12:15:33.838-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/monster/cr/
-- ttrpg-cli/monster/size/large
-- ttrpg-cli/monster/type/beast
-aliases:
-- "Giant Insect (Centipede)"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/monster/cr/
+  - ttrpg-cli/monster/size/large
+  - ttrpg-cli/monster/type/beast
+cssclasses: json5e-monster
 ---
+
 # Giant Insect (Centipede)
 *Source: Player's Handbook (2024) p. 279. Available in the <span title='Systems Reference Document (5.2)'>SRD</span>*  
 

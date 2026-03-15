@@ -1,17 +1,18 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Derro
+created: 2026-03-09T12:15:33.950-04:00
+modified: 2026-03-09T12:15:33.950-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/1-4
-- ttrpg-cli/monster/environment/mountain
-- ttrpg-cli/monster/environment/underdark
-- ttrpg-cli/monster/size/small
-- ttrpg-cli/monster/type/aberration
-aliases:
-- "Derro"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/1-4
+  - ttrpg-cli/monster/environment/mountain
+  - ttrpg-cli/monster/environment/underdark
+  - ttrpg-cli/monster/size/small
+  - ttrpg-cli/monster/type/aberration
+cssclasses: json5e-monster
 ---
+
 # Derro
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 91*  
 ![](Mechanics/CLI/bestiary/aberration/img/derro.webp#right)

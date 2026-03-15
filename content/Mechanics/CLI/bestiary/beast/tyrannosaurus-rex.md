@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Tyrannosaurus Rex
+created: 2026-03-09T12:15:34.131-04:00
+modified: 2026-03-09T12:15:34.131-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/8
-- ttrpg-cli/monster/environment/grassland
-- ttrpg-cli/monster/size/huge
-- ttrpg-cli/monster/type/beast
-aliases:
-- "Tyrannosaurus Rex"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/8
+  - ttrpg-cli/monster/environment/grassland
+  - ttrpg-cli/monster/size/huge
+  - ttrpg-cli/monster/type/beast
+cssclasses: json5e-monster
 ---
+
 # Tyrannosaurus Rex
 *Source: Monster Manual p. 80. Available in the <span title='Systems Reference Document (5.1)'>SRD</span> and the Basic Rules (2014)*  
 ![](Mechanics/CLI/bestiary/beast/img/tyrannosaurus-rex.webp#right)

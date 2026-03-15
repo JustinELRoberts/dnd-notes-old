@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Aberrant Spirit
+created: 2026-03-09T12:15:33.915-04:00
+modified: 2026-03-09T12:15:33.915-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/monster/cr/
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/aberration
-aliases:
-- "Aberrant Spirit"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/monster/cr/
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/aberration
+cssclasses: json5e-monster
 ---
+
 # Aberrant Spirit
 *Source: Player's Handbook (2024) p. 322*  
 ![](Mechanics/CLI/bestiary/aberration/img/aberrant-spirit.webp#center)

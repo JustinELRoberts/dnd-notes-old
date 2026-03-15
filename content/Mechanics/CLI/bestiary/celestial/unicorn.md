@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Unicorn
+created: 2026-03-09T12:15:34.023-04:00
+modified: 2026-03-09T12:15:34.023-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/5
-- ttrpg-cli/monster/environment/forest
-- ttrpg-cli/monster/size/large
-- ttrpg-cli/monster/type/celestial
-aliases:
-- "Unicorn"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/5
+  - ttrpg-cli/monster/environment/forest
+  - ttrpg-cli/monster/size/large
+  - ttrpg-cli/monster/type/celestial
+cssclasses: json5e-monster
 ---
+
 # Unicorn
 *Source: Monster Manual p. 294. Available in the <span title='Systems Reference Document (5.1)'>SRD</span>*  
 ![](Mechanics/CLI/bestiary/celestial/img/unicorn.webp#right)

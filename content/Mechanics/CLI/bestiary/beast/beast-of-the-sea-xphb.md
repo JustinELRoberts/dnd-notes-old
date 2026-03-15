@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Beast of the Sea
+created: 2026-03-09T12:15:33.878-04:00
+modified: 2026-03-09T12:15:33.878-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/monster/cr/
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/beast
-aliases:
-- "Beast of the Sea"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/monster/cr/
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/beast
+cssclasses: json5e-monster
 ---
+
 # Beast of the Sea
 *Source: Player's Handbook (2024) p. 124*  
 ![](Mechanics/CLI/bestiary/beast/img/beast-of-the-sea.webp#center)

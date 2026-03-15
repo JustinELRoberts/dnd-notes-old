@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Hound
+created: 2026-03-09T12:15:33.997-04:00
+modified: 2026-03-09T12:15:33.997-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24extras
-- ttrpg-cli/monster/cr/
-- ttrpg-cli/monster/size/small-or-medium
-- ttrpg-cli/monster/type/beast
-aliases:
-- "Hound"
+  - ttrpg-cli/compendium/src/5e/valdaspire24extras
+  - ttrpg-cli/monster/cr/
+  - ttrpg-cli/monster/size/small-or-medium
+  - ttrpg-cli/monster/type/beast
+cssclasses: json5e-monster
 ---
+
 # Hound
 *Source: Valda's Spire of Secrets Extras (2024)*  
 

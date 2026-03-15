@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Flumph
+created: 2026-03-09T12:15:34.083-04:00
+modified: 2026-03-09T12:15:34.083-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/1-8
-- ttrpg-cli/monster/environment/underdark
-- ttrpg-cli/monster/size/small
-- ttrpg-cli/monster/type/aberration
-aliases:
-- "Flumph"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/1-8
+  - ttrpg-cli/monster/environment/underdark
+  - ttrpg-cli/monster/size/small
+  - ttrpg-cli/monster/type/aberration
+cssclasses: json5e-monster
 ---
+
 # Flumph
 *Source: Monster Manual p. 135*  
 ![](Mechanics/CLI/bestiary/aberration/img/flumph.webp#right)

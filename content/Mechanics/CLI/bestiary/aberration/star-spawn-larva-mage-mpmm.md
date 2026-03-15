@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Star Spawn Larva Mage
+created: 2026-03-09T12:15:33.898-04:00
+modified: 2026-03-09T12:15:33.898-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/16
-- ttrpg-cli/monster/environment/mountain
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/aberration
-aliases:
-- "Star Spawn Larva Mage"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/16
+  - ttrpg-cli/monster/environment/mountain
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/aberration
+cssclasses: json5e-monster
 ---
+
 # Star Spawn Larva Mage
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 228*  
 ![](Mechanics/CLI/bestiary/aberration/img/star-spawn-larva-mage.webp#right)

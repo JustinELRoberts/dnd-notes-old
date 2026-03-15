@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Solar
+created: 2026-03-09T12:15:33.892-04:00
+modified: 2026-03-09T12:15:33.892-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/21
-- ttrpg-cli/monster/size/large
-- ttrpg-cli/monster/type/celestial
-aliases:
-- "Solar"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/21
+  - ttrpg-cli/monster/size/large
+  - ttrpg-cli/monster/type/celestial
+cssclasses: json5e-monster
 ---
+
 # Solar
 *Source: Monster Manual p. 18. Available in the <span title='Systems Reference Document (5.1)'>SRD</span>*  
 ![](Mechanics/CLI/bestiary/celestial/img/solar.webp#right)

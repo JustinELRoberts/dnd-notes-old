@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Aberrant Spirit (Beholderkin)
+created: 2026-03-09T12:15:33.812-04:00
+modified: 2026-03-09T12:15:33.812-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/monster/cr/
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/aberration
-aliases:
-- "Aberrant Spirit (Beholderkin)"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/monster/cr/
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/aberration
+cssclasses: json5e-monster
 ---
+
 # Aberrant Spirit (Beholderkin)
 *Source: Player's Handbook (2024) p. 322*  
 

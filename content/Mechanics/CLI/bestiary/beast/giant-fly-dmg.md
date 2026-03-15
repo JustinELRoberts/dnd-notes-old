@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Giant Fly
+created: 2026-03-09T12:15:34.018-04:00
+modified: 2026-03-09T12:15:34.018-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/monster/cr/
-- ttrpg-cli/monster/size/large
-- ttrpg-cli/monster/type/beast
-aliases:
-- "Giant Fly"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/monster/cr/
+  - ttrpg-cli/monster/size/large
+  - ttrpg-cli/monster/type/beast
+cssclasses: json5e-monster
 ---
+
 # Giant Fly
 *Source: Dungeon Master's Guide p. 169*  
 ![](Mechanics/CLI/bestiary/beast/img/giant-fly.webp#center)

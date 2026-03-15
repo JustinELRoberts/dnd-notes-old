@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Celestial Spirit
+created: 2026-03-09T12:15:34.110-04:00
+modified: 2026-03-09T12:15:34.110-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/monster/cr/
-- ttrpg-cli/monster/size/large
-- ttrpg-cli/monster/type/celestial
-aliases:
-- "Celestial Spirit"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/monster/cr/
+  - ttrpg-cli/monster/size/large
+  - ttrpg-cli/monster/type/celestial
+cssclasses: json5e-monster
 ---
+
 # Celestial Spirit
 *Source: Player's Handbook (2024) p. 323*  
 ![](Mechanics/CLI/bestiary/celestial/img/celestial-spirit.webp#center)
