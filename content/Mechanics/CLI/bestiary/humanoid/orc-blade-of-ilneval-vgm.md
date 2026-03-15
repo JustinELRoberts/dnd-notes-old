@@ -1,20 +1,21 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Orc Blade of Ilneval
+created: 2026-03-09T12:15:33.922-04:00
+modified: 2026-03-09T12:15:33.922-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/vgm
-- ttrpg-cli/monster/cr/4
-- ttrpg-cli/monster/environment/forest
-- ttrpg-cli/monster/environment/grassland
-- ttrpg-cli/monster/environment/hill
-- ttrpg-cli/monster/environment/mountain
-- ttrpg-cli/monster/environment/underdark
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/humanoid/orc
-aliases:
-- "Orc Blade of Ilneval"
+  - ttrpg-cli/compendium/src/5e/vgm
+  - ttrpg-cli/monster/cr/4
+  - ttrpg-cli/monster/environment/forest
+  - ttrpg-cli/monster/environment/grassland
+  - ttrpg-cli/monster/environment/hill
+  - ttrpg-cli/monster/environment/mountain
+  - ttrpg-cli/monster/environment/underdark
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/humanoid/orc
+cssclasses: json5e-monster
 ---
+
 # Orc Blade of Ilneval
 *Source: Volo's Guide to Monsters p. 183*  
 

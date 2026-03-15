@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Githyanki Knight
+created: 2026-03-09T12:15:34.014-04:00
+modified: 2026-03-09T12:15:34.014-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/8
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/humanoid/gith
-aliases:
-- "Githyanki Knight"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/8
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/humanoid/gith
+cssclasses: json5e-monster
 ---
+
 # Githyanki Knight
 *Source: Monster Manual p. 160*  
 ![](Mechanics/CLI/bestiary/humanoid/img/githyanki.webp#right)

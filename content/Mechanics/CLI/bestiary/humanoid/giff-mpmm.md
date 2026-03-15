@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Giff
+created: 2026-03-09T12:15:33.989-04:00
+modified: 2026-03-09T12:15:33.989-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/3
-- ttrpg-cli/monster/environment/urban
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/humanoid
-aliases:
-- "Giff"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/3
+  - ttrpg-cli/monster/environment/urban
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/humanoid
+cssclasses: json5e-monster
 ---
+
 # Giff
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 138*  
 ![](Mechanics/CLI/bestiary/humanoid/img/giff.webp#right)

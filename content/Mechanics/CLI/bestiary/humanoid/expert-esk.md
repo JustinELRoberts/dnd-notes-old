@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Expert
+created: 2026-03-09T12:15:33.814-04:00
+modified: 2026-03-09T12:15:33.814-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/esk
-- ttrpg-cli/monster/cr/
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/humanoid
-aliases:
-- "Expert"
+  - ttrpg-cli/compendium/src/5e/esk
+  - ttrpg-cli/monster/cr/
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/humanoid
+cssclasses: json5e-monster
 ---
+
 # Expert
 *Source: Essentials Kit p. 63*  
 

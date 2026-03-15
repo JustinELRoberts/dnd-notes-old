@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Githzerai Anarch
+created: 2026-03-09T12:15:34.412-04:00
+modified: 2026-03-09T12:15:34.412-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/legendary-group
-aliases:
-- "Githzerai Anarch"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/legendary-group
+cssclasses: json5e-note
 ---
+
 # Githzerai Anarch
 
 ## Lair Actions

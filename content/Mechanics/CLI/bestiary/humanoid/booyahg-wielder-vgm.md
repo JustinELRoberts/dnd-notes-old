@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Booyahg Wielder
+created: 2026-03-09T12:15:33.789-04:00
+modified: 2026-03-09T12:15:33.789-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/vgm
-- ttrpg-cli/monster/cr/1-4
-- ttrpg-cli/monster/size/small
-- ttrpg-cli/monster/type/humanoid/goblinoid
-aliases:
-- "Booyahg Wielder"
+  - ttrpg-cli/compendium/src/5e/vgm
+  - ttrpg-cli/monster/cr/1-4
+  - ttrpg-cli/monster/size/small
+  - ttrpg-cli/monster/type/humanoid/goblinoid
+cssclasses: json5e-monster
 ---
+
 # Booyahg Wielder
 *Source: Volo's Guide to Monsters p. 42*  
 

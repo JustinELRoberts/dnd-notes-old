@@ -1,17 +1,18 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Duergar Mind Master
+created: 2026-03-09T12:15:34.102-04:00
+modified: 2026-03-09T12:15:34.102-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/2
-- ttrpg-cli/monster/environment/mountain
-- ttrpg-cli/monster/environment/underdark
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/humanoid/dwarf
-aliases:
-- "Duergar Mind Master"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/2
+  - ttrpg-cli/monster/environment/mountain
+  - ttrpg-cli/monster/environment/underdark
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/humanoid/dwarf
+cssclasses: json5e-monster
 ---
+
 # Duergar Mind Master
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 108*  
 ![](Mechanics/CLI/bestiary/humanoid/img/duergar-mind-master.webp#right)

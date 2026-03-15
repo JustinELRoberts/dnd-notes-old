@@ -1,17 +1,18 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Thri-kreen (Weapons and Psionics)
+created: 2026-03-09T12:15:34.029-04:00
+modified: 2026-03-09T12:15:34.029-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/1
-- ttrpg-cli/monster/environment/desert
-- ttrpg-cli/monster/environment/grassland
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/humanoid/thri-kreen
-aliases:
-- "Thri-kreen (Weapons and Psionics)"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/1
+  - ttrpg-cli/monster/environment/desert
+  - ttrpg-cli/monster/environment/grassland
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/humanoid/thri-kreen
+cssclasses: json5e-monster
 ---
+
 # Thri-kreen (Weapons and Psionics)
 *Source: Monster Manual p. 288*  
 

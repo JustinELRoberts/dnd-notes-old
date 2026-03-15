@@ -1,17 +1,18 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Sahuagin Baron
+created: 2026-03-09T12:15:34.021-04:00
+modified: 2026-03-09T12:15:34.021-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/5
-- ttrpg-cli/monster/environment/coastal
-- ttrpg-cli/monster/environment/underwater
-- ttrpg-cli/monster/size/large
-- ttrpg-cli/monster/type/humanoid/sahuagin
-aliases:
-- "Sahuagin Baron"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/5
+  - ttrpg-cli/monster/environment/coastal
+  - ttrpg-cli/monster/environment/underwater
+  - ttrpg-cli/monster/size/large
+  - ttrpg-cli/monster/type/humanoid/sahuagin
+cssclasses: json5e-monster
 ---
+
 # Sahuagin Baron
 *Source: Monster Manual p. 264*  
 ![](Mechanics/CLI/bestiary/humanoid/img/sahuagin-baron.webp#right)

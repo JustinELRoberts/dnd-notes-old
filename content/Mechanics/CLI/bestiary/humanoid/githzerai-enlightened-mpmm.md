@@ -1,18 +1,19 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Githzerai Enlightened
+created: 2026-03-09T12:15:34.054-04:00
+modified: 2026-03-09T12:15:34.054-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/10
-- ttrpg-cli/monster/environment/desert
-- ttrpg-cli/monster/environment/mountain
-- ttrpg-cli/monster/environment/urban
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/humanoid/gith
-aliases:
-- "Githzerai Enlightened"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/10
+  - ttrpg-cli/monster/environment/desert
+  - ttrpg-cli/monster/environment/mountain
+  - ttrpg-cli/monster/environment/urban
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/humanoid/gith
+cssclasses: json5e-monster
 ---
+
 # Githzerai Enlightened
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 143*  
 ![](Mechanics/CLI/bestiary/humanoid/img/githzerai-enlightened.webp#right)

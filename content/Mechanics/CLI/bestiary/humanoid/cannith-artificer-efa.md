@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Cannith Artificer
+created: 2026-03-09T12:15:33.984-04:00
+modified: 2026-03-09T12:15:33.984-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-- ttrpg-cli/monster/cr/4
-- ttrpg-cli/monster/size/small-or-medium
-- ttrpg-cli/monster/type/humanoid/human
-aliases:
-- "Cannith Artificer"
+  - ttrpg-cli/compendium/src/5e/efa
+  - ttrpg-cli/monster/cr/4
+  - ttrpg-cli/monster/size/small-or-medium
+  - ttrpg-cli/monster/type/humanoid/human
+cssclasses: json5e-monster
 ---
+
 # Cannith Artificer
 *Source: Eberron: Forge of the Artificer p. 80*  
 ![](Mechanics/CLI/bestiary/humanoid/img/cannith-artificer.webp#right)

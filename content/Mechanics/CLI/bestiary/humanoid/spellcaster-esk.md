@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Spellcaster
+created: 2026-03-09T12:15:33.883-04:00
+modified: 2026-03-09T12:15:33.884-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/esk
-- ttrpg-cli/monster/cr/
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/humanoid
-aliases:
-- "Spellcaster"
+  - ttrpg-cli/compendium/src/5e/esk
+  - ttrpg-cli/monster/cr/
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/humanoid
+cssclasses: json5e-monster
 ---
+
 # Spellcaster
 *Source: Essentials Kit p. 63*  
 

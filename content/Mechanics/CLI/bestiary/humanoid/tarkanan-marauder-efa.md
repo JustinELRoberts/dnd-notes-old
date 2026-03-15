@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Tarkanan Marauder
+created: 2026-03-09T12:15:33.980-04:00
+modified: 2026-03-09T12:15:33.980-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-- ttrpg-cli/monster/cr/11
-- ttrpg-cli/monster/size/small-or-medium
-- ttrpg-cli/monster/type/humanoid
-aliases:
-- "Tarkanan Marauder"
+  - ttrpg-cli/compendium/src/5e/efa
+  - ttrpg-cli/monster/cr/11
+  - ttrpg-cli/monster/size/small-or-medium
+  - ttrpg-cli/monster/type/humanoid
+cssclasses: json5e-monster
 ---
+
 # Tarkanan Marauder
 *Source: Eberron: Forge of the Artificer p. 73*  
 ![](Mechanics/CLI/bestiary/humanoid/img/tarkanan-marauder.webp#right)

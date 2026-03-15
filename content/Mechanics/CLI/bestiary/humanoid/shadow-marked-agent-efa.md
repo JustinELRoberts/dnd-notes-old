@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Shadow-Marked Agent
+created: 2026-03-09T12:15:33.955-04:00
+modified: 2026-03-09T12:15:33.955-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-- ttrpg-cli/monster/cr/7
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/humanoid/elf
-aliases:
-- "Shadow-Marked Agent"
+  - ttrpg-cli/compendium/src/5e/efa
+  - ttrpg-cli/monster/cr/7
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/humanoid/elf
+cssclasses: json5e-monster
 ---
+
 # Shadow-Marked Agent
 *Source: Eberron: Forge of the Artificer p. 84*  
 ![](Mechanics/CLI/bestiary/humanoid/img/shadow-marked-agent.webp#right)

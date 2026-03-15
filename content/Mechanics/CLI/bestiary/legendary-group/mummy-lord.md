@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Mummy Lord
+created: 2026-03-09T12:15:34.392-04:00
+modified: 2026-03-09T12:15:34.392-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/legendary-group
-aliases:
-- "Mummy Lord"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/legendary-group
+cssclasses: json5e-note
 ---
+
 # Mummy Lord
 
 ## Lair Actions

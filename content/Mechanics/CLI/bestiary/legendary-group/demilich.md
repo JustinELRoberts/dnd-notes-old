@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Demilich
+created: 2026-03-09T12:15:34.371-04:00
+modified: 2026-03-09T12:15:34.371-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/legendary-group
-aliases:
-- "Demilich"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/legendary-group
+cssclasses: json5e-note
 ---
+
 # Demilich
 
 ## Lair Actions

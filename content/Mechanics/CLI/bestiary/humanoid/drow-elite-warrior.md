@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Drow Elite Warrior
+created: 2026-03-09T12:15:33.856-04:00
+modified: 2026-03-09T12:15:33.856-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/5
-- ttrpg-cli/monster/environment/underdark
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/humanoid/drow-elf
-aliases:
-- "Drow Elite Warrior"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/5
+  - ttrpg-cli/monster/environment/underdark
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/humanoid/drow-elf
+cssclasses: json5e-monster
 ---
+
 # Drow Elite Warrior
 *Source: Monster Manual p. 128*  
 ![Drow](Mechanics/CLI/bestiary/humanoid/img/drow.webp#right)

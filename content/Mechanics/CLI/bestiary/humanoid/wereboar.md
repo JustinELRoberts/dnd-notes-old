@@ -1,19 +1,20 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Wereboar
+created: 2026-03-09T12:15:33.820-04:00
+modified: 2026-03-09T12:15:33.820-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/4
-- ttrpg-cli/monster/environment/forest
-- ttrpg-cli/monster/environment/grassland
-- ttrpg-cli/monster/environment/hill
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/humanoid/human
-- ttrpg-cli/monster/type/humanoid/shapechanger
-aliases:
-- "Wereboar"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/4
+  - ttrpg-cli/monster/environment/forest
+  - ttrpg-cli/monster/environment/grassland
+  - ttrpg-cli/monster/environment/hill
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/humanoid/human
+  - ttrpg-cli/monster/type/humanoid/shapechanger
+cssclasses: json5e-monster
 ---
+
 # Wereboar
 *Source: Monster Manual p. 209. Available in the <span title='Systems Reference Document (5.1)'>SRD</span>*  
 ![](Mechanics/CLI/bestiary/humanoid/img/wereboar.webp#right)

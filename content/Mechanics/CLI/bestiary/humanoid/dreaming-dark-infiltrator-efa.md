@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Dreaming Dark Infiltrator
+created: 2026-03-09T12:15:33.908-04:00
+modified: 2026-03-09T12:15:33.908-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-- ttrpg-cli/monster/cr/7
-- ttrpg-cli/monster/size/small-or-medium
-- ttrpg-cli/monster/type/humanoid
-aliases:
-- "Dreaming Dark Infiltrator"
+  - ttrpg-cli/compendium/src/5e/efa
+  - ttrpg-cli/monster/cr/7
+  - ttrpg-cli/monster/size/small-or-medium
+  - ttrpg-cli/monster/type/humanoid
+cssclasses: json5e-monster
 ---
+
 # Dreaming Dark Infiltrator
 *Source: Eberron: Forge of the Artificer p. 59*  
 ![](Mechanics/CLI/bestiary/humanoid/img/dreaming-dark-infiltrator.webp#right)

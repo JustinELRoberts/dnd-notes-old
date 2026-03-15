@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Drow Shadowblade
+created: 2026-03-09T12:15:33.916-04:00
+modified: 2026-03-09T12:15:33.916-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/11
-- ttrpg-cli/monster/environment/underdark
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/humanoid/drow-elf
-aliases:
-- "Drow Shadowblade"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/11
+  - ttrpg-cli/monster/environment/underdark
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/humanoid/drow-elf
+cssclasses: json5e-monster
 ---
+
 # Drow Shadowblade
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 105*  
 ![](Mechanics/CLI/bestiary/humanoid/img/drow-shadowblade.webp#right)

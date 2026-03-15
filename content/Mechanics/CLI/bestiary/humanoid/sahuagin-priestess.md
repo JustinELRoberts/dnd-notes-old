@@ -1,17 +1,18 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Sahuagin Priestess
+created: 2026-03-09T12:15:34.054-04:00
+modified: 2026-03-09T12:15:34.054-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/2
-- ttrpg-cli/monster/environment/coastal
-- ttrpg-cli/monster/environment/underwater
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/humanoid/sahuagin
-aliases:
-- "Sahuagin Priestess"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/2
+  - ttrpg-cli/monster/environment/coastal
+  - ttrpg-cli/monster/environment/underwater
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/humanoid/sahuagin
+cssclasses: json5e-monster
 ---
+
 # Sahuagin Priestess
 *Source: Monster Manual p. 264*  
 ![](Mechanics/CLI/bestiary/humanoid/img/sahuagin.webp#right)

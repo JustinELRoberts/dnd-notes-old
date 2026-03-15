@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Vadalis Heir
+created: 2026-03-09T12:15:34.012-04:00
+modified: 2026-03-09T12:15:34.012-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-- ttrpg-cli/monster/cr/4
-- ttrpg-cli/monster/size/small-or-medium
-- ttrpg-cli/monster/type/humanoid/human
-aliases:
-- "Vadalis Heir"
+  - ttrpg-cli/compendium/src/5e/efa
+  - ttrpg-cli/monster/cr/4
+  - ttrpg-cli/monster/size/small-or-medium
+  - ttrpg-cli/monster/type/humanoid/human
+cssclasses: json5e-monster
 ---
+
 # Vadalis Heir
 *Source: Eberron: Forge of the Artificer p. 85*  
 ![](Mechanics/CLI/bestiary/humanoid/img/vadalis-heir.webp#right)

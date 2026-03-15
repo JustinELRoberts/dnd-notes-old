@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Kundarak Warden
+created: 2026-03-09T12:15:33.966-04:00
+modified: 2026-03-09T12:15:33.966-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-- ttrpg-cli/monster/cr/5
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/humanoid/dwarf
-aliases:
-- "Kundarak Warden"
+  - ttrpg-cli/compendium/src/5e/efa
+  - ttrpg-cli/monster/cr/5
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/humanoid/dwarf
+cssclasses: json5e-monster
 ---
+
 # Kundarak Warden
 *Source: Eberron: Forge of the Artificer p. 81*  
 ![](Mechanics/CLI/bestiary/humanoid/img/kundarak-warden.webp#right)

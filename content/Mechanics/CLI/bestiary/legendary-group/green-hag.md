@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Green Hag
+created: 2026-03-09T12:15:34.418-04:00
+modified: 2026-03-09T12:15:34.418-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/legendary-group
-aliases:
-- "Green Hag"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/legendary-group
+cssclasses: json5e-note
 ---
+
 # Green Hag
 
 ## Lair Actions

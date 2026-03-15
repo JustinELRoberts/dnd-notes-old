@@ -1,17 +1,18 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Duergar Kavalrachni
+created: 2026-03-09T12:15:33.871-04:00
+modified: 2026-03-09T12:15:33.871-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/2
-- ttrpg-cli/monster/environment/mountain
-- ttrpg-cli/monster/environment/underdark
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/humanoid/dwarf
-aliases:
-- "Duergar Kavalrachni"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/2
+  - ttrpg-cli/monster/environment/mountain
+  - ttrpg-cli/monster/environment/underdark
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/humanoid/dwarf
+cssclasses: json5e-monster
 ---
+
 # Duergar Kavalrachni
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 107*  
 

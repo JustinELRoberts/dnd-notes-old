@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Bullywug
+created: 2026-03-09T12:15:34.056-04:00
+modified: 2026-03-09T12:15:34.056-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/1-4
-- ttrpg-cli/monster/environment/swamp
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/humanoid/bullywug
-aliases:
-- "Bullywug"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/1-4
+  - ttrpg-cli/monster/environment/swamp
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/humanoid/bullywug
+cssclasses: json5e-monster
 ---
+
 # Bullywug
 *Source: Monster Manual p. 35*  
 ![](Mechanics/CLI/bestiary/humanoid/img/bullywug.webp#right)

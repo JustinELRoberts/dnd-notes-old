@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Booyahg Slave of the Fiend
+created: 2026-03-09T12:15:33.973-04:00
+modified: 2026-03-09T12:15:33.973-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/vgm
-- ttrpg-cli/monster/cr/7
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/humanoid/any-race
-aliases:
-- "Booyahg Slave of the Fiend"
+  - ttrpg-cli/compendium/src/5e/vgm
+  - ttrpg-cli/monster/cr/7
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/humanoid/any-race
+cssclasses: json5e-monster
 ---
+
 # Booyahg Slave of the Fiend
 *Source: Volo's Guide to Monsters p. 42*  
 

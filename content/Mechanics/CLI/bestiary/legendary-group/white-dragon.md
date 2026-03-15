@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: White Dragon
+created: 2026-03-09T12:15:34.402-04:00
+modified: 2026-03-09T12:15:34.402-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/legendary-group
-aliases:
-- "White Dragon"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/legendary-group
+cssclasses: json5e-note
 ---
+
 # White Dragon
 
 ## Lair Actions

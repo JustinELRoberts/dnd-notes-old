@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Vulkoori Venom Priest
+created: 2026-03-09T12:15:34.028-04:00
+modified: 2026-03-09T12:15:34.028-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-- ttrpg-cli/monster/cr/2
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/humanoid/elf
-aliases:
-- "Vulkoori Venom Priest"
+  - ttrpg-cli/compendium/src/5e/efa
+  - ttrpg-cli/monster/cr/2
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/humanoid/elf
+cssclasses: json5e-monster
 ---
+
 # Vulkoori Venom Priest
 *Source: Eberron: Forge of the Artificer p. 98*  
 ![](Mechanics/CLI/bestiary/humanoid/img/vulkoori-venom-priest.webp#right)

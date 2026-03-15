@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Storm Giant Quintessent
+created: 2026-03-09T12:15:34.402-04:00
+modified: 2026-03-09T12:15:34.402-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/legendary-group
-aliases:
-- "Storm Giant Quintessent"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/legendary-group
+cssclasses: json5e-note
 ---
+
 # Storm Giant Quintessent
 
 ## Lair Actions

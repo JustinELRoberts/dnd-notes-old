@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Kuo-toa Monitor
+created: 2026-03-09T12:15:33.813-04:00
+modified: 2026-03-09T12:15:33.813-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/3
-- ttrpg-cli/monster/environment/underdark
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/humanoid/kuo-toa
-aliases:
-- "Kuo-toa Monitor"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/3
+  - ttrpg-cli/monster/environment/underdark
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/humanoid/kuo-toa
+cssclasses: json5e-monster
 ---
+
 # Kuo-toa Monitor
 *Source: Monster Manual p. 198*  
 ![](Mechanics/CLI/bestiary/humanoid/img/kuo-toa.webp#right)

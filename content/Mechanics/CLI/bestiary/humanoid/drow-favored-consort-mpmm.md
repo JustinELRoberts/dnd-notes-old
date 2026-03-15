@@ -1,17 +1,18 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Drow Favored Consort
+created: 2026-03-09T12:15:33.807-04:00
+modified: 2026-03-09T12:15:33.807-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/18
-- ttrpg-cli/monster/environment/underdark
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/humanoid/drow-elf
-- ttrpg-cli/monster/type/humanoid/wizard
-aliases:
-- "Drow Favored Consort"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/18
+  - ttrpg-cli/monster/environment/underdark
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/humanoid/drow-elf
+  - ttrpg-cli/monster/type/humanoid/wizard
+cssclasses: json5e-monster
 ---
+
 # Drow Favored Consort
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 100*  
 ![](Mechanics/CLI/bestiary/humanoid/img/drow-favored-consort.webp#right)
