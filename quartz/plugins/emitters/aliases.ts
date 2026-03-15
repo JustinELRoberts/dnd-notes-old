@@ -40,6 +40,16 @@ export const AliasRedirects: QuartzEmitterPlugin = () => ({
   name: "AliasRedirects",
   async *emit(ctx, content) {
     for (const [_tree, file] of content) {
+      let shouldContinue = false;
+      for (const alias of (file['data']['aliases'] ?? [])) {
+        if (alias.length > 255) {
+          shouldContinue = true;
+          break;
+        }
+      }
+      if (shouldContinue) {
+        continue;
+      }
       yield* processFile(ctx, file)
     }
   },
