@@ -1,19 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Arms of Hadar
+created: 2026-03-09T12:15:33.924-04:00
+modified: 2026-03-09T12:15:33.924-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/spell/class/warlock
-- ttrpg-cli/spell/level/1st-level
-- ttrpg-cli/spell/school/conjuration
-- ttrpg-cli/spell/subclass/aberrant-sorcery
-classes:
-- Sorcerer (Aberrant Sorcery)
-- Warlock
-aliases:
-- "Arms of Hadar"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/spell/class/warlock
+  - ttrpg-cli/spell/level/1st-level
+  - ttrpg-cli/spell/school/conjuration
+  - ttrpg-cli/spell/subclass/aberrant-sorcery
+cssclasses: json5e-spell
 ---
+
 # Arms of Hadar
 *1st-level, Conjuration*  
 ![](Mechanics/CLI/spells/img/arms-of-hadar.webp#right)

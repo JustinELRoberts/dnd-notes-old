@@ -1,21 +1,18 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Word of Control
+created: 2026-03-09T12:15:33.949-04:00
+modified: 2026-03-09T12:15:33.949-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/spell/class/bard
-- ttrpg-cli/spell/class/martyr
-- ttrpg-cli/spell/level/5th-level
-- ttrpg-cli/spell/school/enchantment
-- ttrpg-cli/spell/subclass/burden-of-truth
-classes:
-- Bard
-- Martyr
-- Martyr (Burden of Truth)
-aliases:
-- "Word of Control"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/spell/class/bard
+  - ttrpg-cli/spell/class/martyr
+  - ttrpg-cli/spell/level/5th-level
+  - ttrpg-cli/spell/school/enchantment
+  - ttrpg-cli/spell/subclass/burden-of-truth
+cssclasses: json5e-spell
 ---
+
 # Word of Control
 *5th-level, Enchantment*  
 

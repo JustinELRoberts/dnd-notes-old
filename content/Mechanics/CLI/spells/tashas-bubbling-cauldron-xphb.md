@@ -1,23 +1,19 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Tasha's Bubbling Cauldron
+created: 2026-03-09T12:15:33.787-04:00
+modified: 2026-03-09T12:15:33.787-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/spell/class/bard
-- ttrpg-cli/spell/class/warlock
-- ttrpg-cli/spell/class/wizard
-- ttrpg-cli/spell/level/6th-level
-- ttrpg-cli/spell/school/conjuration
-- ttrpg-cli/spell/subclass/alchemist
-classes:
-- Artificer (Alchemist)
-- Bard
-- Warlock
-- Wizard
-aliases:
-- "Tasha's Bubbling Cauldron"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/spell/class/bard
+  - ttrpg-cli/spell/class/warlock
+  - ttrpg-cli/spell/class/wizard
+  - ttrpg-cli/spell/level/6th-level
+  - ttrpg-cli/spell/school/conjuration
+  - ttrpg-cli/spell/subclass/alchemist
+cssclasses: json5e-spell
 ---
+
 # Tasha's Bubbling Cauldron
 *6th-level, Conjuration*  
 ![](Mechanics/CLI/spells/img/tashas-bubbling-cauldron.webp#right)

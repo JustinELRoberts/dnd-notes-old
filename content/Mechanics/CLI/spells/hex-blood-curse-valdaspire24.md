@@ -1,20 +1,18 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: "Hex: Blood Curse"
+created: 2026-03-09T12:15:34.131-04:00
+modified: 2026-03-09T12:15:34.131-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/spell/level/cantrip
-- ttrpg-cli/spell/optfeature/pact-of-the-tome
-- ttrpg-cli/spell/school/transmutation
-- ttrpg-cli/spell/subclass/blood-magic
-- ttrpg-cli/spell/subclass/house-of-knights
-classes:
-- Warmage (House of Knights)
-- Witch (Blood Magic)
-aliases:
-- "Hex: Blood Curse"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/spell/level/cantrip
+  - ttrpg-cli/spell/optfeature/pact-of-the-tome
+  - ttrpg-cli/spell/school/transmutation
+  - ttrpg-cli/spell/subclass/blood-magic
+  - ttrpg-cli/spell/subclass/house-of-knights
+cssclasses: json5e-spell
 ---
+
 # Hex: Blood Curse
 *cantrip, Transmutation*  
 

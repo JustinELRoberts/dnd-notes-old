@@ -1,31 +1,23 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Contagion
+created: 2026-03-09T12:15:33.797-04:00
+modified: 2026-03-09T12:15:33.797-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/spell/class/bard
-- ttrpg-cli/spell/class/cleric
-- ttrpg-cli/spell/class/druid
-- ttrpg-cli/spell/level/5th-level
-- ttrpg-cli/spell/school/necromancy
-- ttrpg-cli/spell/subclass/black-magic
-- ttrpg-cli/spell/subclass/circle-of-spores
-- ttrpg-cli/spell/subclass/crone
-- ttrpg-cli/spell/subclass/divine-soul/good
-- ttrpg-cli/spell/subclass/oathbreaker
-classes:
-- Bard
-- Cleric
-- Druid
-- Druid (Circle of Spores)
-- Necromancer (Crone)
-- Paladin (Oathbreaker)
-- Sorcerer (Divine Soul, Good)
-- Witch (Black Magic)
-aliases:
-- "Contagion"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/spell/class/bard
+  - ttrpg-cli/spell/class/cleric
+  - ttrpg-cli/spell/class/druid
+  - ttrpg-cli/spell/level/5th-level
+  - ttrpg-cli/spell/school/necromancy
+  - ttrpg-cli/spell/subclass/black-magic
+  - ttrpg-cli/spell/subclass/circle-of-spores
+  - ttrpg-cli/spell/subclass/crone
+  - ttrpg-cli/spell/subclass/divine-soul/good
+  - ttrpg-cli/spell/subclass/oathbreaker
+cssclasses: json5e-spell
 ---
+
 # Contagion
 *5th-level, Necromancy*  
 

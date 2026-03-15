@@ -1,17 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Word of Frailty
+created: 2026-03-09T12:15:33.982-04:00
+modified: 2026-03-09T12:15:33.982-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/spell/class/martyr
-- ttrpg-cli/spell/level/3rd-level
-- ttrpg-cli/spell/school/necromancy
-classes:
-- Martyr
-aliases:
-- "Word of Frailty"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/spell/class/martyr
+  - ttrpg-cli/spell/level/3rd-level
+  - ttrpg-cli/spell/school/necromancy
+cssclasses: json5e-spell
 ---
+
 # Word of Frailty
 *3rd-level, Necromancy*  
 

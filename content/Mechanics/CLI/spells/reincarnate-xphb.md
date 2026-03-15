@@ -1,23 +1,19 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Reincarnate
+created: 2026-03-09T12:15:33.816-04:00
+modified: 2026-03-09T12:15:33.816-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/spell/class/bard
-- ttrpg-cli/spell/class/druid
-- ttrpg-cli/spell/level/5th-level
-- ttrpg-cli/spell/school/necromancy
-- ttrpg-cli/spell/subclass/burden-of-rebirth
-- ttrpg-cli/spell/subclass/corpse-florist
-classes:
-- Bard
-- Druid
-- Martyr (Burden of Rebirth)
-- Necromancer (Corpse Florist)
-aliases:
-- "Reincarnate"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/spell/class/bard
+  - ttrpg-cli/spell/class/druid
+  - ttrpg-cli/spell/level/5th-level
+  - ttrpg-cli/spell/school/necromancy
+  - ttrpg-cli/spell/subclass/burden-of-rebirth
+  - ttrpg-cli/spell/subclass/corpse-florist
+cssclasses: json5e-spell
 ---
+
 # Reincarnate
 *5th-level, Necromancy*  
 

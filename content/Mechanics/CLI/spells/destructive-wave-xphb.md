@@ -1,17 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Destructive Wave
+created: 2026-03-09T12:15:33.908-04:00
+modified: 2026-03-09T12:15:33.908-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/spell/class/paladin
-- ttrpg-cli/spell/level/5th-level
-- ttrpg-cli/spell/school/evocation
-classes:
-- Paladin
-aliases:
-- "Destructive Wave"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/spell/class/paladin
+  - ttrpg-cli/spell/level/5th-level
+  - ttrpg-cli/spell/school/evocation
+cssclasses: json5e-spell
 ---
+
 # Destructive Wave
 *5th-level, Evocation*  
 

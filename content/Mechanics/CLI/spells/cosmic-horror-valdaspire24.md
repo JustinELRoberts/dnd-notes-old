@@ -1,25 +1,20 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Cosmic Horror
+created: 2026-03-09T12:15:33.787-04:00
+modified: 2026-03-09T12:15:33.787-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/spell/class/necromancer
-- ttrpg-cli/spell/class/sorcerer
-- ttrpg-cli/spell/class/warlock
-- ttrpg-cli/spell/class/wizard
-- ttrpg-cli/spell/level/3rd-level
-- ttrpg-cli/spell/school/conjuration
-- ttrpg-cli/spell/subclass/house-of-bishops
-classes:
-- Necromancer
-- Sorcerer
-- Warlock
-- Warmage (House of Bishops)
-- Wizard
-aliases:
-- "Cosmic Horror"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/spell/class/necromancer
+  - ttrpg-cli/spell/class/sorcerer
+  - ttrpg-cli/spell/class/warlock
+  - ttrpg-cli/spell/class/wizard
+  - ttrpg-cli/spell/level/3rd-level
+  - ttrpg-cli/spell/school/conjuration
+  - ttrpg-cli/spell/subclass/house-of-bishops
+cssclasses: json5e-spell
 ---
+
 # Cosmic Horror
 *3rd-level, Conjuration*  
 

@@ -1,21 +1,18 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Conjure Celestial
+created: 2026-03-09T12:15:33.997-04:00
+modified: 2026-03-09T12:15:33.997-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/spell/class/bard
-- ttrpg-cli/spell/class/cleric
-- ttrpg-cli/spell/level/7th-level
-- ttrpg-cli/spell/school/conjuration
-- ttrpg-cli/spell/subclass/divine-soul/good
-classes:
-- Bard
-- Cleric
-- Sorcerer (Divine Soul, Good)
-aliases:
-- "Conjure Celestial"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/spell/class/bard
+  - ttrpg-cli/spell/class/cleric
+  - ttrpg-cli/spell/level/7th-level
+  - ttrpg-cli/spell/school/conjuration
+  - ttrpg-cli/spell/subclass/divine-soul/good
+cssclasses: json5e-spell
 ---
+
 # Conjure Celestial
 *7th-level, Conjuration*  
 

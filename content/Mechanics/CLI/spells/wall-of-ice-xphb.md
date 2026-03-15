@@ -1,21 +1,18 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Wall of Ice
+created: 2026-03-09T12:15:34.113-04:00
+modified: 2026-03-09T12:15:34.113-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/spell/class/bard
-- ttrpg-cli/spell/class/wizard
-- ttrpg-cli/spell/level/6th-level
-- ttrpg-cli/spell/school/evocation
-- ttrpg-cli/spell/subclass/evoker
-classes:
-- Bard
-- Wizard
-- Wizard (Evoker)
-aliases:
-- "Wall of Ice"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/spell/class/bard
+  - ttrpg-cli/spell/class/wizard
+  - ttrpg-cli/spell/level/6th-level
+  - ttrpg-cli/spell/school/evocation
+  - ttrpg-cli/spell/subclass/evoker
+cssclasses: json5e-spell
 ---
+
 # Wall of Ice
 *6th-level, Evocation*  
 

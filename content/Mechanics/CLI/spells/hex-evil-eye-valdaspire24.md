@@ -1,18 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: "Hex: Evil Eye"
+created: 2026-03-09T12:15:33.875-04:00
+modified: 2026-03-09T12:15:33.875-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/spell/class/witch
-- ttrpg-cli/spell/level/cantrip
-- ttrpg-cli/spell/optfeature/pact-of-the-tome
-- ttrpg-cli/spell/school/illusion
-classes:
-- Witch
-aliases:
-- "Hex: Evil Eye"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/spell/class/witch
+  - ttrpg-cli/spell/level/cantrip
+  - ttrpg-cli/spell/optfeature/pact-of-the-tome
+  - ttrpg-cli/spell/school/illusion
+cssclasses: json5e-spell
 ---
+
 # Hex: Evil Eye
 *cantrip, Illusion*  
 

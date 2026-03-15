@@ -1,23 +1,19 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Transmute Rock
+created: 2026-03-09T12:15:33.981-04:00
+modified: 2026-03-09T12:15:33.981-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/spell/class/artificer
-- ttrpg-cli/spell/class/bard
-- ttrpg-cli/spell/class/druid
-- ttrpg-cli/spell/class/wizard
-- ttrpg-cli/spell/level/5th-level
-- ttrpg-cli/spell/school/transmutation
-classes:
-- Artificer
-- Bard
-- Druid
-- Wizard
-aliases:
-- "Transmute Rock"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/spell/class/artificer
+  - ttrpg-cli/spell/class/bard
+  - ttrpg-cli/spell/class/druid
+  - ttrpg-cli/spell/class/wizard
+  - ttrpg-cli/spell/level/5th-level
+  - ttrpg-cli/spell/school/transmutation
+cssclasses: json5e-spell
 ---
+
 # Transmute Rock
 *5th-level, Transmutation*  
 

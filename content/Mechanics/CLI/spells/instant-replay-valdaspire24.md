@@ -1,25 +1,20 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Instant Replay
+created: 2026-03-09T12:15:33.904-04:00
+modified: 2026-03-09T12:15:33.904-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/spell/class/bard
-- ttrpg-cli/spell/class/martyr
-- ttrpg-cli/spell/class/paladin
-- ttrpg-cli/spell/class/ranger
-- ttrpg-cli/spell/class/wizard
-- ttrpg-cli/spell/level/1st-level
-- ttrpg-cli/spell/school/transmutation
-classes:
-- Bard
-- Martyr
-- Paladin
-- Ranger
-- Wizard
-aliases:
-- "Instant Replay"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/spell/class/bard
+  - ttrpg-cli/spell/class/martyr
+  - ttrpg-cli/spell/class/paladin
+  - ttrpg-cli/spell/class/ranger
+  - ttrpg-cli/spell/class/wizard
+  - ttrpg-cli/spell/level/1st-level
+  - ttrpg-cli/spell/school/transmutation
+cssclasses: json5e-spell
 ---
+
 # Instant Replay
 *1st-level, Transmutation*  
 

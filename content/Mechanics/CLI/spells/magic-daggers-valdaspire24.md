@@ -1,20 +1,18 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Magic Daggers
+created: 2026-03-09T12:15:33.910-04:00
+modified: 2026-03-09T12:15:33.910-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/spell/class/warmage
-- ttrpg-cli/spell/level/cantrip
-- ttrpg-cli/spell/optfeature/pact-of-the-tome
-- ttrpg-cli/spell/school/conjuration
-- ttrpg-cli/spell/subclass/house-of-darts
-classes:
-- Warmage
-- Warmage (House of Darts)
-aliases:
-- "Magic Daggers"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/spell/class/warmage
+  - ttrpg-cli/spell/level/cantrip
+  - ttrpg-cli/spell/optfeature/pact-of-the-tome
+  - ttrpg-cli/spell/school/conjuration
+  - ttrpg-cli/spell/subclass/house-of-darts
+cssclasses: json5e-spell
 ---
+
 # Magic Daggers
 *cantrip, Conjuration*  
 

@@ -1,23 +1,21 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Sorcerous Burst
+created: 2026-03-09T12:15:34.118-04:00
+modified: 2026-03-09T12:15:34.118-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/spell/class/sorcerer
-- ttrpg-cli/spell/feat/aberrant-dragonmark
-- ttrpg-cli/spell/level/cantrip
-- ttrpg-cli/spell/optfeature/arcane-event
-- ttrpg-cli/spell/optfeature/pact-of-the-tome
-- ttrpg-cli/spell/race/kobold
-- ttrpg-cli/spell/school/evocation
-- ttrpg-cli/spell/subclass/drake-blooded
-classes:
-- Sorcerer
-- Warden (Drake-Blooded)
-aliases:
-- "Sorcerous Burst"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/spell/class/sorcerer
+  - ttrpg-cli/spell/feat/aberrant-dragonmark
+  - ttrpg-cli/spell/level/cantrip
+  - ttrpg-cli/spell/optfeature/arcane-event
+  - ttrpg-cli/spell/optfeature/pact-of-the-tome
+  - ttrpg-cli/spell/race/kobold
+  - ttrpg-cli/spell/school/evocation
+  - ttrpg-cli/spell/subclass/drake-blooded
+cssclasses: json5e-spell
 ---
+
 # Sorcerous Burst
 *cantrip, Evocation*  
 

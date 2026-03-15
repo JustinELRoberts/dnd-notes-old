@@ -1,21 +1,18 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Banishing Smite
+created: 2026-03-09T12:15:33.794-04:00
+modified: 2026-03-09T12:15:33.794-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/spell/class/paladin
-- ttrpg-cli/spell/level/5th-level
-- ttrpg-cli/spell/school/conjuration
-- ttrpg-cli/spell/subclass/battle-smith
-- ttrpg-cli/spell/subclass/the-hexblade
-classes:
-- Artificer (Battle Smith)
-- Paladin
-- Warlock (The Hexblade)
-aliases:
-- "Banishing Smite"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/spell/class/paladin
+  - ttrpg-cli/spell/level/5th-level
+  - ttrpg-cli/spell/school/conjuration
+  - ttrpg-cli/spell/subclass/battle-smith
+  - ttrpg-cli/spell/subclass/the-hexblade
+cssclasses: json5e-spell
 ---
+
 # Banishing Smite
 *5th-level, Conjuration*  
 

@@ -1,19 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Dead Fog
+created: 2026-03-09T12:15:34.122-04:00
+modified: 2026-03-09T12:15:34.122-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/spell/class/necromancer
-- ttrpg-cli/spell/level/3rd-level
-- ttrpg-cli/spell/school/necromancy
-- ttrpg-cli/spell/subclass/dead-mist-acolyte
-classes:
-- Necromancer
-- Necromancer (Dead Mist Acolyte)
-aliases:
-- "Dead Fog"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/spell/class/necromancer
+  - ttrpg-cli/spell/level/3rd-level
+  - ttrpg-cli/spell/school/necromancy
+  - ttrpg-cli/spell/subclass/dead-mist-acolyte
+cssclasses: json5e-spell
 ---
+
 # Dead Fog
 *3rd-level, Necromancy*  
 

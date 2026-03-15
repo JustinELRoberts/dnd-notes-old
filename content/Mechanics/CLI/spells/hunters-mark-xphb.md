@@ -1,21 +1,19 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Hunter's Mark
+created: 2026-03-09T12:15:33.790-04:00
+modified: 2026-03-09T12:15:33.790-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/spell/class/ranger
-- ttrpg-cli/spell/feat/fey-touched
-- ttrpg-cli/spell/feat/mark-of-finding
-- ttrpg-cli/spell/level/1st-level
-- ttrpg-cli/spell/school/divination
-- ttrpg-cli/spell/subclass/oath-of-vengeance
-classes:
-- Paladin (Oath of Vengeance)
-- Ranger
-aliases:
-- "Hunter's Mark"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/spell/class/ranger
+  - ttrpg-cli/spell/feat/fey-touched
+  - ttrpg-cli/spell/feat/mark-of-finding
+  - ttrpg-cli/spell/level/1st-level
+  - ttrpg-cli/spell/school/divination
+  - ttrpg-cli/spell/subclass/oath-of-vengeance
+cssclasses: json5e-spell
 ---
+
 # Hunter's Mark
 *1st-level, Divination*  
 

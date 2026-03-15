@@ -1,18 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Curse of Chains
+created: 2026-03-09T12:15:33.965-04:00
+modified: 2026-03-09T12:15:33.965-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/spell/class/witch
-- ttrpg-cli/spell/feat/fey-touched
-- ttrpg-cli/spell/level/1st-level
-- ttrpg-cli/spell/school/enchantment
-classes:
-- Witch
-aliases:
-- "Curse of Chains"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/spell/class/witch
+  - ttrpg-cli/spell/feat/fey-touched
+  - ttrpg-cli/spell/level/1st-level
+  - ttrpg-cli/spell/school/enchantment
+cssclasses: json5e-spell
 ---
+
 # Curse of Chains
 *1st-level, Enchantment*  
 

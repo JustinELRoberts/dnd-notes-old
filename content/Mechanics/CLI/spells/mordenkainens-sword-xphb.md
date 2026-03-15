@@ -1,21 +1,18 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Mordenkainen's Sword
+created: 2026-03-09T12:15:34.022-04:00
+modified: 2026-03-09T12:15:34.022-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/spell/class/bard
-- ttrpg-cli/spell/class/wizard
-- ttrpg-cli/spell/level/7th-level
-- ttrpg-cli/spell/school/evocation
-- ttrpg-cli/spell/subclass/evoker
-classes:
-- Bard
-- Wizard
-- Wizard (Evoker)
-aliases:
-- "Mordenkainen's Sword"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/spell/class/bard
+  - ttrpg-cli/spell/class/wizard
+  - ttrpg-cli/spell/level/7th-level
+  - ttrpg-cli/spell/school/evocation
+  - ttrpg-cli/spell/subclass/evoker
+cssclasses: json5e-spell
 ---
+
 # Mordenkainen's Sword
 *7th-level, Evocation*  
 

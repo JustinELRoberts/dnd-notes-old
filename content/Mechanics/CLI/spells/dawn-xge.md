@@ -1,25 +1,20 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Dawn
+created: 2026-03-09T12:15:34.128-04:00
+modified: 2026-03-09T12:15:34.128-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/spell/class/bard
-- ttrpg-cli/spell/class/cleric
-- ttrpg-cli/spell/class/wizard
-- ttrpg-cli/spell/level/5th-level
-- ttrpg-cli/spell/school/evocation
-- ttrpg-cli/spell/subclass/divine-soul/good
-- ttrpg-cli/spell/subclass/evoker
-classes:
-- Bard
-- Cleric
-- Sorcerer (Divine Soul, Good)
-- Wizard
-- Wizard (Evoker)
-aliases:
-- "Dawn"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/spell/class/bard
+  - ttrpg-cli/spell/class/cleric
+  - ttrpg-cli/spell/class/wizard
+  - ttrpg-cli/spell/level/5th-level
+  - ttrpg-cli/spell/school/evocation
+  - ttrpg-cli/spell/subclass/divine-soul/good
+  - ttrpg-cli/spell/subclass/evoker
+cssclasses: json5e-spell
 ---
+
 # Dawn
 *5th-level, Evocation*  
 

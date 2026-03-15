@@ -1,18 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Curse of Binding
+created: 2026-03-09T12:15:33.953-04:00
+modified: 2026-03-09T12:15:33.953-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/spell/class/witch
-- ttrpg-cli/spell/level/7th-level
-- ttrpg-cli/spell/ritual
-- ttrpg-cli/spell/school/enchantment
-classes:
-- Witch
-aliases:
-- "Curse of Binding"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/spell/class/witch
+  - ttrpg-cli/spell/level/7th-level
+  - ttrpg-cli/spell/ritual
+  - ttrpg-cli/spell/school/enchantment
+cssclasses: json5e-spell
 ---
+
 # Curse of Binding
 *7th-level, Enchantment (ritual)*  
 

@@ -1,30 +1,23 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Meld into Stone
+created: 2026-03-09T12:15:33.964-04:00
+modified: 2026-03-09T12:15:33.964-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/spell/class/bard
-- ttrpg-cli/spell/class/cleric
-- ttrpg-cli/spell/class/druid
-- ttrpg-cli/spell/class/ranger
-- ttrpg-cli/spell/level/3rd-level
-- ttrpg-cli/spell/ritual
-- ttrpg-cli/spell/school/transmutation
-- ttrpg-cli/spell/subclass/college-of-lore
-- ttrpg-cli/spell/subclass/divine-soul/good
-- ttrpg-cli/spell/subclass/the-genie/dao
-classes:
-- Bard
-- Bard (College of Lore)
-- Cleric
-- Druid
-- Ranger
-- Sorcerer (Divine Soul, Good)
-- Warlock (The Genie, Dao)
-aliases:
-- "Meld into Stone"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/spell/class/bard
+  - ttrpg-cli/spell/class/cleric
+  - ttrpg-cli/spell/class/druid
+  - ttrpg-cli/spell/class/ranger
+  - ttrpg-cli/spell/level/3rd-level
+  - ttrpg-cli/spell/ritual
+  - ttrpg-cli/spell/school/transmutation
+  - ttrpg-cli/spell/subclass/college-of-lore
+  - ttrpg-cli/spell/subclass/divine-soul/good
+  - ttrpg-cli/spell/subclass/the-genie/dao
+cssclasses: json5e-spell
 ---
+
 # Meld into Stone
 *3rd-level, Transmutation (ritual)*  
 

@@ -1,24 +1,20 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Mass Suggestion
+created: 2026-03-09T12:15:33.946-04:00
+modified: 2026-03-09T12:15:33.946-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/spell/class/bard
-- ttrpg-cli/spell/class/sorcerer
-- ttrpg-cli/spell/class/warlock
-- ttrpg-cli/spell/class/wizard
-- ttrpg-cli/spell/feat/boon-of-siberys/sorcerer-spell
-- ttrpg-cli/spell/level/6th-level
-- ttrpg-cli/spell/school/enchantment
-classes:
-- Bard
-- Sorcerer
-- Warlock
-- Wizard
-aliases:
-- "Mass Suggestion"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/spell/class/bard
+  - ttrpg-cli/spell/class/sorcerer
+  - ttrpg-cli/spell/class/warlock
+  - ttrpg-cli/spell/class/wizard
+  - ttrpg-cli/spell/feat/boon-of-siberys/sorcerer-spell
+  - ttrpg-cli/spell/level/6th-level
+  - ttrpg-cli/spell/school/enchantment
+cssclasses: json5e-spell
 ---
+
 # Mass Suggestion
 *6th-level, Enchantment*  
 

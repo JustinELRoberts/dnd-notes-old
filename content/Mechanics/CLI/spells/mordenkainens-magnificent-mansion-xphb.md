@@ -1,19 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Mordenkainen's Magnificent Mansion
+created: 2026-03-09T12:15:34.052-04:00
+modified: 2026-03-09T12:15:34.052-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/spell/class/bard
-- ttrpg-cli/spell/class/wizard
-- ttrpg-cli/spell/level/7th-level
-- ttrpg-cli/spell/school/conjuration
-classes:
-- Bard
-- Wizard
-aliases:
-- "Mordenkainen's Magnificent Mansion"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/spell/class/bard
+  - ttrpg-cli/spell/class/wizard
+  - ttrpg-cli/spell/level/7th-level
+  - ttrpg-cli/spell/school/conjuration
+cssclasses: json5e-spell
 ---
+
 # Mordenkainen's Magnificent Mansion
 *7th-level, Conjuration*  
 ![](Mechanics/CLI/spells/img/mordenkainens-magnificent-mansion.webp#right)

@@ -1,31 +1,24 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Creation
+created: 2026-03-09T12:15:33.850-04:00
+modified: 2026-03-09T12:15:33.850-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/spell/class/artificer
-- ttrpg-cli/spell/class/bard
-- ttrpg-cli/spell/class/sorcerer
-- ttrpg-cli/spell/class/wizard
-- ttrpg-cli/spell/feat/boon-of-siberys/sorcerer-spell
-- ttrpg-cli/spell/feat/mark-of-making
-- ttrpg-cli/spell/level/5th-level
-- ttrpg-cli/spell/school/illusion
-- ttrpg-cli/spell/subclass/forge-domain
-- ttrpg-cli/spell/subclass/illusionist
-- ttrpg-cli/spell/subclass/the-genie/dao
-classes:
-- Artificer
-- Bard
-- Cleric (Forge Domain)
-- Sorcerer
-- Warlock (The Genie, Dao)
-- Wizard
-- Wizard (Illusionist)
-aliases:
-- "Creation"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/spell/class/artificer
+  - ttrpg-cli/spell/class/bard
+  - ttrpg-cli/spell/class/sorcerer
+  - ttrpg-cli/spell/class/wizard
+  - ttrpg-cli/spell/feat/boon-of-siberys/sorcerer-spell
+  - ttrpg-cli/spell/feat/mark-of-making
+  - ttrpg-cli/spell/level/5th-level
+  - ttrpg-cli/spell/school/illusion
+  - ttrpg-cli/spell/subclass/forge-domain
+  - ttrpg-cli/spell/subclass/illusionist
+  - ttrpg-cli/spell/subclass/the-genie/dao
+cssclasses: json5e-spell
 ---
+
 # Creation
 *5th-level, Illusion*  
 

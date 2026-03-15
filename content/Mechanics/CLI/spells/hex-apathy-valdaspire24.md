@@ -1,18 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: "Hex: Apathy"
+created: 2026-03-09T12:15:34.124-04:00
+modified: 2026-03-09T12:15:34.124-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/spell/class/witch
-- ttrpg-cli/spell/level/cantrip
-- ttrpg-cli/spell/optfeature/pact-of-the-tome
-- ttrpg-cli/spell/school/enchantment
-classes:
-- Witch
-aliases:
-- "Hex: Apathy"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/spell/class/witch
+  - ttrpg-cli/spell/level/cantrip
+  - ttrpg-cli/spell/optfeature/pact-of-the-tome
+  - ttrpg-cli/spell/school/enchantment
+cssclasses: json5e-spell
 ---
+
 # Hex: Apathy
 *cantrip, Enchantment*  
 

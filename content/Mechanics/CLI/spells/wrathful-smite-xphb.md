@@ -1,20 +1,18 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Wrathful Smite
+created: 2026-03-09T12:15:34.119-04:00
+modified: 2026-03-09T12:15:34.119-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/spell/class/paladin
-- ttrpg-cli/spell/feat/shadow-touched
-- ttrpg-cli/spell/level/1st-level
-- ttrpg-cli/spell/school/necromancy
-- ttrpg-cli/spell/subclass/the-hexblade
-classes:
-- Paladin
-- Warlock (The Hexblade)
-aliases:
-- "Wrathful Smite"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/spell/class/paladin
+  - ttrpg-cli/spell/feat/shadow-touched
+  - ttrpg-cli/spell/level/1st-level
+  - ttrpg-cli/spell/school/necromancy
+  - ttrpg-cli/spell/subclass/the-hexblade
+cssclasses: json5e-spell
 ---
+
 # Wrathful Smite
 *1st-level, Necromancy*  
 

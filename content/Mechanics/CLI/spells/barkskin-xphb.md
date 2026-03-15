@@ -1,27 +1,21 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Barkskin
+created: 2026-03-09T12:15:33.899-04:00
+modified: 2026-03-09T12:15:33.899-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/spell/class/bard
-- ttrpg-cli/spell/class/druid
-- ttrpg-cli/spell/class/ranger
-- ttrpg-cli/spell/level/2nd-level
-- ttrpg-cli/spell/school/transmutation
-- ttrpg-cli/spell/subclass/college-of-lore
-- ttrpg-cli/spell/subclass/corpse-florist
-- ttrpg-cli/spell/subclass/green-magic
-classes:
-- Bard
-- Bard (College of Lore)
-- Druid
-- Necromancer (Corpse Florist)
-- Ranger
-- Witch (Green Magic)
-aliases:
-- "Barkskin"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/spell/class/bard
+  - ttrpg-cli/spell/class/druid
+  - ttrpg-cli/spell/class/ranger
+  - ttrpg-cli/spell/level/2nd-level
+  - ttrpg-cli/spell/school/transmutation
+  - ttrpg-cli/spell/subclass/college-of-lore
+  - ttrpg-cli/spell/subclass/corpse-florist
+  - ttrpg-cli/spell/subclass/green-magic
+cssclasses: json5e-spell
 ---
+
 # Barkskin
 *2nd-level, Transmutation*  
 

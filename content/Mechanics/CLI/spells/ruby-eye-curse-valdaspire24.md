@@ -1,21 +1,18 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Ruby-Eye Curse
+created: 2026-03-09T12:15:34.064-04:00
+modified: 2026-03-09T12:15:34.064-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/spell/class/necromancer
-- ttrpg-cli/spell/class/witch
-- ttrpg-cli/spell/level/3rd-level
-- ttrpg-cli/spell/school/necromancy
-- ttrpg-cli/spell/subclass/blood-magic
-classes:
-- Necromancer
-- Witch
-- Witch (Blood Magic)
-aliases:
-- "Ruby-Eye Curse"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/spell/class/necromancer
+  - ttrpg-cli/spell/class/witch
+  - ttrpg-cli/spell/level/3rd-level
+  - ttrpg-cli/spell/school/necromancy
+  - ttrpg-cli/spell/subclass/blood-magic
+cssclasses: json5e-spell
 ---
+
 # Ruby-Eye Curse
 *3rd-level, Necromancy*  
 

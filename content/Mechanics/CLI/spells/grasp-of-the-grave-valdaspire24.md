@@ -1,17 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Grasp of the Grave
+created: 2026-03-09T12:15:34.139-04:00
+modified: 2026-03-09T12:15:34.139-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/spell/class/necromancer
-- ttrpg-cli/spell/level/4th-level
-- ttrpg-cli/spell/school/necromancy
-classes:
-- Necromancer
-aliases:
-- "Grasp of the Grave"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/spell/class/necromancer
+  - ttrpg-cli/spell/level/4th-level
+  - ttrpg-cli/spell/school/necromancy
+cssclasses: json5e-spell
 ---
+
 # Grasp of the Grave
 *4th-level, Necromancy*  
 

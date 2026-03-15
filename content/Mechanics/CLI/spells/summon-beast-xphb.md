@@ -1,25 +1,20 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Summon Beast
+created: 2026-03-09T12:15:34.110-04:00
+modified: 2026-03-09T12:15:34.110-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/spell/class/bard
-- ttrpg-cli/spell/class/druid
-- ttrpg-cli/spell/class/ranger
-- ttrpg-cli/spell/level/2nd-level
-- ttrpg-cli/spell/school/conjuration
-- ttrpg-cli/spell/subclass/college-of-lore
-- ttrpg-cli/spell/subclass/illusionist
-classes:
-- Bard
-- Bard (College of Lore)
-- Druid
-- Ranger
-- Wizard (Illusionist)
-aliases:
-- "Summon Beast"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/spell/class/bard
+  - ttrpg-cli/spell/class/druid
+  - ttrpg-cli/spell/class/ranger
+  - ttrpg-cli/spell/level/2nd-level
+  - ttrpg-cli/spell/school/conjuration
+  - ttrpg-cli/spell/subclass/college-of-lore
+  - ttrpg-cli/spell/subclass/illusionist
+cssclasses: json5e-spell
 ---
+
 # Summon Beast
 *2nd-level, Conjuration*  
 

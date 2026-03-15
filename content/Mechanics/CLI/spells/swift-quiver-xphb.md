@@ -1,17 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Swift Quiver
+created: 2026-03-09T12:15:34.034-04:00
+modified: 2026-03-09T12:15:34.034-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/spell/class/ranger
-- ttrpg-cli/spell/level/5th-level
-- ttrpg-cli/spell/school/transmutation
-classes:
-- Ranger
-aliases:
-- "Swift Quiver"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/spell/class/ranger
+  - ttrpg-cli/spell/level/5th-level
+  - ttrpg-cli/spell/school/transmutation
+cssclasses: json5e-spell
 ---
+
 # Swift Quiver
 *5th-level, Transmutation*  
 

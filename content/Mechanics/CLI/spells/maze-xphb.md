@@ -1,20 +1,18 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Maze
+created: 2026-03-09T12:15:34.059-04:00
+modified: 2026-03-09T12:15:34.059-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/spell/class/bard
-- ttrpg-cli/spell/class/wizard
-- ttrpg-cli/spell/feat/boon-of-siberys/mark-of-warding
-- ttrpg-cli/spell/level/8th-level
-- ttrpg-cli/spell/school/conjuration
-classes:
-- Bard
-- Wizard
-aliases:
-- "Maze"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/spell/class/bard
+  - ttrpg-cli/spell/class/wizard
+  - ttrpg-cli/spell/feat/boon-of-siberys/mark-of-warding
+  - ttrpg-cli/spell/level/8th-level
+  - ttrpg-cli/spell/school/conjuration
+cssclasses: json5e-spell
 ---
+
 # Maze
 *8th-level, Conjuration*  
 

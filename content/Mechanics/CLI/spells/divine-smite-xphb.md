@@ -1,17 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Divine Smite
+created: 2026-03-09T12:15:33.962-04:00
+modified: 2026-03-09T12:15:33.962-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/spell/class/paladin
-- ttrpg-cli/spell/level/1st-level
-- ttrpg-cli/spell/school/evocation
-classes:
-- Paladin
-aliases:
-- "Divine Smite"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/spell/class/paladin
+  - ttrpg-cli/spell/level/1st-level
+  - ttrpg-cli/spell/school/evocation
+cssclasses: json5e-spell
 ---
+
 # Divine Smite
 *1st-level, Evocation*  
 ![](Mechanics/CLI/spells/img/divine-smite.webp#right)

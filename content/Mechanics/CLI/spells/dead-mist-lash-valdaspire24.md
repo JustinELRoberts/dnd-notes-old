@@ -1,20 +1,18 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Dead Mist Lash
+created: 2026-03-09T12:15:34.062-04:00
+modified: 2026-03-09T12:15:34.062-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/spell/class/necromancer
-- ttrpg-cli/spell/feat/shadow-touched
-- ttrpg-cli/spell/level/1st-level
-- ttrpg-cli/spell/school/necromancy
-- ttrpg-cli/spell/subclass/dead-mist-acolyte
-classes:
-- Necromancer
-- Necromancer (Dead Mist Acolyte)
-aliases:
-- "Dead Mist Lash"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/spell/class/necromancer
+  - ttrpg-cli/spell/feat/shadow-touched
+  - ttrpg-cli/spell/level/1st-level
+  - ttrpg-cli/spell/school/necromancy
+  - ttrpg-cli/spell/subclass/dead-mist-acolyte
+cssclasses: json5e-spell
 ---
+
 # Dead Mist Lash
 *1st-level, Necromancy*  
 

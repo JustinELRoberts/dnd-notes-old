@@ -1,18 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Homunculus Servant
+created: 2026-03-09T12:15:34.107-04:00
+modified: 2026-03-09T12:15:34.107-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-- ttrpg-cli/spell/class/artificer
-- ttrpg-cli/spell/level/2nd-level
-- ttrpg-cli/spell/ritual
-- ttrpg-cli/spell/school/conjuration
-classes:
-- Artificer
-aliases:
-- "Homunculus Servant"
+  - ttrpg-cli/compendium/src/5e/efa
+  - ttrpg-cli/spell/class/artificer
+  - ttrpg-cli/spell/level/2nd-level
+  - ttrpg-cli/spell/ritual
+  - ttrpg-cli/spell/school/conjuration
+cssclasses: json5e-spell
 ---
+
 # Homunculus Servant
 *2nd-level, Conjuration (ritual)*  
 

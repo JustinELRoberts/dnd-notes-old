@@ -1,27 +1,21 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Heat Metal
+created: 2026-03-09T12:15:33.820-04:00
+modified: 2026-03-09T12:15:33.820-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/spell/class/artificer
-- ttrpg-cli/spell/class/bard
-- ttrpg-cli/spell/class/druid
-- ttrpg-cli/spell/level/2nd-level
-- ttrpg-cli/spell/school/transmutation
-- ttrpg-cli/spell/subclass/college-of-lore
-- ttrpg-cli/spell/subclass/forge-domain
-- ttrpg-cli/spell/subclass/steel-magic
-classes:
-- Artificer
-- Bard
-- Bard (College of Lore)
-- Cleric (Forge Domain)
-- Druid
-- Witch (Steel Magic)
-aliases:
-- "Heat Metal"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/spell/class/artificer
+  - ttrpg-cli/spell/class/bard
+  - ttrpg-cli/spell/class/druid
+  - ttrpg-cli/spell/level/2nd-level
+  - ttrpg-cli/spell/school/transmutation
+  - ttrpg-cli/spell/subclass/college-of-lore
+  - ttrpg-cli/spell/subclass/forge-domain
+  - ttrpg-cli/spell/subclass/steel-magic
+cssclasses: json5e-spell
 ---
+
 # Heat Metal
 *2nd-level, Transmutation*  
 

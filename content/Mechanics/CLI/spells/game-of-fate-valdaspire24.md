@@ -1,22 +1,19 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Game of Fate
+created: 2026-03-09T12:15:33.865-04:00
+modified: 2026-03-09T12:15:33.865-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/spell/class/bard
-- ttrpg-cli/spell/class/investigator
-- ttrpg-cli/spell/class/wizard
-- ttrpg-cli/spell/level/6th-level
-- ttrpg-cli/spell/ritual
-- ttrpg-cli/spell/school/enchantment
-classes:
-- Bard
-- Investigator
-- Wizard
-aliases:
-- "Game of Fate"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/spell/class/bard
+  - ttrpg-cli/spell/class/investigator
+  - ttrpg-cli/spell/class/wizard
+  - ttrpg-cli/spell/level/6th-level
+  - ttrpg-cli/spell/ritual
+  - ttrpg-cli/spell/school/enchantment
+cssclasses: json5e-spell
 ---
+
 # Game of Fate
 *6th-level, Enchantment (ritual)*  
 

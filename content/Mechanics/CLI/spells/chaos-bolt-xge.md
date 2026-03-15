@@ -1,21 +1,19 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-spell
+publish: true
+aliases: Chaos Bolt
+created: 2026-03-09T12:15:34.122-04:00
+modified: 2026-03-09T12:15:34.122-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/spell/class/sorcerer
-- ttrpg-cli/spell/feat/aberrant-dragonmark
-- ttrpg-cli/spell/feat/boon-of-siberys/sorcerer-spell
-- ttrpg-cli/spell/level/1st-level
-- ttrpg-cli/spell/school/evocation
-- ttrpg-cli/spell/subclass/drake-blooded
-classes:
-- Sorcerer
-- Warden (Drake-Blooded)
-aliases:
-- "Chaos Bolt"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/spell/class/sorcerer
+  - ttrpg-cli/spell/feat/aberrant-dragonmark
+  - ttrpg-cli/spell/feat/boon-of-siberys/sorcerer-spell
+  - ttrpg-cli/spell/level/1st-level
+  - ttrpg-cli/spell/school/evocation
+  - ttrpg-cli/spell/subclass/drake-blooded
+cssclasses: json5e-spell
 ---
+
 # Chaos Bolt
 *1st-level, Evocation*  
 
