@@ -1,9 +1,10 @@
 ---
-LocationType: World
-Sublocations:
-aliases:
-tags:
+publish: true
+created: 2026-03-08T20:14:29.683-04:00
+modified: 2026-03-12T21:31:45.580-04:00
+cssclasses: ""
 ---
+
 ## Map
 ```zoommap
 imageBases:
@@ -24,4 +25,4 @@ render: canvas
 id: Evermore-map
 ```
 ## Description
-[[00-First Session]]
+[[Campaigns/Under The Ash/Sessions/00-First Session]]
