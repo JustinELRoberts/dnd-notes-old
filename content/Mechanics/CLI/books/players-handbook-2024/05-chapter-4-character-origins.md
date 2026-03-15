@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: "Chapter 4: Character Origins"
+created: 2026-03-09T12:15:34.394-04:00
+modified: 2026-03-09T12:15:34.394-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Chapter 4: Character Origins"
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-note
 ---
+
 # Chapter 4: Character Origins
 *Source: Player's Handbook (2024), p. 176* 
 

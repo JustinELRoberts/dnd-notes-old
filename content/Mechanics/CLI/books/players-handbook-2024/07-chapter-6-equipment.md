@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: "Chapter 6: Equipment"
+created: 2026-03-09T12:15:34.394-04:00
+modified: 2026-03-09T12:15:34.394-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Chapter 6: Equipment"
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-note
 ---
+
 # Chapter 6: Equipment
 *Source: Player's Handbook (2024), p. 213* 
 

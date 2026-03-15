@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: "Introduction: Welcome to Adventure"
+created: 2026-03-09T12:15:34.393-04:00
+modified: 2026-03-09T12:15:34.393-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Introduction: Welcome to Adventure"
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-note
 ---
+
 # Introduction: Welcome to Adventure
 *Source: Player's Handbook (2024), p. 4* 
 
