@@ -1,19 +1,20 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Clockwork Oaken Bolter
+created: 2026-03-09T12:15:33.894-04:00
+modified: 2026-03-09T12:15:33.894-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/5
-- ttrpg-cli/monster/environment/forest
-- ttrpg-cli/monster/environment/grassland
-- ttrpg-cli/monster/environment/hill
-- ttrpg-cli/monster/environment/mountain
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/construct
-aliases:
-- "Clockwork Oaken Bolter"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/5
+  - ttrpg-cli/monster/environment/forest
+  - ttrpg-cli/monster/environment/grassland
+  - ttrpg-cli/monster/environment/hill
+  - ttrpg-cli/monster/environment/mountain
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/construct
+cssclasses: json5e-monster
 ---
+
 # Clockwork Oaken Bolter
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 80*  
 ![](Mechanics/CLI/bestiary/construct/img/clockwork-oaken-bolter.webp#right)

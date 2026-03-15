@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Steel Predator
+created: 2026-03-09T12:15:33.923-04:00
+modified: 2026-03-09T12:15:33.923-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/16
-- ttrpg-cli/monster/environment/urban
-- ttrpg-cli/monster/size/large
-- ttrpg-cli/monster/type/construct
-aliases:
-- "Steel Predator"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/16
+  - ttrpg-cli/monster/environment/urban
+  - ttrpg-cli/monster/size/large
+  - ttrpg-cli/monster/type/construct
+cssclasses: json5e-monster
 ---
+
 # Steel Predator
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 232*  
 ![](Mechanics/CLI/bestiary/construct/img/steel-predator.webp#right)

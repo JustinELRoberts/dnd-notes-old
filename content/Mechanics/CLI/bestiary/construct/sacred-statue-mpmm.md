@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Sacred Statue
+created: 2026-03-09T12:15:34.043-04:00
+modified: 2026-03-09T12:15:34.043-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/
-- ttrpg-cli/monster/size/large
-- ttrpg-cli/monster/type/construct
-aliases:
-- "Sacred Statue"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/
+  - ttrpg-cli/monster/size/large
+  - ttrpg-cli/monster/type/construct
+cssclasses: json5e-monster
 ---
+
 # Sacred Statue
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 114*  
 ![](Mechanics/CLI/bestiary/construct/img/sacred-statue.webp#right)

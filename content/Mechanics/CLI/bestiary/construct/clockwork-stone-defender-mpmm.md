@@ -1,19 +1,20 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Clockwork Stone Defender
+created: 2026-03-09T12:15:34.117-04:00
+modified: 2026-03-09T12:15:34.117-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/4
-- ttrpg-cli/monster/environment/forest
-- ttrpg-cli/monster/environment/grassland
-- ttrpg-cli/monster/environment/hill
-- ttrpg-cli/monster/environment/mountain
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/construct
-aliases:
-- "Clockwork Stone Defender"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/4
+  - ttrpg-cli/monster/environment/forest
+  - ttrpg-cli/monster/environment/grassland
+  - ttrpg-cli/monster/environment/hill
+  - ttrpg-cli/monster/environment/mountain
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/construct
+cssclasses: json5e-monster
 ---
+
 # Clockwork Stone Defender
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 80*  
 ![](Mechanics/CLI/bestiary/construct/img/clockwork-stone-defender.webp#right)

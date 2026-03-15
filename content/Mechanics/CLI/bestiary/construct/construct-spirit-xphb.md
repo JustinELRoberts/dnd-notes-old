@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Construct Spirit
+created: 2026-03-09T12:15:34.134-04:00
+modified: 2026-03-09T12:15:34.134-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/monster/cr/
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/construct
-aliases:
-- "Construct Spirit"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/monster/cr/
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/construct
+cssclasses: json5e-monster
 ---
+
 # Construct Spirit
 *Source: Player's Handbook (2024) p. 324*  
 ![](Mechanics/CLI/bestiary/construct/img/construct-spirit.webp#center)

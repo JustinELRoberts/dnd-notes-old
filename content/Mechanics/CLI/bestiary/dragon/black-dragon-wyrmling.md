@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Black Dragon Wyrmling
+created: 2026-03-09T12:15:33.956-04:00
+modified: 2026-03-09T12:15:33.956-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/2
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/dragon
-aliases:
-- "Black Dragon Wyrmling"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/2
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/dragon
+cssclasses: json5e-monster
 ---
+
 # Black Dragon Wyrmling
 *Source: Monster Manual p. 88. Available in the <span title='Systems Reference Document (5.1)'>SRD</span>*  
 ![](Mechanics/CLI/bestiary/dragon/img/black-dragon-wyrmling.webp#right)

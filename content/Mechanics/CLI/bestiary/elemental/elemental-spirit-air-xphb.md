@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Elemental Spirit (Air)
+created: 2026-03-09T12:15:34.096-04:00
+modified: 2026-03-09T12:15:34.096-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/monster/cr/
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/elemental
-aliases:
-- "Elemental Spirit (Air)"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/monster/cr/
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/elemental
+cssclasses: json5e-monster
 ---
+
 # Elemental Spirit (Air)
 *Source: Player's Handbook (2024) p. 325*  
 

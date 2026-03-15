@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Steel Defender
+created: 2026-03-09T12:15:34.061-04:00
+modified: 2026-03-09T12:15:34.061-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-- ttrpg-cli/monster/cr/
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/construct
-aliases:
-- "Steel Defender"
+  - ttrpg-cli/compendium/src/5e/efa
+  - ttrpg-cli/monster/cr/
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/construct
+cssclasses: json5e-monster
 ---
+
 # Steel Defender
 *Source: Eberron: Forge of the Artificer p. 19*  
 

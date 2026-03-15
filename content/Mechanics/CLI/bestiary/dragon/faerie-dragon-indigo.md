@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Faerie Dragon (Indigo)
+created: 2026-03-09T12:15:33.996-04:00
+modified: 2026-03-09T12:15:33.996-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/2
-- ttrpg-cli/monster/environment/forest
-- ttrpg-cli/monster/size/tiny
-- ttrpg-cli/monster/type/dragon
-aliases:
-- "Faerie Dragon (Indigo)"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/2
+  - ttrpg-cli/monster/environment/forest
+  - ttrpg-cli/monster/size/tiny
+  - ttrpg-cli/monster/type/dragon
+cssclasses: json5e-monster
 ---
+
 # Faerie Dragon (Indigo)
 *Source: Monster Manual p. 133*  
 ![](Mechanics/CLI/bestiary/dragon/img/faerie-dragon.webp#right)

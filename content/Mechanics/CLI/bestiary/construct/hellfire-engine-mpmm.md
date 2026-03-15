@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Hellfire Engine
+created: 2026-03-09T12:15:33.802-04:00
+modified: 2026-03-09T12:15:33.802-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/16
-- ttrpg-cli/monster/size/huge
-- ttrpg-cli/monster/type/construct
-aliases:
-- "Hellfire Engine"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/16
+  - ttrpg-cli/monster/size/huge
+  - ttrpg-cli/monster/type/construct
+cssclasses: json5e-monster
 ---
+
 # Hellfire Engine
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 152*  
 ![](Mechanics/CLI/bestiary/construct/img/hellfire-engine.webp#right)

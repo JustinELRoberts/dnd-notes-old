@@ -1,17 +1,18 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Adult Gold Dragon
+created: 2026-03-09T12:15:33.979-04:00
+modified: 2026-03-09T12:15:33.979-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/17
-- ttrpg-cli/monster/environment/forest
-- ttrpg-cli/monster/environment/grassland
-- ttrpg-cli/monster/size/huge
-- ttrpg-cli/monster/type/dragon
-aliases:
-- "Adult Gold Dragon"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/17
+  - ttrpg-cli/monster/environment/forest
+  - ttrpg-cli/monster/environment/grassland
+  - ttrpg-cli/monster/size/huge
+  - ttrpg-cli/monster/type/dragon
+cssclasses: json5e-monster
 ---
+
 # Adult Gold Dragon
 *Source: Monster Manual p. 114. Available in the <span title='Systems Reference Document (5.1)'>SRD</span>*  
 ![](Mechanics/CLI/bestiary/dragon/img/gold-dragon.webp#right)

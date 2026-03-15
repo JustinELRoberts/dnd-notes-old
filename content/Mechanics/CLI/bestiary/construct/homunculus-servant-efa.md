@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Homunculus Servant
+created: 2026-03-09T12:15:33.791-04:00
+modified: 2026-03-09T12:15:33.791-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-- ttrpg-cli/monster/cr/
-- ttrpg-cli/monster/size/tiny
-- ttrpg-cli/monster/type/construct
-aliases:
-- "Homunculus Servant"
+  - ttrpg-cli/compendium/src/5e/efa
+  - ttrpg-cli/monster/cr/
+  - ttrpg-cli/monster/size/tiny
+  - ttrpg-cli/monster/type/construct
+cssclasses: json5e-monster
 ---
+
 # Homunculus Servant
 *Source: Eberron: Forge of the Artificer p. 21*  
 

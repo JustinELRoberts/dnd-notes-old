@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Dancing Item
+created: 2026-03-09T12:15:33.906-04:00
+modified: 2026-03-09T12:15:33.906-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/monster/cr/
-- ttrpg-cli/monster/size/large
-- ttrpg-cli/monster/type/construct
-aliases:
-- "Dancing Item"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/monster/cr/
+  - ttrpg-cli/monster/size/large
+  - ttrpg-cli/monster/type/construct
+cssclasses: json5e-monster
 ---
+
 # Dancing Item
 *Source: Tasha's Cauldron of Everything p. 29*  
 

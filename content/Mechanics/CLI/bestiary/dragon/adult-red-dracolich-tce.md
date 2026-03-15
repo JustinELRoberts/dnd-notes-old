@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Adult Red Dracolich
+created: 2026-03-09T12:15:33.998-04:00
+modified: 2026-03-09T12:15:33.998-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/monster/cr/17
-- ttrpg-cli/monster/size/huge
-- ttrpg-cli/monster/type/dragon
-aliases:
-- "Adult Red Dracolich"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/monster/cr/17
+  - ttrpg-cli/monster/size/huge
+  - ttrpg-cli/monster/type/dragon
+cssclasses: json5e-monster
 ---
+
 # Adult Red Dracolich
 *Source: Tasha's Cauldron of Everything p. 137*  
 

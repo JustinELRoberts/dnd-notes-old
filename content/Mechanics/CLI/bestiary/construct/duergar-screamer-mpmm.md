@@ -1,17 +1,18 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Duergar Screamer
+created: 2026-03-09T12:15:34.118-04:00
+modified: 2026-03-09T12:15:34.118-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/3
-- ttrpg-cli/monster/environment/mountain
-- ttrpg-cli/monster/environment/underdark
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/construct/dwarf
-aliases:
-- "Duergar Screamer"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/3
+  - ttrpg-cli/monster/environment/mountain
+  - ttrpg-cli/monster/environment/underdark
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/construct/dwarf
+cssclasses: json5e-monster
 ---
+
 # Duergar Screamer
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 111*  
 

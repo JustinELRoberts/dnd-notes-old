@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Construct Cohort
+created: 2026-03-09T12:15:33.949-04:00
+modified: 2026-03-09T12:15:33.949-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/monster/cr/
-- ttrpg-cli/monster/size/unknown
-- ttrpg-cli/monster/type/construct/cohort
-aliases:
-- "Construct Cohort"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/monster/cr/
+  - ttrpg-cli/monster/size/unknown
+  - ttrpg-cli/monster/type/construct/cohort
+cssclasses: json5e-monster
 ---
+
 # Construct Cohort
 *Source: Valda's Spire of Secrets (2024)*  
 ![](https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/ValdaCaptain/Creatures/Construct%20Cohort.webp#right)

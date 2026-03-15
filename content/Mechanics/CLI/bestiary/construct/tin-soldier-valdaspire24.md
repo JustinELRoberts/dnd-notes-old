@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Tin Soldier
+created: 2026-03-09T12:15:34.002-04:00
+modified: 2026-03-09T12:15:34.002-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/monster/cr/1-8
-- ttrpg-cli/monster/size/tiny
-- ttrpg-cli/monster/type/construct/familiar
-aliases:
-- "Tin Soldier"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/monster/cr/1-8
+  - ttrpg-cli/monster/size/tiny
+  - ttrpg-cli/monster/type/construct/familiar
+cssclasses: json5e-monster
 ---
+
 # Tin Soldier
 *Source: Valda's Spire of Secrets (2024) p. 0*  
 

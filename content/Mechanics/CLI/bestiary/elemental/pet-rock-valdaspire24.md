@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Pet Rock
+created: 2026-03-09T12:15:33.799-04:00
+modified: 2026-03-09T12:15:33.799-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/monster/cr/0
-- ttrpg-cli/monster/size/tiny
-- ttrpg-cli/monster/type/elemental/familiar
-aliases:
-- "Pet Rock"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/monster/cr/0
+  - ttrpg-cli/monster/size/tiny
+  - ttrpg-cli/monster/type/elemental/familiar
+cssclasses: json5e-monster
 ---
+
 # Pet Rock
 *Source: Valda's Spire of Secrets (2024) p. 0*  
 ![](https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/ValdaWitch/Creatures/Pet%20Rock.webp#right)

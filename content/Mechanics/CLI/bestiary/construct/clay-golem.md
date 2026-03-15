@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Clay Golem
+created: 2026-03-09T12:15:33.881-04:00
+modified: 2026-03-09T12:15:33.881-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/9
-- ttrpg-cli/monster/size/large
-- ttrpg-cli/monster/type/construct
-aliases:
-- "Clay Golem"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/9
+  - ttrpg-cli/monster/size/large
+  - ttrpg-cli/monster/type/construct
+cssclasses: json5e-monster
 ---
+
 # Clay Golem
 *Source: Monster Manual p. 168. Available in the <span title='Systems Reference Document (5.1)'>SRD</span>*  
 ![](Mechanics/CLI/bestiary/construct/img/clay-golem.webp#right)

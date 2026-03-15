@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Tiny Servant
+created: 2026-03-09T12:15:33.974-04:00
+modified: 2026-03-09T12:15:33.974-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/monster/cr/
-- ttrpg-cli/monster/size/tiny
-- ttrpg-cli/monster/type/construct
-aliases:
-- "Tiny Servant"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/monster/cr/
+  - ttrpg-cli/monster/size/tiny
+  - ttrpg-cli/monster/type/construct
+cssclasses: json5e-monster
 ---
+
 # Tiny Servant
 *Source: Xanathar's Guide to Everything p. 169*  
 
