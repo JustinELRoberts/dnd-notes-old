@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-bastion
+publish: true
+aliases: Kundarak Vault
+created: 2026-03-09T12:15:33.900-04:00
+modified: 2026-03-09T12:15:33.900-04:00
 tags:
-- ttrpg-cli/bastion
-- ttrpg-cli/compendium/src/5e/efa
-aliases:
-- "Kundarak Vault"
+  - ttrpg-cli/bastion
+  - ttrpg-cli/compendium/src/5e/efa
+cssclasses: json5e-bastion
 ---
+
 # Kundarak Vault
 *Level 9 Bastion facility*  
 

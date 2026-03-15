@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-bastion
+publish: true
+aliases: Inquisitive Agency
+created: 2026-03-09T12:15:33.883-04:00
+modified: 2026-03-09T12:15:33.883-04:00
 tags:
-- ttrpg-cli/bastion
-- ttrpg-cli/compendium/src/5e/efa
-aliases:
-- "Inquisitive Agency"
+  - ttrpg-cli/bastion
+  - ttrpg-cli/compendium/src/5e/efa
+cssclasses: json5e-bastion
 ---
+
 # Inquisitive Agency
 *Level 13 Bastion facility*  
 

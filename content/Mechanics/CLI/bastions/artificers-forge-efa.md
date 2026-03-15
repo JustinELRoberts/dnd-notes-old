@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-bastion
+publish: true
+aliases: Artificer's Forge
+created: 2026-03-09T12:15:33.987-04:00
+modified: 2026-03-09T12:15:33.987-04:00
 tags:
-- ttrpg-cli/bastion
-- ttrpg-cli/compendium/src/5e/efa
-aliases:
-- "Artificer's Forge"
+  - ttrpg-cli/bastion
+  - ttrpg-cli/compendium/src/5e/efa
+cssclasses: json5e-bastion
 ---
+
 # Artificer's Forge
 *Level 13 Bastion facility*  
 

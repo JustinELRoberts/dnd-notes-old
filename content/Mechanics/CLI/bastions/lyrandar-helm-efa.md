@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-bastion
+publish: true
+aliases: Lyrandar Helm
+created: 2026-03-09T12:15:34.130-04:00
+modified: 2026-03-09T12:15:34.130-04:00
 tags:
-- ttrpg-cli/bastion
-- ttrpg-cli/compendium/src/5e/efa
-aliases:
-- "Lyrandar Helm"
+  - ttrpg-cli/bastion
+  - ttrpg-cli/compendium/src/5e/efa
+cssclasses: json5e-bastion
 ---
+
 # Lyrandar Helm
 *Level 13 Bastion facility*  
 
