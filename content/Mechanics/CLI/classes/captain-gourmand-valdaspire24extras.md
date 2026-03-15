@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Gourmand
+created: 2026-03-09T12:15:34.118-04:00
+modified: 2026-03-09T12:15:34.118-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24extras
-- ttrpg-cli/subclass/captain/gourmand
-aliases:
-- "Gourmand"
+  - ttrpg-cli/compendium/src/5e/valdaspire24extras
+  - ttrpg-cli/subclass/captain/gourmand
+cssclasses: json5e-class
 ---
+
 # Gourmand
 *[Captain](./captain-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets Extras (2024)*  

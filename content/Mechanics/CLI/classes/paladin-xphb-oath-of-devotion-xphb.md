@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Oath of Devotion
+created: 2026-03-09T12:15:33.887-04:00
+modified: 2026-03-09T12:15:33.887-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/subclass/paladin/devotion
-aliases:
-- "Oath of Devotion"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/subclass/paladin/devotion
+cssclasses: json5e-class
 ---
+
 # Oath of Devotion
 *[Paladin](./paladin-xphb.md): Paladin Subclass*  
 *Source: Player's Handbook (2024) p. 113. Available in the <span title='Systems Reference Document (5.2)'>SRD</span> and the Free Rules (2024)*  

@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Holy Icon
+created: 2026-03-09T12:15:34.095-04:00
+modified: 2026-03-09T12:15:34.095-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/subclass/captain/holy-icon
-aliases:
-- "Holy Icon"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/subclass/captain/holy-icon
+cssclasses: json5e-class
 ---
+
 # Holy Icon
 *[Captain](./captain-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets (2024)*  

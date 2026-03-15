@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Rimekeeper
+created: 2026-03-09T12:15:33.943-04:00
+modified: 2026-03-09T12:15:33.943-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24extras
-- ttrpg-cli/subclass/warden/rimekeeper
-aliases:
-- "Rimekeeper"
+  - ttrpg-cli/compendium/src/5e/valdaspire24extras
+  - ttrpg-cli/subclass/warden/rimekeeper
+cssclasses: json5e-class
 ---
+
 # Rimekeeper
 *[Warden](./warden-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets Extras (2024)*  

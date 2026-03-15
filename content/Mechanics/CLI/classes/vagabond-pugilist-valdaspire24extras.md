@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Pugilist
+created: 2026-03-09T12:15:33.776-04:00
+modified: 2026-03-09T12:15:33.776-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24extras
-- ttrpg-cli/subclass/vagabond/pugilist
-aliases:
-- "Pugilist"
+  - ttrpg-cli/compendium/src/5e/valdaspire24extras
+  - ttrpg-cli/subclass/vagabond/pugilist
+cssclasses: json5e-class
 ---
+
 # Pugilist
 *[Vagabond](./vagabond-valdaspire24extras.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets Extras (2024)*  

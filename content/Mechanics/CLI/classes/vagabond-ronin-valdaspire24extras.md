@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Rōnin
+created: 2026-03-09T12:15:34.043-04:00
+modified: 2026-03-09T12:15:34.043-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24extras
-- ttrpg-cli/subclass/vagabond/ronin
-aliases:
-- "Rōnin"
+  - ttrpg-cli/compendium/src/5e/valdaspire24extras
+  - ttrpg-cli/subclass/vagabond/ronin
+cssclasses: json5e-class
 ---
+
 # Rōnin
 *[Vagabond](./vagabond-valdaspire24extras.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets Extras (2024)*  

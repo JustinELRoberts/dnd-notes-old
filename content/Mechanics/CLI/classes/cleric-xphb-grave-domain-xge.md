@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Grave Domain
+created: 2026-03-09T12:15:34.135-04:00
+modified: 2026-03-09T12:15:34.135-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/domain/grave
-- ttrpg-cli/subclass/cleric/grave
-aliases:
-- "Grave Domain"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/domain/grave
+  - ttrpg-cli/subclass/cleric/grave
+cssclasses: json5e-class
 ---
+
 # Grave Domain
 *[Cleric](./cleric-xphb.md): Cleric Subclass*  
 *Source: Xanathar's Guide to Everything p. 19*  

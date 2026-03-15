@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Gloom Stalker
+created: 2026-03-09T12:15:34.049-04:00
+modified: 2026-03-09T12:15:34.049-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/subclass/ranger/gloom-stalker
-aliases:
-- "Gloom Stalker"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/subclass/ranger/gloom-stalker
+cssclasses: json5e-class
 ---
+
 # Gloom Stalker
 *[Ranger](./ranger-xphb.md): Ranger Subclass*  
 *Source: Player's Handbook (2024) p. 125*  

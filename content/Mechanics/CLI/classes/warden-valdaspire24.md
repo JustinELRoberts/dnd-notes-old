@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Warden
+created: 2026-03-09T12:15:34.112-04:00
+modified: 2026-03-09T12:15:34.112-04:00
 tags:
-- ttrpg-cli/class/warden
-- ttrpg-cli/compendium/src/5e/valdaspire24
-aliases:
-- "Warden"
+  - ttrpg-cli/class/warden
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+cssclasses: json5e-class
 ---
+
 # Warden
 *Source: Valda's Spire of Secrets (2024)*  
 

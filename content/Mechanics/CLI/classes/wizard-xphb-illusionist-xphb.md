@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Illusionist
+created: 2026-03-09T12:15:34.063-04:00
+modified: 2026-03-09T12:15:34.063-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/subclass/wizard/illusionist
-aliases:
-- "Illusionist"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/subclass/wizard/illusionist
+cssclasses: json5e-class
 ---
+
 # Illusionist
 *[Wizard](./wizard-xphb.md): Wizard Subclass*  
 *Source: Player's Handbook (2024) p. 175*  

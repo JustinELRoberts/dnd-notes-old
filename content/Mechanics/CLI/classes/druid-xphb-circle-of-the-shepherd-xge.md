@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Circle of the Shepherd
+created: 2026-03-09T12:15:33.804-04:00
+modified: 2026-03-09T12:15:33.804-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/subclass/druid/shepherd
-aliases:
-- "Circle of the Shepherd"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/subclass/druid/shepherd
+cssclasses: json5e-class
 ---
+
 # Circle of the Shepherd
 *[Druid](./druid-xphb.md): Druid Subclass*  
 *Source: Xanathar's Guide to Everything p. 23*  

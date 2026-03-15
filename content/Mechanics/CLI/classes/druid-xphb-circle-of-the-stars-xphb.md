@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Circle of the Stars
+created: 2026-03-09T12:15:33.928-04:00
+modified: 2026-03-09T12:15:33.928-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/subclass/druid/stars
-aliases:
-- "Circle of the Stars"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/subclass/druid/stars
+cssclasses: json5e-class
 ---
+
 # Circle of the Stars
 *[Druid](./druid-xphb.md): Druid Subclass*  
 *Source: Player's Handbook (2024) p. 88*  

@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Warmage
+created: 2026-03-09T12:15:33.975-04:00
+modified: 2026-03-09T12:15:33.975-04:00
 tags:
-- ttrpg-cli/class/warmage
-- ttrpg-cli/compendium/src/5e/valdaspire24
-aliases:
-- "Warmage"
+  - ttrpg-cli/class/warmage
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+cssclasses: json5e-class
 ---
+
 # Warmage
 *Source: Valda's Spire of Secrets (2024)*  
 

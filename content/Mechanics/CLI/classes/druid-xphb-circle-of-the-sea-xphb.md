@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Circle of the Sea
+created: 2026-03-09T12:15:33.955-04:00
+modified: 2026-03-09T12:15:33.955-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/subclass/druid/sea
-aliases:
-- "Circle of the Sea"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/subclass/druid/sea
+cssclasses: json5e-class
 ---
+
 # Circle of the Sea
 *[Druid](./druid-xphb.md): Druid Subclass*  
 *Source: Player's Handbook (2024) p. 87*  

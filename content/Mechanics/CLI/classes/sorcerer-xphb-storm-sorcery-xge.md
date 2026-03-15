@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Storm Sorcery
+created: 2026-03-09T12:15:33.854-04:00
+modified: 2026-03-09T12:15:33.854-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/subclass/sorcerer/storm
-aliases:
-- "Storm Sorcery"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/subclass/sorcerer/storm
+cssclasses: json5e-class
 ---
+
 # Storm Sorcery
 *[Sorcerer](./sorcerer-xphb.md): Sorcerer Subclass*  
 *Source: Xanathar's Guide to Everything p. 51*  

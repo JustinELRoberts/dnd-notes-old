@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Bladesinging
+created: 2026-03-09T12:15:33.858-04:00
+modified: 2026-03-09T12:15:33.858-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/subclass/wizard/bladesinging
-aliases:
-- "Bladesinging"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/subclass/wizard/bladesinging
+cssclasses: json5e-class
 ---
+
 # Bladesinging
 *[Wizard](./wizard-xphb.md): Wizard Subclass*  
 *Source: Tasha's Cauldron of Everything p. 76*  

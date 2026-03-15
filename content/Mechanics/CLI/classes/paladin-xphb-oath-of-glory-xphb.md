@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Oath of Glory
+created: 2026-03-09T12:15:34.137-04:00
+modified: 2026-03-09T12:15:34.137-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/subclass/paladin/glory
-aliases:
-- "Oath of Glory"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/subclass/paladin/glory
+cssclasses: json5e-class
 ---
+
 # Oath of Glory
 *[Paladin](./paladin-xphb.md): Paladin Subclass*  
 *Source: Player's Handbook (2024) p. 114*  

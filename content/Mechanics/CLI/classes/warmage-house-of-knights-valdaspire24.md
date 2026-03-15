@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: House of Knights
+created: 2026-03-09T12:15:33.829-04:00
+modified: 2026-03-09T12:15:33.830-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/subclass/warmage/knights
-aliases:
-- "House of Knights"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/subclass/warmage/knights
+cssclasses: json5e-class
 ---
+
 # House of Knights
 *[Warmage](./warmage-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets (2024)*  

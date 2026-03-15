@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Aberrant Sorcery
+created: 2026-03-09T12:15:34.098-04:00
+modified: 2026-03-09T12:15:34.098-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/subclass/sorcerer/aberrant
-aliases:
-- "Aberrant Sorcery"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/subclass/sorcerer/aberrant
+cssclasses: json5e-class
 ---
+
 # Aberrant Sorcery
 *[Sorcerer](./sorcerer-xphb.md): Sorcerer Subclass*  
 *Source: Player's Handbook (2024) p. 145*  

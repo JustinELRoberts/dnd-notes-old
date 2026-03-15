@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Oathbreaker
+created: 2026-03-09T12:15:33.795-04:00
+modified: 2026-03-09T12:15:33.795-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/subclass/paladin/oathbreaker
-aliases:
-- "Oathbreaker"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/subclass/paladin/oathbreaker
+cssclasses: json5e-class
 ---
+
 # Oathbreaker
 *[Paladin](./paladin-xphb.md): Paladin Subclass*  
 *Source: Dungeon Master's Guide p. 97*  

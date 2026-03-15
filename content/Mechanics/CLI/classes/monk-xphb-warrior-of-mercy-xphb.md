@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Warrior of Mercy
+created: 2026-03-09T12:15:33.930-04:00
+modified: 2026-03-09T12:15:33.930-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/subclass/monk/mercy
-aliases:
-- "Warrior of Mercy"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/subclass/monk/mercy
+cssclasses: json5e-class
 ---
+
 # Warrior of Mercy
 *[Monk](./monk-xphb.md): Monk Subclass*  
 *Source: Player's Handbook (2024) p. 104*  

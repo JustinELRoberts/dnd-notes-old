@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Beastblood Guardian
+created: 2026-03-09T12:15:34.093-04:00
+modified: 2026-03-09T12:15:34.093-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/subclass/warden/beastblood-guardian
-aliases:
-- "Beastblood Guardian"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/subclass/warden/beastblood-guardian
+cssclasses: json5e-class
 ---
+
 # Beastblood Guardian
 *[Warden](./warden-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets (2024)*  

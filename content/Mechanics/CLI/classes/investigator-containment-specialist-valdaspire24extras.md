@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Containment Specialist
+created: 2026-03-09T12:15:33.836-04:00
+modified: 2026-03-09T12:15:33.836-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24extras
-- ttrpg-cli/subclass/investigator/containment-specialist
-aliases:
-- "Containment Specialist"
+  - ttrpg-cli/compendium/src/5e/valdaspire24extras
+  - ttrpg-cli/subclass/investigator/containment-specialist
+cssclasses: json5e-class
 ---
+
 # Containment Specialist
 *[Investigator](./investigator-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets Extras (2024)*  

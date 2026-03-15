@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Mastermind
+created: 2026-03-09T12:15:34.053-04:00
+modified: 2026-03-09T12:15:34.053-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/subclass/rogue/mastermind
-aliases:
-- "Mastermind"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/subclass/rogue/mastermind
+cssclasses: json5e-class
 ---
+
 # Mastermind
 *[Rogue](./rogue-xphb.md): Rogue Subclass*  
 *Source: Xanathar's Guide to Everything p. 46*  

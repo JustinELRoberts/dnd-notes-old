@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Cartographer
+created: 2026-03-09T12:15:33.949-04:00
+modified: 2026-03-09T12:15:33.949-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-- ttrpg-cli/subclass/artificer/cartographer
-aliases:
-- "Cartographer"
+  - ttrpg-cli/compendium/src/5e/efa
+  - ttrpg-cli/subclass/artificer/cartographer
+cssclasses: json5e-class
 ---
+
 # Cartographer
 *[Artificer](./artificer-efa.md): Artificer Subclass*  
 *Source: Eberron: Forge of the Artificer p. 20*  

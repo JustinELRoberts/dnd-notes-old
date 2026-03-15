@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Warrior Sidekick
+created: 2026-03-09T12:15:33.866-04:00
+modified: 2026-03-09T12:15:33.866-04:00
 tags:
-- ttrpg-cli/class/warrior-sidekick
-- ttrpg-cli/compendium/src/5e/tce
-aliases:
-- "Warrior Sidekick"
+  - ttrpg-cli/class/warrior-sidekick
+  - ttrpg-cli/compendium/src/5e/tce
+cssclasses: json5e-class
 ---
+
 # Warrior Sidekick
 *Source: Tasha's Cauldron of Everything p. 146*  
 

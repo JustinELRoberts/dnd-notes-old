@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Divine Soul
+created: 2026-03-09T12:15:33.986-04:00
+modified: 2026-03-09T12:15:33.986-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/subclass/sorcerer/divine-soul
-aliases:
-- "Divine Soul"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/subclass/sorcerer/divine-soul
+cssclasses: json5e-class
 ---
+
 # Divine Soul
 *[Sorcerer](./sorcerer-xphb.md): Sorcerer Subclass*  
 *Source: Xanathar's Guide to Everything p. 50*  

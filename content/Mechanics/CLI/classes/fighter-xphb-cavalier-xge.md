@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Cavalier
+created: 2026-03-09T12:15:33.892-04:00
+modified: 2026-03-09T12:15:33.892-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/subclass/fighter/cavalier
-aliases:
-- "Cavalier"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/subclass/fighter/cavalier
+cssclasses: json5e-class
 ---
+
 # Cavalier
 *[Fighter](./fighter-xphb.md): Fighter Subclass*  
 *Source: Xanathar's Guide to Everything p. 30*  

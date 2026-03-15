@@ -1,9 +1,10 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
-- json5e-index
+publish: true
+created: 2026-03-09T12:15:34.146-04:00
+modified: 2026-03-09T12:15:34.146-04:00
+cssclasses: json5e-note json5e-index
 ---
+
 # Index of Classes
 
 - [Alchemist: Amorist](./alchemist-amorist-valdaspire24.md)

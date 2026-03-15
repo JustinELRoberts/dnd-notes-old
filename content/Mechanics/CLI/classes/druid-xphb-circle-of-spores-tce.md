@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Circle of Spores
+created: 2026-03-09T12:15:33.867-04:00
+modified: 2026-03-09T12:15:33.867-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/subclass/druid/spores
-aliases:
-- "Circle of Spores"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/subclass/druid/spores
+cssclasses: json5e-class
 ---
+
 # Circle of Spores
 *[Druid](./druid-xphb.md): Druid Subclass*  
 *Source: Tasha's Cauldron of Everything p. 36*  

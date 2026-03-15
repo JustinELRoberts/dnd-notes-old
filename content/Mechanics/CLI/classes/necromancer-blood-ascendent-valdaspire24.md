@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Blood Ascendent
+created: 2026-03-09T12:15:34.106-04:00
+modified: 2026-03-09T12:15:34.106-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/subclass/necromancer/blood-ascendent
-aliases:
-- "Blood Ascendent"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/subclass/necromancer/blood-ascendent
+cssclasses: json5e-class
 ---
+
 # Blood Ascendent
 *[Necromancer](./necromancer-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets (2024)*  

@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Paladin
+created: 2026-03-09T12:15:33.832-04:00
+modified: 2026-03-09T12:15:33.832-04:00
 tags:
-- ttrpg-cli/class/paladin
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Paladin"
+  - ttrpg-cli/class/paladin
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-class
 ---
+
 # Paladin
 *Source: Player's Handbook (2024) p. 108. Available in the <span title='Systems Reference Document (5.2)'>SRD</span> and the Free Rules (2024)*  
 

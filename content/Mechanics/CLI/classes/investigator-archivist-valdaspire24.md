@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Archivist
+created: 2026-03-09T12:15:33.868-04:00
+modified: 2026-03-09T12:15:33.868-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/subclass/investigator/archivist
-aliases:
-- "Archivist"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/subclass/investigator/archivist
+cssclasses: json5e-class
 ---
+
 # Archivist
 *[Investigator](./investigator-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets (2024)*  

@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Gingerbread Magic
+created: 2026-03-09T12:15:33.879-04:00
+modified: 2026-03-09T12:15:33.879-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24extras
-- ttrpg-cli/subclass/witch/gingerbread
-aliases:
-- "Gingerbread Magic"
+  - ttrpg-cli/compendium/src/5e/valdaspire24extras
+  - ttrpg-cli/subclass/witch/gingerbread
+cssclasses: json5e-class
 ---
+
 # Gingerbread Magic
 *[Witch](./witch-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets Extras (2024)*  

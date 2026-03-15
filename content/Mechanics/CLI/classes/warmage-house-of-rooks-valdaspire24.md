@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: House of Rooks
+created: 2026-03-09T12:15:34.007-04:00
+modified: 2026-03-09T12:15:34.007-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/subclass/warmage/rooks
-aliases:
-- "House of Rooks"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/subclass/warmage/rooks
+cssclasses: json5e-class
 ---
+
 # House of Rooks
 *[Warmage](./warmage-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets (2024)*  

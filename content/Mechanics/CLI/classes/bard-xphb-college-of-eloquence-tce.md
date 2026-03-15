@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: College of Eloquence
+created: 2026-03-09T12:15:33.847-04:00
+modified: 2026-03-09T12:15:33.847-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/subclass/bard/eloquence
-aliases:
-- "College of Eloquence"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/subclass/bard/eloquence
+cssclasses: json5e-class
 ---
+
 # College of Eloquence
 *[Bard](./bard-xphb.md): Bard Subclass*  
 *Source: Tasha's Cauldron of Everything p. 29*  

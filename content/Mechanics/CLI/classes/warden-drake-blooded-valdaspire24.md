@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Drake-Blooded
+created: 2026-03-09T12:15:34.041-04:00
+modified: 2026-03-09T12:15:34.041-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/subclass/warden/drake-blooded
-aliases:
-- "Drake-Blooded"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/subclass/warden/drake-blooded
+cssclasses: json5e-class
 ---
+
 # Drake-Blooded
 *[Warden](./warden-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets (2024)*  

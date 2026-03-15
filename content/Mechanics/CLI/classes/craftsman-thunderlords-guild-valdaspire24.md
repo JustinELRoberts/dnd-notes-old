@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Thunderlords' Guild
+created: 2026-03-09T12:15:33.821-04:00
+modified: 2026-03-09T12:15:33.821-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/subclass/craftsman/thunderlords
-aliases:
-- "Thunderlords' Guild"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/subclass/craftsman/thunderlords
+cssclasses: json5e-class
 ---
+
 # Thunderlords' Guild
 *[Craftsman](./craftsman-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets (2024)*  

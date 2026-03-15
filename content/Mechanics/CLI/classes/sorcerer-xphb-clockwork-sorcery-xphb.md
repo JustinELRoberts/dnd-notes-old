@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Clockwork Sorcery
+created: 2026-03-09T12:15:33.887-04:00
+modified: 2026-03-09T12:15:33.887-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/subclass/sorcerer/clockwork
-aliases:
-- "Clockwork Sorcery"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/subclass/sorcerer/clockwork
+cssclasses: json5e-class
 ---
+
 # Clockwork Sorcery
 *[Sorcerer](./sorcerer-xphb.md): Sorcerer Subclass*  
 *Source: Player's Handbook (2024) p. 146*  

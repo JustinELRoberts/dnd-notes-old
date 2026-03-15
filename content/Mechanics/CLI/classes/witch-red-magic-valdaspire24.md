@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Red Magic
+created: 2026-03-09T12:15:33.957-04:00
+modified: 2026-03-09T12:15:33.957-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/subclass/witch/red
-aliases:
-- "Red Magic"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/subclass/witch/red
+cssclasses: json5e-class
 ---
+
 # Red Magic
 *[Witch](./witch-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets (2024)*  

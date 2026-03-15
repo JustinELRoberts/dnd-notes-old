@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Craftsman
+created: 2026-03-09T12:15:33.877-04:00
+modified: 2026-03-09T12:15:33.877-04:00
 tags:
-- ttrpg-cli/class/craftsman
-- ttrpg-cli/compendium/src/5e/valdaspire24
-aliases:
-- "Craftsman"
+  - ttrpg-cli/class/craftsman
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+cssclasses: json5e-class
 ---
+
 # Craftsman
 *Source: Valda's Spire of Secrets (2024)*  
 

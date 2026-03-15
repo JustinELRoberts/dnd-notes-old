@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Reanimator
+created: 2026-03-09T12:15:34.111-04:00
+modified: 2026-03-09T12:15:34.111-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/subclass/necromancer/reanimator
-aliases:
-- "Reanimator"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/subclass/necromancer/reanimator
+cssclasses: json5e-class
 ---
+
 # Reanimator
 *[Necromancer](./necromancer-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets (2024)*  

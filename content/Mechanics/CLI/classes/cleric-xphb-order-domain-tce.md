@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Order Domain
+created: 2026-03-09T12:15:33.790-04:00
+modified: 2026-03-09T12:15:33.790-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/domain/order
-- ttrpg-cli/subclass/cleric/order
-aliases:
-- "Order Domain"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/domain/order
+  - ttrpg-cli/subclass/cleric/order
+cssclasses: json5e-class
 ---
+
 # Order Domain
 *[Cleric](./cleric-xphb.md): Cleric Subclass*  
 *Source: Tasha's Cauldron of Everything p. 31*  

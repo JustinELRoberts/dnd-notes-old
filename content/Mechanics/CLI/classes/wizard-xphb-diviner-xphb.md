@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Diviner
+created: 2026-03-09T12:15:33.940-04:00
+modified: 2026-03-09T12:15:33.940-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/subclass/wizard/diviner
-aliases:
-- "Diviner"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/subclass/wizard/diviner
+cssclasses: json5e-class
 ---
+
 # Diviner
 *[Wizard](./wizard-xphb.md): Wizard Subclass*  
 *Source: Player's Handbook (2024) p. 173*  

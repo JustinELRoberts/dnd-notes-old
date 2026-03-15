@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Warrior of the Elements
+created: 2026-03-09T12:15:34.048-04:00
+modified: 2026-03-09T12:15:34.048-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/subclass/monk/elements
-aliases:
-- "Warrior of the Elements"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/subclass/monk/elements
+cssclasses: json5e-class
 ---
+
 # Warrior of the Elements
 *[Monk](./monk-xphb.md): Monk Subclass*  
 *Source: Player's Handbook (2024) p. 106*  

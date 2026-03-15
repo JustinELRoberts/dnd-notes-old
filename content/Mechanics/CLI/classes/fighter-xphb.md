@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Fighter
+created: 2026-03-09T12:15:33.913-04:00
+modified: 2026-03-09T12:15:33.913-04:00
 tags:
-- ttrpg-cli/class/fighter
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Fighter"
+  - ttrpg-cli/class/fighter
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-class
 ---
+
 # Fighter
 *Source: Player's Handbook (2024) p. 90. Available in the <span title='Systems Reference Document (5.2)'>SRD</span> and the Free Rules (2024)*  
 

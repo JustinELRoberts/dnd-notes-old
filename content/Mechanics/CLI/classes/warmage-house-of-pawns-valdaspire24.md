@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: House of Pawns
+created: 2026-03-09T12:15:34.059-04:00
+modified: 2026-03-09T12:15:34.059-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/subclass/warmage/pawns
-aliases:
-- "House of Pawns"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/subclass/warmage/pawns
+cssclasses: json5e-class
 ---
+
 # House of Pawns
 *[Warmage](./warmage-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets (2024)*  

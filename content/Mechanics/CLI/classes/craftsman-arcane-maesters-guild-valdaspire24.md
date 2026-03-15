@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Arcane Maesters' Guild
+created: 2026-03-09T12:15:33.994-04:00
+modified: 2026-03-09T12:15:33.994-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/subclass/craftsman/arcane-maesters
-aliases:
-- "Arcane Maesters' Guild"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/subclass/craftsman/arcane-maesters
+cssclasses: json5e-class
 ---
+
 # Arcane Maesters' Guild
 *[Craftsman](./craftsman-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets (2024)*  

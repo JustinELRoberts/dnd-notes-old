@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Pigmentist
+created: 2026-03-09T12:15:33.954-04:00
+modified: 2026-03-09T12:15:33.954-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24extras
-- ttrpg-cli/subclass/alchemist/pigmentist
-aliases:
-- "Pigmentist"
+  - ttrpg-cli/compendium/src/5e/valdaspire24extras
+  - ttrpg-cli/subclass/alchemist/pigmentist
+cssclasses: json5e-class
 ---
+
 # Pigmentist
 *[Alchemist](./alchemist-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets Extras (2024)*  

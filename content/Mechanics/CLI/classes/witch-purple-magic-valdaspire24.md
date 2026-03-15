@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Purple Magic
+created: 2026-03-09T12:15:33.946-04:00
+modified: 2026-03-09T12:15:33.946-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/subclass/witch/purple
-aliases:
-- "Purple Magic"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/subclass/witch/purple
+cssclasses: json5e-class
 ---
+
 # Purple Magic
 *[Witch](./witch-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets (2024)*  

@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Witch
+created: 2026-03-09T12:15:34.047-04:00
+modified: 2026-03-09T12:15:34.047-04:00
 tags:
-- ttrpg-cli/class/witch
-- ttrpg-cli/compendium/src/5e/valdaspire24
-aliases:
-- "Witch"
+  - ttrpg-cli/class/witch
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+cssclasses: json5e-class
 ---
+
 # Witch
 *Source: Valda's Spire of Secrets (2024)*  
 

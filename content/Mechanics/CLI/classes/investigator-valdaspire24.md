@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Investigator
+created: 2026-03-09T12:15:34.012-04:00
+modified: 2026-03-09T12:15:34.012-04:00
 tags:
-- ttrpg-cli/class/investigator
-- ttrpg-cli/compendium/src/5e/valdaspire24
-aliases:
-- "Investigator"
+  - ttrpg-cli/class/investigator
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+cssclasses: json5e-class
 ---
+
 # Investigator
 *Source: Valda's Spire of Secrets (2024)*  
 

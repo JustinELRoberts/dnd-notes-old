@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Oath of the Watchers
+created: 2026-03-09T12:15:34.128-04:00
+modified: 2026-03-09T12:15:34.128-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/subclass/paladin/watchers
-aliases:
-- "Oath of the Watchers"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/subclass/paladin/watchers
+cssclasses: json5e-class
 ---
+
 # Oath of the Watchers
 *[Paladin](./paladin-xphb.md): Paladin Subclass*  
 *Source: Tasha's Cauldron of Everything p. 54*  

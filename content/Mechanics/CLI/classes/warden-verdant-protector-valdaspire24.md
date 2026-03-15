@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Verdant Protector
+created: 2026-03-09T12:15:34.030-04:00
+modified: 2026-03-09T12:15:34.030-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/subclass/warden/verdant-protector
-aliases:
-- "Verdant Protector"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/subclass/warden/verdant-protector
+cssclasses: json5e-class
 ---
+
 # Verdant Protector
 *[Warden](./warden-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets (2024)*  

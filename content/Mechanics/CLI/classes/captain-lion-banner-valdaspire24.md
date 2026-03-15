@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Lion Banner
+created: 2026-03-09T12:15:33.902-04:00
+modified: 2026-03-09T12:15:33.903-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/subclass/captain/lion-banner
-aliases:
-- "Lion Banner"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/subclass/captain/lion-banner
+cssclasses: json5e-class
 ---
+
 # Lion Banner
 *[Captain](./captain-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets (2024)*  

@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Demon Brand
+created: 2026-03-09T12:15:34.016-04:00
+modified: 2026-03-09T12:15:34.016-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24extras
-- ttrpg-cli/subclass/captain/demon-brand
-aliases:
-- "Demon Brand"
+  - ttrpg-cli/compendium/src/5e/valdaspire24extras
+  - ttrpg-cli/subclass/captain/demon-brand
+cssclasses: json5e-class
 ---
+
 # Demon Brand
 *[Captain](./captain-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets Extras (2024)*  

@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Troubadour
+created: 2026-03-09T12:15:33.967-04:00
+modified: 2026-03-09T12:15:33.967-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24extras
-- ttrpg-cli/subclass/vagabond/troubadour
-aliases:
-- "Troubadour"
+  - ttrpg-cli/compendium/src/5e/valdaspire24extras
+  - ttrpg-cli/subclass/vagabond/troubadour
+cssclasses: json5e-class
 ---
+
 # Troubadour
 *[Vagabond](./vagabond-valdaspire24extras.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets Extras (2024)*  

@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Burden of Revolution
+created: 2026-03-09T12:15:33.858-04:00
+modified: 2026-03-09T12:15:33.858-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/subclass/martyr/revolution
-aliases:
-- "Burden of Revolution"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/subclass/martyr/revolution
+cssclasses: json5e-class
 ---
+
 # Burden of Revolution
 *[Martyr](./martyr-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets (2024)*  

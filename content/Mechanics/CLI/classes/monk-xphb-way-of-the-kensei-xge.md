@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Way of the Kensei
+created: 2026-03-09T12:15:34.062-04:00
+modified: 2026-03-09T12:15:34.062-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/subclass/monk/kensei
-aliases:
-- "Way of the Kensei"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/subclass/monk/kensei
+cssclasses: json5e-class
 ---
+
 # Way of the Kensei
 *[Monk](./monk-xphb.md): Monk Subclass*  
 *Source: Xanathar's Guide to Everything p. 34*  

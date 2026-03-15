@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: House of Go
+created: 2026-03-09T12:15:34.130-04:00
+modified: 2026-03-09T12:15:34.130-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24extras
-- ttrpg-cli/subclass/warmage/go
-aliases:
-- "House of Go"
+  - ttrpg-cli/compendium/src/5e/valdaspire24extras
+  - ttrpg-cli/subclass/warmage/go
+cssclasses: json5e-class
 ---
+
 # House of Go
 *[Warmage](./warmage-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets Extras (2024)*  

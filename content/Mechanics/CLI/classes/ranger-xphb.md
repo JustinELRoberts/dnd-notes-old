@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Ranger
+created: 2026-03-09T12:15:34.041-04:00
+modified: 2026-03-09T12:15:34.041-04:00
 tags:
-- ttrpg-cli/class/ranger
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Ranger"
+  - ttrpg-cli/class/ranger
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-class
 ---
+
 # Ranger
 *Source: Player's Handbook (2024) p. 118. Available in the <span title='Systems Reference Document (5.2)'>SRD</span> and the Free Rules (2024)*  
 

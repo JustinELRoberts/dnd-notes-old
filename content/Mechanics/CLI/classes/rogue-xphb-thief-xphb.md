@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Thief
+created: 2026-03-09T12:15:33.989-04:00
+modified: 2026-03-09T12:15:33.989-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/subclass/rogue/thief
-aliases:
-- "Thief"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/subclass/rogue/thief
+cssclasses: json5e-class
 ---
+
 # Thief
 *[Rogue](./rogue-xphb.md): Rogue Subclass*  
 *Source: Player's Handbook (2024) p. 137. Available in the <span title='Systems Reference Document (5.2)'>SRD</span> and the Free Rules (2024)*  

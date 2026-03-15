@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Pale Master
+created: 2026-03-09T12:15:33.833-04:00
+modified: 2026-03-09T12:15:33.833-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/subclass/necromancer/pale-master
-aliases:
-- "Pale Master"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/subclass/necromancer/pale-master
+cssclasses: json5e-class
 ---
+
 # Pale Master
 *[Necromancer](./necromancer-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets (2024)*  

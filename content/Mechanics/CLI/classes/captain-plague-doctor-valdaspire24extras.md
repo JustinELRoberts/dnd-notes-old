@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Plague Doctor
+created: 2026-03-09T12:15:33.793-04:00
+modified: 2026-03-09T12:15:33.793-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24extras
-- ttrpg-cli/subclass/captain/plague-doctor
-aliases:
-- "Plague Doctor"
+  - ttrpg-cli/compendium/src/5e/valdaspire24extras
+  - ttrpg-cli/subclass/captain/plague-doctor
+cssclasses: json5e-class
 ---
+
 # Plague Doctor
 *[Captain](./captain-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets Extras (2024)*  

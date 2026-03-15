@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Scout
+created: 2026-03-09T12:15:34.127-04:00
+modified: 2026-03-09T12:15:34.127-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/subclass/rogue/scout
-aliases:
-- "Scout"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/subclass/rogue/scout
+cssclasses: json5e-class
 ---
+
 # Scout
 *[Rogue](./rogue-xphb.md): Rogue Subclass*  
 *Source: Xanathar's Guide to Everything p. 47*  

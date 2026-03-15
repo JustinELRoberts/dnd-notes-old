@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Adrenaline Junkie
+created: 2026-03-09T12:15:33.807-04:00
+modified: 2026-03-09T12:15:33.807-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24extras
-- ttrpg-cli/subclass/captain/adrenaline-junkie
-aliases:
-- "Adrenaline Junkie"
+  - ttrpg-cli/compendium/src/5e/valdaspire24extras
+  - ttrpg-cli/subclass/captain/adrenaline-junkie
+cssclasses: json5e-class
 ---
+
 # Adrenaline Junkie
 *[Captain](./captain-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets Extras (2024)*  

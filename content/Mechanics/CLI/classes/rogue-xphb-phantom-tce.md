@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Phantom
+created: 2026-03-09T12:15:33.880-04:00
+modified: 2026-03-09T12:15:33.880-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/subclass/rogue/phantom
-aliases:
-- "Phantom"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/subclass/rogue/phantom
+cssclasses: json5e-class
 ---
+
 # Phantom
 *[Rogue](./rogue-xphb.md): Rogue Subclass*  
 *Source: Tasha's Cauldron of Everything p. 62*  

@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-class
+publish: true
+aliases: Blood Magic
+created: 2026-03-09T12:15:33.892-04:00
+modified: 2026-03-09T12:15:33.892-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/subclass/witch/blood
-aliases:
-- "Blood Magic"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/subclass/witch/blood
+cssclasses: json5e-class
 ---
+
 # Blood Magic
 *[Witch](./witch-valdaspire24.md): Subclass Feature*  
 *Source: Valda's Spire of Secrets (2024)*  
