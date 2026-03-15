@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Magic Item Table H
+created: 2026-03-09T12:15:34.376-04:00
+modified: 2026-03-09T12:15:34.376-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Magic Item Table H"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Magic Item Table H
 *Source: Dungeon Master's Guide p. 144* 
 

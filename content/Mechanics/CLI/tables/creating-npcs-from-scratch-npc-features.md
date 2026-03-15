@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Creating NPCs from Scratch; NPC Features
+created: 2026-03-09T12:15:34.408-04:00
+modified: 2026-03-09T12:15:34.408-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Creating NPCs from Scratch; NPC Features"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Creating NPCs from Scratch; NPC Features
 *Source: Dungeon Master's Guide p. 282* 
 

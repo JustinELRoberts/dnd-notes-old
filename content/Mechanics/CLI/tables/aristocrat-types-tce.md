@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Aristocrat Types
+created: 2026-03-09T12:15:34.372-04:00
+modified: 2026-03-09T12:15:34.372-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-aliases:
-- "Aristocrat Types"
+  - ttrpg-cli/compendium/src/5e/tce
+cssclasses: json5e-note
 ---
+
 # Aristocrat Types
 *Source: Tasha's Cauldron of Everything p. 89* 
 

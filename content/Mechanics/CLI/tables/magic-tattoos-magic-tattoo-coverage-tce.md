@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Magic Tattoos; Magic Tattoo Coverage
+created: 2026-03-09T12:15:34.407-04:00
+modified: 2026-03-09T12:15:34.407-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-aliases:
-- "Magic Tattoos; Magic Tattoo Coverage"
+  - ttrpg-cli/compendium/src/5e/tce
+cssclasses: json5e-note
 ---
+
 # Magic Tattoos; Magic Tattoo Coverage
 *Source: Tasha's Cauldron of Everything p. 118* 
 

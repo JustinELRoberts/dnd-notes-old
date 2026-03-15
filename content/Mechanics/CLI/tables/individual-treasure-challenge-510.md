@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: "Individual Treasure: Challenge 5—10"
+created: 2026-03-09T12:15:34.377-04:00
+modified: 2026-03-09T12:15:34.377-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Individual Treasure: Challenge 5—10"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Individual Treasure: Challenge 5—10
 *Source: Dungeon Master's Guide p. 133* 
 

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Ability Modifier; Ability Check Examples
+created: 2026-03-09T12:15:34.390-04:00
+modified: 2026-03-09T12:15:34.390-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Ability Modifier; Ability Check Examples"
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-note
 ---
+
 # Ability Modifier; Ability Check Examples
 *Source: Player's Handbook (2024) p. 10. Available in the <span title='Systems Reference Document (5.2)'>SRD</span> and the Free Rules (2024)* 
 

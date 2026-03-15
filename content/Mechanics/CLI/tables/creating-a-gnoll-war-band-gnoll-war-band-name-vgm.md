@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Creating a Gnoll War Band; Gnoll War Band Name
+created: 2026-03-09T12:15:34.388-04:00
+modified: 2026-03-09T12:15:34.388-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/vgm
-aliases:
-- "Creating a Gnoll War Band; Gnoll War Band Name"
+  - ttrpg-cli/compendium/src/5e/vgm
+cssclasses: json5e-note
 ---
+
 # Creating a Gnoll War Band; Gnoll War Band Name
 *Source: Volo's Guide to Monsters p. 39* 
 

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Determine the Party's Goals; Event-Based Goals
+created: 2026-03-09T12:15:34.392-04:00
+modified: 2026-03-09T12:15:34.392-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Determine the Party's Goals; Event-Based Goals"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Determine the Party's Goals; Event-Based Goals
 *Source: Dungeon Master's Guide p. 76* 
 

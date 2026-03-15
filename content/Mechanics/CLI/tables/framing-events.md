@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Framing Events
+created: 2026-03-09T12:15:34.400-04:00
+modified: 2026-03-09T12:15:34.400-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Framing Events"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Framing Events
 *Source: Dungeon Master's Guide p. 79* 
 

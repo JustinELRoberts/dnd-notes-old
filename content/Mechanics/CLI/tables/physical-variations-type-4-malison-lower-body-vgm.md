@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: "Physical Variations; Type 4 Malison: Lower Body"
+created: 2026-03-09T12:15:34.396-04:00
+modified: 2026-03-09T12:15:34.396-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/vgm
-aliases:
-- "Physical Variations; Type 4 Malison: Lower Body"
+  - ttrpg-cli/compendium/src/5e/vgm
+cssclasses: json5e-note
 ---
+
 # Physical Variations; Type 4 Malison: Lower Body
 *Source: Volo's Guide to Monsters p. 97* 
 

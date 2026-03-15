@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Human Names – Mesoamerican, Male
+created: 2026-03-09T12:15:34.366-04:00
+modified: 2026-03-09T12:15:34.366-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Human Names – Mesoamerican, Male"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Human Names – Mesoamerican, Male
 *Source: Xanathar's Guide to Everything p. 181* 
 

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Secondary Tables; Arcane Matters
+created: 2026-03-09T12:15:34.408-04:00
+modified: 2026-03-09T12:15:34.408-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Secondary Tables; Arcane Matters"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Secondary Tables; Arcane Matters
 *Source: Xanathar's Guide to Everything p. 70* 
 

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Side Quests
+created: 2026-03-09T12:15:34.398-04:00
+modified: 2026-03-09T12:15:34.398-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Side Quests"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Side Quests
 *Source: Dungeon Master's Guide p. 81* 
 

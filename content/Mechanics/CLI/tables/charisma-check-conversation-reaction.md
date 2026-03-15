@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Charisma Check; Conversation Reaction
+created: 2026-03-09T12:15:34.370-04:00
+modified: 2026-03-09T12:15:34.370-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Charisma Check; Conversation Reaction"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Charisma Check; Conversation Reaction
 *Source: Dungeon Master's Guide p. 245* 
 

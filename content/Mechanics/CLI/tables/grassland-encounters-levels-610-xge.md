@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Grassland Encounters (Levels 6—10)
+created: 2026-03-09T12:15:34.395-04:00
+modified: 2026-03-09T12:15:34.396-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Grassland Encounters (Levels 6—10)"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Grassland Encounters (Levels 6—10)
 *Source: Xanathar's Guide to Everything p. 100* 
 

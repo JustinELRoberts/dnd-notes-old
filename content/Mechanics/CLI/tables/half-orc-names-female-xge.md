@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Half-Orc Names – Female
+created: 2026-03-09T12:15:34.383-04:00
+modified: 2026-03-09T12:15:34.383-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Half-Orc Names – Female"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Half-Orc Names – Female
 *Source: Xanathar's Guide to Everything p. 179* 
 

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Unraveling Magic Effects
+created: 2026-03-09T12:15:34.387-04:00
+modified: 2026-03-09T12:15:34.387-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-aliases:
-- "Unraveling Magic Effects"
+  - ttrpg-cli/compendium/src/5e/tce
+cssclasses: json5e-note
 ---
+
 # Unraveling Magic Effects
 *Source: Tasha's Cauldron of Everything p. 161* 
 

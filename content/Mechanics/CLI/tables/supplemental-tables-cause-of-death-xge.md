@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Supplemental Tables; Cause of Death
+created: 2026-03-09T12:15:34.379-04:00
+modified: 2026-03-09T12:15:34.379-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Supplemental Tables; Cause of Death"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Supplemental Tables; Cause of Death
 *Source: Xanathar's Guide to Everything p. 72* 
 

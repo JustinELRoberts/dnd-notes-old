@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Dungeon Dressing; Utensils and Personal Items
+created: 2026-03-09T12:15:34.370-04:00
+modified: 2026-03-09T12:15:34.370-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Dungeon Dressing; Utensils and Personal Items"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Dungeon Dressing; Utensils and Personal Items
 *Source: Dungeon Master's Guide p. 298* 
 

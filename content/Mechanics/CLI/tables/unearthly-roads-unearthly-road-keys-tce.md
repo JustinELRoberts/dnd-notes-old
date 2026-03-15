@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Unearthly Roads; Unearthly Road Keys
+created: 2026-03-09T12:15:34.384-04:00
+modified: 2026-03-09T12:15:34.384-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-aliases:
-- "Unearthly Roads; Unearthly Road Keys"
+  - ttrpg-cli/compendium/src/5e/tce
+cssclasses: json5e-note
 ---
+
 # Unearthly Roads; Unearthly Road Keys
 *Source: Tasha's Cauldron of Everything p. 169* 
 

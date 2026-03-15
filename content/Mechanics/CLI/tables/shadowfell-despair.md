@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Shadowfell Despair
+created: 2026-03-09T12:15:34.382-04:00
+modified: 2026-03-09T12:15:34.382-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Shadowfell Despair"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Shadowfell Despair
 *Source: Dungeon Master's Guide p. 52* 
 

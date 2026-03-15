@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Describe Appearance and Personality; Dexterity
+created: 2026-03-09T12:15:34.412-04:00
+modified: 2026-03-09T12:15:34.412-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Describe Appearance and Personality; Dexterity"
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-note
 ---
+
 # Describe Appearance and Personality; Dexterity
 *Source: Player's Handbook (2024) p. 38* 
 

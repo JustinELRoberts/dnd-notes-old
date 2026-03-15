@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Gnome Names – Clan
+created: 2026-03-09T12:15:34.376-04:00
+modified: 2026-03-09T12:15:34.376-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Gnome Names – Clan"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Gnome Names – Clan
 *Source: Xanathar's Guide to Everything p. 178* 
 

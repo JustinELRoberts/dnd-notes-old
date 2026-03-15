@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Living the Giant Life; Giant Life Spans
+created: 2026-03-09T12:15:34.380-04:00
+modified: 2026-03-09T12:15:34.380-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/vgm
-aliases:
-- "Living the Giant Life; Giant Life Spans"
+  - ttrpg-cli/compendium/src/5e/vgm
+cssclasses: json5e-note
 ---
+
 # Living the Giant Life; Giant Life Spans
 *Source: Volo's Guide to Monsters p. 22* 
 

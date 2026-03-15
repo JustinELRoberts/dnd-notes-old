@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Speed Factor Initiative Modifiers
+created: 2026-03-09T12:15:34.397-04:00
+modified: 2026-03-09T12:15:34.397-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Speed Factor Initiative Modifiers"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Speed Factor Initiative Modifiers
 *Source: Dungeon Master's Guide p. 270* 
 

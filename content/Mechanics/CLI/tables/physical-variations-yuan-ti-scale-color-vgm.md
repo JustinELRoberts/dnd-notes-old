@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Physical Variations; Yuan-ti Scale Color
+created: 2026-03-09T12:15:34.388-04:00
+modified: 2026-03-09T12:15:34.388-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/vgm
-aliases:
-- "Physical Variations; Yuan-ti Scale Color"
+  - ttrpg-cli/compendium/src/5e/vgm
+cssclasses: json5e-note
 ---
+
 # Physical Variations; Yuan-ti Scale Color
 *Source: Volo's Guide to Monsters p. 97* 
 

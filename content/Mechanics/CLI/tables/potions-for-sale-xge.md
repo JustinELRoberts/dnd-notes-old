@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Potions for Sale
+created: 2026-03-09T12:15:34.404-04:00
+modified: 2026-03-09T12:15:34.404-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Potions for Sale"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Potions for Sale
 *Source: Xanathar's Guide to Everything* 
 

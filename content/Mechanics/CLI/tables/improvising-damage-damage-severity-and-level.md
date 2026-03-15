@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Improvising Damage; Damage Severity and Level
+created: 2026-03-09T12:15:34.384-04:00
+modified: 2026-03-09T12:15:34.384-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Improvising Damage; Damage Severity and Level"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Improvising Damage; Damage Severity and Level
 *Source: Dungeon Master's Guide p. 249* 
 

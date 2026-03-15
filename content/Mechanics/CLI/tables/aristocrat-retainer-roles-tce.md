@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Aristocrat Retainer Roles
+created: 2026-03-09T12:15:34.405-04:00
+modified: 2026-03-09T12:15:34.405-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-aliases:
-- "Aristocrat Retainer Roles"
+  - ttrpg-cli/compendium/src/5e/tce
+cssclasses: json5e-note
 ---
+
 # Aristocrat Retainer Roles
 *Source: Tasha's Cauldron of Everything p. 90* 
 

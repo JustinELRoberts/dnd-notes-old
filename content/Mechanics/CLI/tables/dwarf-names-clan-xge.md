@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Dwarf Names – Clan
+created: 2026-03-09T12:15:34.373-04:00
+modified: 2026-03-09T12:15:34.373-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Dwarf Names – Clan"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Dwarf Names – Clan
 *Source: Xanathar's Guide to Everything p. 176* 
 

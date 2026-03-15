@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Villain's Secret Weakness; Villain's Weakness
+created: 2026-03-09T12:15:34.391-04:00
+modified: 2026-03-09T12:15:34.391-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Villain's Secret Weakness; Villain's Weakness"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Villain's Secret Weakness; Villain's Weakness
 *Source: Dungeon Master's Guide p. 96* 
 

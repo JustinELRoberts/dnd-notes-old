@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Brewing Potions of Healing; Potion of Healing Creation
+created: 2026-03-09T12:15:34.399-04:00
+modified: 2026-03-09T12:15:34.399-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Brewing Potions of Healing; Potion of Healing Creation"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Brewing Potions of Healing; Potion of Healing Creation
 *Source: Xanathar's Guide to Everything p. 130* 
 

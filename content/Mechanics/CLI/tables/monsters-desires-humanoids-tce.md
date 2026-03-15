@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Monsters' Desires; Humanoids
+created: 2026-03-09T12:15:34.385-04:00
+modified: 2026-03-09T12:15:34.385-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-aliases:
-- "Monsters' Desires; Humanoids"
+  - ttrpg-cli/compendium/src/5e/tce
+cssclasses: json5e-note
 ---
+
 # Monsters' Desires; Humanoids
 *Source: Tasha's Cauldron of Everything p. 148* 
 

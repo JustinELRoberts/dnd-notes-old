@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Wuxia Weapon Names
+created: 2026-03-09T12:15:34.367-04:00
+modified: 2026-03-09T12:15:34.367-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Wuxia Weapon Names"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Wuxia Weapon Names
 *Source: Dungeon Master's Guide p. 41* 
 

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells as Natural Hazards
+created: 2026-03-09T12:15:34.398-04:00
+modified: 2026-03-09T12:15:34.398-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-aliases:
-- "Spells as Natural Hazards"
+  - ttrpg-cli/compendium/src/5e/tce
+cssclasses: json5e-note
 ---
+
 # Spells as Natural Hazards
 *Source: Tasha's Cauldron of Everything p. 170* 
 

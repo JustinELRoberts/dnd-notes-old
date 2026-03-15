@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Underdark Encounters (Levels 17—20)
+created: 2026-03-09T12:15:34.396-04:00
+modified: 2026-03-09T12:15:34.396-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Underdark Encounters (Levels 17—20)"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Underdark Encounters (Levels 17—20)
 *Source: Xanathar's Guide to Everything p. 106* 
 

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Special Features; What Is a Detail from Its History?
+created: 2026-03-09T12:15:34.403-04:00
+modified: 2026-03-09T12:15:34.403-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Special Features; What Is a Detail from Its History?"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Special Features; What Is a Detail from Its History?
 *Source: Dungeon Master's Guide p. 141* 
 

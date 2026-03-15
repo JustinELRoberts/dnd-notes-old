@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Rank, Status, and Title
+created: 2026-03-09T12:15:34.403-04:00
+modified: 2026-03-09T12:15:34.403-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/vgm
-aliases:
-- "Rank, Status, and Title"
+  - ttrpg-cli/compendium/src/5e/vgm
+cssclasses: json5e-note
 ---
+
 # Rank, Status, and Title
 *Source: Volo's Guide to Monsters p. 46* 
 

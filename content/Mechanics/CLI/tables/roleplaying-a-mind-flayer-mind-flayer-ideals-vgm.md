@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Roleplaying a Mind Flayer; Mind Flayer Ideals
+created: 2026-03-09T12:15:34.419-04:00
+modified: 2026-03-09T12:15:34.419-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/vgm
-aliases:
-- "Roleplaying a Mind Flayer; Mind Flayer Ideals"
+  - ttrpg-cli/compendium/src/5e/vgm
+cssclasses: json5e-note
 ---
+
 # Roleplaying a Mind Flayer; Mind Flayer Ideals
 *Source: Volo's Guide to Monsters p. 74* 
 

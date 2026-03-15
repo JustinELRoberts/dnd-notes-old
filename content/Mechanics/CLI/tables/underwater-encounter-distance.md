@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Underwater Encounter Distance
+created: 2026-03-09T12:15:34.395-04:00
+modified: 2026-03-09T12:15:34.395-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Underwater Encounter Distance"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Underwater Encounter Distance
 *Source: Dungeon Master's Guide p. 117* 
 

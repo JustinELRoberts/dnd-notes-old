@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Cataclysmic Disasters
+created: 2026-03-09T12:15:34.383-04:00
+modified: 2026-03-09T12:15:34.383-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Cataclysmic Disasters"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Cataclysmic Disasters
 *Source: Dungeon Master's Guide p. 28* 
 

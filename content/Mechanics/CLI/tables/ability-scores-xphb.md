@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Ability Scores
+created: 2026-03-09T12:15:34.372-04:00
+modified: 2026-03-09T12:15:34.372-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Ability Scores"
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-note
 ---
+
 # Ability Scores
 *Source: Player's Handbook (2024) p. 10. Available in the <span title='Systems Reference Document (5.2)'>SRD</span> and the Free Rules (2024)* 
 

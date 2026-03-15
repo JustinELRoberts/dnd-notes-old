@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Human Names – German, Male
+created: 2026-03-09T12:15:34.382-04:00
+modified: 2026-03-09T12:15:34.382-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Human Names – German, Male"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Human Names – German, Male
 *Source: Xanathar's Guide to Everything p. 181* 
 

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Selling a Magic Item; Magic Item Offer
+created: 2026-03-09T12:15:34.373-04:00
+modified: 2026-03-09T12:15:34.373-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Selling a Magic Item; Magic Item Offer"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Selling a Magic Item; Magic Item Offer
 *Source: Xanathar's Guide to Everything p. 133* 
 

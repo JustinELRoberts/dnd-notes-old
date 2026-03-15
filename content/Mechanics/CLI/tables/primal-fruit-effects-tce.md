@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Primal Fruit Effects
+created: 2026-03-09T12:15:34.412-04:00
+modified: 2026-03-09T12:15:34.412-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-aliases:
-- "Primal Fruit Effects"
+  - ttrpg-cli/compendium/src/5e/tce
+cssclasses: json5e-note
 ---
+
 # Primal Fruit Effects
 *Source: Tasha's Cauldron of Everything p. 168* 
 

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: 100 gp Gemstones
+created: 2026-03-09T12:15:34.397-04:00
+modified: 2026-03-09T12:15:34.397-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "100 gp Gemstones"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # 100 gp Gemstones
 *Source: Dungeon Master's Guide p. 134* 
 

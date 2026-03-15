@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Supplemental Tables; Family
+created: 2026-03-09T12:15:34.377-04:00
+modified: 2026-03-09T12:15:34.377-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Supplemental Tables; Family"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Supplemental Tables; Family
 *Source: Xanathar's Guide to Everything p. 63* 
 

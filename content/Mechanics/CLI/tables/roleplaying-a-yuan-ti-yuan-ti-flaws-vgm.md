@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Roleplaying a Yuan-ti; Yuan-ti Flaws
+created: 2026-03-09T12:15:34.401-04:00
+modified: 2026-03-09T12:15:34.401-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/vgm
-aliases:
-- "Roleplaying a Yuan-ti; Yuan-ti Flaws"
+  - ttrpg-cli/compendium/src/5e/vgm
+cssclasses: json5e-note
 ---
+
 # Roleplaying a Yuan-ti; Yuan-ti Flaws
 *Source: Volo's Guide to Monsters p. 98* 
 

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Holy Symbol (Varies); Holy Symbols
+created: 2026-03-09T12:15:34.403-04:00
+modified: 2026-03-09T12:15:34.403-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Holy Symbol (Varies); Holy Symbols"
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-note
 ---
+
 # Holy Symbol (Varies); Holy Symbols
 *Source: Player's Handbook (2024) p. 226. Available in the <span title='Systems Reference Document (5.2)'>SRD</span> and the Free Rules (2024)* 
 

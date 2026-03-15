@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spells
+created: 2026-03-09T12:15:34.375-04:00
+modified: 2026-03-09T12:15:34.375-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-aliases:
-- "Spells"
+  - ttrpg-cli/compendium/src/5e/tce
+cssclasses: json5e-note
 ---
+
 # Spells
 *Source: Tasha's Cauldron of Everything p. 105* 
 

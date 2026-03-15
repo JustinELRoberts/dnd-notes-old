@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Feywild Time Warp
+created: 2026-03-09T12:15:34.380-04:00
+modified: 2026-03-09T12:15:34.380-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Feywild Time Warp"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Feywild Time Warp
 *Source: Dungeon Master's Guide p. 50* 
 

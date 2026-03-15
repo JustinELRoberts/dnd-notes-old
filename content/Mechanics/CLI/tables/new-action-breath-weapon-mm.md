@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: "New Action: Breath Weapon"
+created: 2026-03-09T12:15:34.413-04:00
+modified: 2026-03-09T12:15:34.413-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-aliases:
-- "New Action: Breath Weapon"
+  - ttrpg-cli/compendium/src/5e/mm
+cssclasses: json5e-note
 ---
+
 # New Action: Breath Weapon
 *Source: Monster Manual p. 180* 
 

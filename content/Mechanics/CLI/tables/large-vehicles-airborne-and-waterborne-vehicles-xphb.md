@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Large Vehicles; Airborne and Waterborne Vehicles
+created: 2026-03-09T12:15:34.388-04:00
+modified: 2026-03-09T12:15:34.388-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Large Vehicles; Airborne and Waterborne Vehicles"
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-note
 ---
+
 # Large Vehicles; Airborne and Waterborne Vehicles
 *Source: Player's Handbook (2024) p. 230. Available in the <span title='Systems Reference Document (5.2)'>SRD</span> and the Free Rules (2024)* 
 

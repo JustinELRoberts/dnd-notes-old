@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Experience Points by Challenge Rating
+created: 2026-03-09T12:15:34.382-04:00
+modified: 2026-03-09T12:15:34.382-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-aliases:
-- "Experience Points by Challenge Rating"
+  - ttrpg-cli/compendium/src/5e/mm
+cssclasses: json5e-note
 ---
+
 # Experience Points by Challenge Rating
 *Source: Monster Manual p. 9* 
 

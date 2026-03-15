@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Creating a Rival; Rival
+created: 2026-03-09T12:15:34.413-04:00
+modified: 2026-03-09T12:15:34.413-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Creating a Rival; Rival"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Creating a Rival; Rival
 *Source: Xanathar's Guide to Everything p. 124* 
 

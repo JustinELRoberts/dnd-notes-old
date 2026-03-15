@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: NPC Mannerisms
+created: 2026-03-09T12:15:34.389-04:00
+modified: 2026-03-09T12:15:34.389-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "NPC Mannerisms"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # NPC Mannerisms
 *Source: Dungeon Master's Guide p. 90* 
 

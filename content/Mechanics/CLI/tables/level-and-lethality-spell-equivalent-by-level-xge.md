@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Level and Lethality; Spell Equivalent by Level
+created: 2026-03-09T12:15:34.390-04:00
+modified: 2026-03-09T12:15:34.390-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Level and Lethality; Spell Equivalent by Level"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Level and Lethality; Spell Equivalent by Level
 *Source: Xanathar's Guide to Everything p. 116* 
 

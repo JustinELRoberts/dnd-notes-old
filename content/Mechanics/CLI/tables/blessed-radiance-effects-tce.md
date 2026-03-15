@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Blessed Radiance Effects
+created: 2026-03-09T12:15:34.367-04:00
+modified: 2026-03-09T12:15:34.367-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-aliases:
-- "Blessed Radiance Effects"
+  - ttrpg-cli/compendium/src/5e/tce
+cssclasses: json5e-note
 ---
+
 # Blessed Radiance Effects
 *Source: Tasha's Cauldron of Everything p. 150* 
 

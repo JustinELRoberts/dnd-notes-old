@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Monsters' Desires; Fiends
+created: 2026-03-09T12:15:34.396-04:00
+modified: 2026-03-09T12:15:34.396-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-aliases:
-- "Monsters' Desires; Fiends"
+  - ttrpg-cli/compendium/src/5e/tce
+cssclasses: json5e-note
 ---
+
 # Monsters' Desires; Fiends
 *Source: Tasha's Cauldron of Everything p. 148* 
 

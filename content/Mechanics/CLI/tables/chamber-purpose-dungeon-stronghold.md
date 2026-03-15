@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: "Chamber Purpose; Dungeon: Stronghold"
+created: 2026-03-09T12:15:34.411-04:00
+modified: 2026-03-09T12:15:34.411-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Chamber Purpose; Dungeon: Stronghold"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Chamber Purpose; Dungeon: Stronghold
 *Source: Dungeon Master's Guide p. 292* 
 

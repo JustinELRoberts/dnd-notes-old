@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Monster Relationships
+created: 2026-03-09T12:15:34.376-04:00
+modified: 2026-03-09T12:15:34.376-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Monster Relationships"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Monster Relationships
 *Source: Xanathar's Guide to Everything p. 91* 
 

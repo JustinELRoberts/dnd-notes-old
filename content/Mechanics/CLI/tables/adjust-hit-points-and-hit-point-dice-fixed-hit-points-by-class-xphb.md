@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Adjust Hit Points and Hit Point Dice; Fixed Hit Points by Class
+created: 2026-03-09T12:15:34.370-04:00
+modified: 2026-03-09T12:15:34.370-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Adjust Hit Points and Hit Point Dice; Fixed Hit Points by Class"
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-note
 ---
+
 # Adjust Hit Points and Hit Point Dice; Fixed Hit Points by Class
 *Source: Player's Handbook (2024) p. 42. Available in the <span title='Systems Reference Document (5.2)'>SRD</span> and the Free Rules (2024)* 
 

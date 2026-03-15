@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Crafting Magic Items; Magic Item Crafting Time and Cost
+created: 2026-03-09T12:15:34.384-04:00
+modified: 2026-03-09T12:15:34.384-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Crafting Magic Items; Magic Item Crafting Time and Cost"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Crafting Magic Items; Magic Item Crafting Time and Cost
 *Source: Xanathar's Guide to Everything p. 128* 
 

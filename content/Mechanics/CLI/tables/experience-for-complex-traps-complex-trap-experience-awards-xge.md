@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Experience for Complex Traps; Complex Trap Experience Awards
+created: 2026-03-09T12:15:34.397-04:00
+modified: 2026-03-09T12:15:34.398-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Experience for Complex Traps; Complex Trap Experience Awards"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Experience for Complex Traps; Complex Trap Experience Awards
 *Source: Xanathar's Guide to Everything p. 118* 
 

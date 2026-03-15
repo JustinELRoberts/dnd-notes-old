@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Sovereign Proxy Roles
+created: 2026-03-09T12:15:34.380-04:00
+modified: 2026-03-09T12:15:34.380-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-aliases:
-- "Sovereign Proxy Roles"
+  - ttrpg-cli/compendium/src/5e/tce
+cssclasses: json5e-note
 ---
+
 # Sovereign Proxy Roles
 *Source: Tasha's Cauldron of Everything p. 102* 
 

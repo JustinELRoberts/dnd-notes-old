@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Government; Sample Hierarchy of Noble Titles
+created: 2026-03-09T12:15:34.389-04:00
+modified: 2026-03-09T12:15:34.389-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Government; Sample Hierarchy of Noble Titles"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Government; Sample Hierarchy of Noble Titles
 *Source: Dungeon Master's Guide p. 17* 
 

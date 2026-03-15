@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Ancient Being
+created: 2026-03-09T12:15:34.382-04:00
+modified: 2026-03-09T12:15:34.382-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-aliases:
-- "Ancient Being"
+  - ttrpg-cli/compendium/src/5e/tce
+cssclasses: json5e-note
 ---
+
 # Ancient Being
 *Source: Tasha's Cauldron of Everything p. 86* 
 

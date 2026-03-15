@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Probabilities; Sylvan Forest Encounters
+created: 2026-03-09T12:15:34.375-04:00
+modified: 2026-03-09T12:15:34.375-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Probabilities; Sylvan Forest Encounters"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Probabilities; Sylvan Forest Encounters
 *Source: Dungeon Master's Guide p. 86* 
 

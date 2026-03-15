@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Sentient Magic Item Alignment
+created: 2026-03-09T12:15:34.385-04:00
+modified: 2026-03-09T12:15:34.385-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Sentient Magic Item Alignment"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Sentient Magic Item Alignment
 *Source: Dungeon Master's Guide p. 216. Available in the <span title='Systems Reference Document (5.1)'>SRD</span>* 
 

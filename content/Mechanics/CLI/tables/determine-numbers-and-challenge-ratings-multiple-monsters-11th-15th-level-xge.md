@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: "Determine Numbers and Challenge Ratings; Multiple Monsters: 11th-15th Level"
+created: 2026-03-09T12:15:34.408-04:00
+modified: 2026-03-09T12:15:34.408-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Determine Numbers and Challenge Ratings; Multiple Monsters: 11th-15th Level"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Determine Numbers and Challenge Ratings; Multiple Monsters: 11th-15th Level
 *Source: Xanathar's Guide to Everything p. 88* 
 

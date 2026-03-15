@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Chambers; Chamber Exits
+created: 2026-03-09T12:15:34.402-04:00
+modified: 2026-03-09T12:15:34.402-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Chambers; Chamber Exits"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Chambers; Chamber Exits
 *Source: Dungeon Master's Guide p. 291* 
 

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Random Settlements; Known For Its...
+created: 2026-03-09T12:15:34.387-04:00
+modified: 2026-03-09T12:15:34.387-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Random Settlements; Known For Its..."
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Random Settlements; Known For Its...
 *Source: Dungeon Master's Guide p. 112* 
 

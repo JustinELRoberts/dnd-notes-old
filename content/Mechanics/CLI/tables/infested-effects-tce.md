@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Infested Effects
+created: 2026-03-09T12:15:34.380-04:00
+modified: 2026-03-09T12:15:34.380-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-aliases:
-- "Infested Effects"
+  - ttrpg-cli/compendium/src/5e/tce
+cssclasses: json5e-note
 ---
+
 # Infested Effects
 *Source: Tasha's Cauldron of Everything p. 156* 
 

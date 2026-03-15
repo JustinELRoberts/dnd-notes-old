@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Pit Fighting Results
+created: 2026-03-09T12:15:34.378-04:00
+modified: 2026-03-09T12:15:34.378-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Pit Fighting Results"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Pit Fighting Results
 *Source: Xanathar's Guide to Everything p. 131* 
 

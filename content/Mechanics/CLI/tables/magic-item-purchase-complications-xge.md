@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Magic Item Purchase Complications
+created: 2026-03-09T12:15:34.371-04:00
+modified: 2026-03-09T12:15:34.371-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Magic Item Purchase Complications"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Magic Item Purchase Complications
 *Source: Xanathar's Guide to Everything p. 126* 
 

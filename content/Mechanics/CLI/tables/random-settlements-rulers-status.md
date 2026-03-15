@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Random Settlements; Ruler's Status
+created: 2026-03-09T12:15:34.381-04:00
+modified: 2026-03-09T12:15:34.382-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Random Settlements; Ruler's Status"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Random Settlements; Ruler's Status
 *Source: Dungeon Master's Guide p. 112* 
 

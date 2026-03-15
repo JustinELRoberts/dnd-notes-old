@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Psychic Wind
+created: 2026-03-09T12:15:34.390-04:00
+modified: 2026-03-09T12:15:34.390-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Psychic Wind"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Psychic Wind
 *Source: Dungeon Master's Guide p. 47* 
 

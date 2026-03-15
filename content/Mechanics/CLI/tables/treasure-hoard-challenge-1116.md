@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: "Treasure Hoard: Challenge 11—16"
+created: 2026-03-09T12:15:34.397-04:00
+modified: 2026-03-09T12:15:34.397-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Treasure Hoard: Challenge 11—16"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Treasure Hoard: Challenge 11—16
 *Source: Dungeon Master's Guide p. 133* 
 

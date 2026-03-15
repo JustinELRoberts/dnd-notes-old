@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Dungeon Creator; Cults and Religions
+created: 2026-03-09T12:15:34.386-04:00
+modified: 2026-03-09T12:15:34.386-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Dungeon Creator; Cults and Religions"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Dungeon Creator; Cults and Religions
 *Source: Dungeon Master's Guide p. 99* 
 

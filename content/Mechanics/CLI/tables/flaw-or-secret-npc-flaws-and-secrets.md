@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Flaw or Secret; NPC Flaws and Secrets
+created: 2026-03-09T12:15:34.381-04:00
+modified: 2026-03-09T12:15:34.381-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Flaw or Secret; NPC Flaws and Secrets"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Flaw or Secret; NPC Flaws and Secrets
 *Source: Dungeon Master's Guide p. 91* 
 

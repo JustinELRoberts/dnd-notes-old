@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Discovery, Expansion, Invention; Discoveries
+created: 2026-03-09T12:15:34.413-04:00
+modified: 2026-03-09T12:15:34.413-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Discovery, Expansion, Invention; Discoveries"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Discovery, Expansion, Invention; Discoveries
 *Source: Dungeon Master's Guide p. 31* 
 

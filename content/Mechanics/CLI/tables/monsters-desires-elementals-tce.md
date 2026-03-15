@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Monsters' Desires; Elementals
+created: 2026-03-09T12:15:34.383-04:00
+modified: 2026-03-09T12:15:34.383-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-aliases:
-- "Monsters' Desires; Elementals"
+  - ttrpg-cli/compendium/src/5e/tce
+cssclasses: json5e-note
 ---
+
 # Monsters' Desires; Elementals
 *Source: Tasha's Cauldron of Everything p. 148* 
 

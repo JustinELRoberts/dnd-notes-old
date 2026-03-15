@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Lower-Class Carousing Complications
+created: 2026-03-09T12:15:34.390-04:00
+modified: 2026-03-09T12:15:34.390-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Lower-Class Carousing Complications"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Lower-Class Carousing Complications
 *Source: Xanathar's Guide to Everything p. 128* 
 

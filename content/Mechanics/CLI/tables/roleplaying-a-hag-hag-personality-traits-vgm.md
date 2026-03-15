@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Roleplaying a Hag; Hag Personality Traits
+created: 2026-03-09T12:15:34.385-04:00
+modified: 2026-03-09T12:15:34.385-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/vgm
-aliases:
-- "Roleplaying a Hag; Hag Personality Traits"
+  - ttrpg-cli/compendium/src/5e/vgm
+cssclasses: json5e-note
 ---
+
 # Roleplaying a Hag; Hag Personality Traits
 *Source: Volo's Guide to Monsters p. 54* 
 

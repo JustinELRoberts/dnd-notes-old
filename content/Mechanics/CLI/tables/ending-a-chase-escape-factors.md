@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Ending a Chase; Escape Factors
+created: 2026-03-09T12:15:34.370-04:00
+modified: 2026-03-09T12:15:34.370-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Ending a Chase; Escape Factors"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Ending a Chase; Escape Factors
 *Source: Dungeon Master's Guide p. 253* 
 

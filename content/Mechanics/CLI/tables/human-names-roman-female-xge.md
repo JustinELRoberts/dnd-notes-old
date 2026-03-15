@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Human Names – Roman, Female
+created: 2026-03-09T12:15:34.368-04:00
+modified: 2026-03-09T12:15:34.368-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Human Names – Roman, Female"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Human Names – Roman, Female
 *Source: Xanathar's Guide to Everything p. 181* 
 

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: "Variant: Mixing Potions; Potion Miscibility"
+created: 2026-03-09T12:15:34.391-04:00
+modified: 2026-03-09T12:15:34.391-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Variant: Mixing Potions; Potion Miscibility"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Variant: Mixing Potions; Potion Miscibility
 *Source: Dungeon Master's Guide p. 140* 
 

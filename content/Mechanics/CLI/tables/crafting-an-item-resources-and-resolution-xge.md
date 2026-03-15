@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Crafting an Item; Resources and Resolution
+created: 2026-03-09T12:15:34.409-04:00
+modified: 2026-03-09T12:15:34.409-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Crafting an Item; Resources and Resolution"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Crafting an Item; Resources and Resolution
 *Source: Xanathar's Guide to Everything p. 128* 
 

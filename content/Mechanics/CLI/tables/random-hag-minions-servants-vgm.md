@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Random Hag Minions; Servants
+created: 2026-03-09T12:15:34.407-04:00
+modified: 2026-03-09T12:15:34.407-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/vgm
-aliases:
-- "Random Hag Minions; Servants"
+  - ttrpg-cli/compendium/src/5e/vgm
+cssclasses: json5e-note
 ---
+
 # Random Hag Minions; Servants
 *Source: Volo's Guide to Monsters p. 61* 
 

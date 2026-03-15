@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Academy Contact
+created: 2026-03-09T12:15:34.389-04:00
+modified: 2026-03-09T12:15:34.389-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-aliases:
-- "Academy Contact"
+  - ttrpg-cli/compendium/src/5e/tce
+cssclasses: json5e-note
 ---
+
 # Academy Contact
 *Source: Tasha's Cauldron of Everything p. 85* 
 

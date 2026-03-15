@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: "Individual Treasure: Challenge 11—16"
+created: 2026-03-09T12:15:34.380-04:00
+modified: 2026-03-09T12:15:34.380-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Individual Treasure: Challenge 11—16"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Individual Treasure: Challenge 11—16
 *Source: Dungeon Master's Guide p. 133* 
 

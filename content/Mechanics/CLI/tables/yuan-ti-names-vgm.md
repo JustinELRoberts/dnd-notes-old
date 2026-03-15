@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Yuan-ti Names
+created: 2026-03-09T12:15:34.377-04:00
+modified: 2026-03-09T12:15:34.377-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/vgm
-aliases:
-- "Yuan-ti Names"
+  - ttrpg-cli/compendium/src/5e/vgm
+cssclasses: json5e-note
 ---
+
 # Yuan-ti Names
 *Source: Volo's Guide to Monsters p. 99* 
 

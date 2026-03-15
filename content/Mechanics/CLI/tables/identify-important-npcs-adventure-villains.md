@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Identify Important NPCs; Adventure Villains
+created: 2026-03-09T12:15:34.388-04:00
+modified: 2026-03-09T12:15:34.388-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Identify Important NPCs; Adventure Villains"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Identify Important NPCs; Adventure Villains
 *Source: Dungeon Master's Guide p. 74* 
 

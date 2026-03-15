@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Party Formation; Party Origin
+created: 2026-03-09T12:15:34.417-04:00
+modified: 2026-03-09T12:15:34.417-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-aliases:
-- "Party Formation; Party Origin"
+  - ttrpg-cli/compendium/src/5e/tce
+cssclasses: json5e-note
 ---
+
 # Party Formation; Party Origin
 *Source: Tasha's Cauldron of Everything p. 139* 
 

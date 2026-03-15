@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Size Categories
+created: 2026-03-09T12:15:34.414-04:00
+modified: 2026-03-09T12:15:34.414-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-aliases:
-- "Size Categories"
+  - ttrpg-cli/compendium/src/5e/mm
+cssclasses: json5e-note
 ---
+
 # Size Categories
 *Source: Monster Manual p. 6* 
 

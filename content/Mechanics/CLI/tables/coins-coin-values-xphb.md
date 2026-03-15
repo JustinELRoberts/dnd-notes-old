@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Coins; Coin Values
+created: 2026-03-09T12:15:34.374-04:00
+modified: 2026-03-09T12:15:34.374-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Coins; Coin Values"
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-note
 ---
+
 # Coins; Coin Values
 *Source: Player's Handbook (2024) p. 213. Available in the <span title='Systems Reference Document (5.2)'>SRD</span> and the Free Rules (2024)* 
 

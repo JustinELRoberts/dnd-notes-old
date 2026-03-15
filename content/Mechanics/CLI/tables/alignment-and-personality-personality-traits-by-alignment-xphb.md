@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Alignment and Personality; Personality Traits by Alignment
+created: 2026-03-09T12:15:34.381-04:00
+modified: 2026-03-09T12:15:34.381-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Alignment and Personality; Personality Traits by Alignment"
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-note
 ---
+
 # Alignment and Personality; Personality Traits by Alignment
 *Source: Player's Handbook (2024) p. 40* 
 

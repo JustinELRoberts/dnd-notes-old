@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Proficiency Dice
+created: 2026-03-09T12:15:34.386-04:00
+modified: 2026-03-09T12:15:34.386-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Proficiency Dice"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Proficiency Dice
 *Source: Dungeon Master's Guide p. 263* 
 

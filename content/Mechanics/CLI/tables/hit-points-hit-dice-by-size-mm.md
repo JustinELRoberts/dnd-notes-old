@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Hit Points; Hit Dice by Size
+created: 2026-03-09T12:15:34.383-04:00
+modified: 2026-03-09T12:15:34.383-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-aliases:
-- "Hit Points; Hit Dice by Size"
+  - ttrpg-cli/compendium/src/5e/mm
+cssclasses: json5e-note
 ---
+
 # Hit Points; Hit Dice by Size
 *Source: Monster Manual p. 7* 
 

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Random Hag Minions; Brutes
+created: 2026-03-09T12:15:34.417-04:00
+modified: 2026-03-09T12:15:34.417-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/vgm
-aliases:
-- "Random Hag Minions; Brutes"
+  - ttrpg-cli/compendium/src/5e/vgm
+cssclasses: json5e-note
 ---
+
 # Random Hag Minions; Brutes
 *Source: Volo's Guide to Monsters p. 61* 
 

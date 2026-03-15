@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Elf Names – Family
+created: 2026-03-09T12:15:34.390-04:00
+modified: 2026-03-09T12:15:34.390-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Elf Names – Family"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Elf Names – Family
 *Source: Xanathar's Guide to Everything p. 176* 
 

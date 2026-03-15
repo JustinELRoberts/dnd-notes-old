@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Kobold Names
+created: 2026-03-09T12:15:34.404-04:00
+modified: 2026-03-09T12:15:34.404-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/vgm
-aliases:
-- "Kobold Names"
+  - ttrpg-cli/compendium/src/5e/vgm
+cssclasses: json5e-note
 ---
+
 # Kobold Names
 *Source: Volo's Guide to Monsters p. 66* 
 

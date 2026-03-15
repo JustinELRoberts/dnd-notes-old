@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Random Tricks; Trick Objects
+created: 2026-03-09T12:15:34.404-04:00
+modified: 2026-03-09T12:15:34.404-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Random Tricks; Trick Objects"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Random Tricks; Trick Objects
 *Source: Dungeon Master's Guide p. 297* 
 

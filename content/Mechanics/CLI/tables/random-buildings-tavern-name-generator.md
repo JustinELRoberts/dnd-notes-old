@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Random Buildings; Tavern Name Generator
+created: 2026-03-09T12:15:34.410-04:00
+modified: 2026-03-09T12:15:34.410-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Random Buildings; Tavern Name Generator"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Random Buildings; Tavern Name Generator
 *Source: Dungeon Master's Guide p. 113* 
 

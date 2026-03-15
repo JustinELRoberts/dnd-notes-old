@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Magic Items
+created: 2026-03-09T12:15:34.377-04:00
+modified: 2026-03-09T12:15:34.377-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-aliases:
-- "Magic Items"
+  - ttrpg-cli/compendium/src/5e/tce
+cssclasses: json5e-note
 ---
+
 # Magic Items
 *Source: Tasha's Cauldron of Everything p. 117* 
 

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: "Variant: Spell Points; Spell Point Cost"
+created: 2026-03-09T12:15:34.411-04:00
+modified: 2026-03-09T12:15:34.411-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Variant: Spell Points; Spell Point Cost"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Variant: Spell Points; Spell Point Cost
 *Source: Dungeon Master's Guide p. 288* 
 

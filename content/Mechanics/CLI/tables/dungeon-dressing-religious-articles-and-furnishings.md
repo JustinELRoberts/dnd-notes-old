@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Dungeon Dressing; Religious Articles and Furnishings
+created: 2026-03-09T12:15:34.395-04:00
+modified: 2026-03-09T12:15:34.395-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Dungeon Dressing; Religious Articles and Furnishings"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Dungeon Dressing; Religious Articles and Furnishings
 *Source: Dungeon Master's Guide p. 298* 
 

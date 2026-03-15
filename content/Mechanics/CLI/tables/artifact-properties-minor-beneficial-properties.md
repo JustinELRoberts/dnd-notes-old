@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Artifact Properties; Minor Beneficial Properties
+created: 2026-03-09T12:15:34.408-04:00
+modified: 2026-03-09T12:15:34.408-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Artifact Properties; Minor Beneficial Properties"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Artifact Properties; Minor Beneficial Properties
 *Source: Dungeon Master's Guide p. 219* 
 

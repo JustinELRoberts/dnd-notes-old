@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Physical Characteristics; Beholder Body Diameter
+created: 2026-03-09T12:15:34.375-04:00
+modified: 2026-03-09T12:15:34.375-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/vgm
-aliases:
-- "Physical Characteristics; Beholder Body Diameter"
+  - ttrpg-cli/compendium/src/5e/vgm
+cssclasses: json5e-note
 ---
+
 # Physical Characteristics; Beholder Body Diameter
 *Source: Volo's Guide to Monsters p. 8* 
 

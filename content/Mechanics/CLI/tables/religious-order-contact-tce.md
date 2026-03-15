@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Religious Order Contact
+created: 2026-03-09T12:15:34.409-04:00
+modified: 2026-03-09T12:15:34.409-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-aliases:
-- "Religious Order Contact"
+  - ttrpg-cli/compendium/src/5e/tce
+cssclasses: json5e-note
 ---
+
 # Religious Order Contact
 *Source: Tasha's Cauldron of Everything p. 99* 
 

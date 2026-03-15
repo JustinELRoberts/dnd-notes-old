@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Building a Party; Party Makeup
+created: 2026-03-09T12:15:34.401-04:00
+modified: 2026-03-09T12:15:34.401-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-aliases:
-- "Building a Party; Party Makeup"
+  - ttrpg-cli/compendium/src/5e/efa
+cssclasses: json5e-note
 ---
+
 # Building a Party; Party Makeup
 *Source: Eberron: Forge of the Artificer p. 68* 
 

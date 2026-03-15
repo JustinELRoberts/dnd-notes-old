@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Roleplaying an Orc; Orc Bonds
+created: 2026-03-09T12:15:34.373-04:00
+modified: 2026-03-09T12:15:34.374-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/vgm
-aliases:
-- "Roleplaying an Orc; Orc Bonds"
+  - ttrpg-cli/compendium/src/5e/vgm
+cssclasses: json5e-note
 ---
+
 # Roleplaying an Orc; Orc Bonds
 *Source: Volo's Guide to Monsters p. 87* 
 

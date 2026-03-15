@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Dragonmarked Intrigue Adventures; House Intrigue
+created: 2026-03-09T12:15:34.414-04:00
+modified: 2026-03-09T12:15:34.414-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-aliases:
-- "Dragonmarked Intrigue Adventures; House Intrigue"
+  - ttrpg-cli/compendium/src/5e/efa
+cssclasses: json5e-note
 ---
+
 # Dragonmarked Intrigue Adventures; House Intrigue
 *Source: Eberron: Forge of the Artificer p. 80* 
 

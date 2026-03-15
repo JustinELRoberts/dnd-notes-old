@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Criminal Syndicate Member Roles
+created: 2026-03-09T12:15:34.385-04:00
+modified: 2026-03-09T12:15:34.385-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-aliases:
-- "Criminal Syndicate Member Roles"
+  - ttrpg-cli/compendium/src/5e/tce
+cssclasses: json5e-note
 ---
+
 # Criminal Syndicate Member Roles
 *Source: Tasha's Cauldron of Everything p. 92* 
 

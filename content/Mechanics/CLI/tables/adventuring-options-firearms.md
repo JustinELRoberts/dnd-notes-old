@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Adventuring Options; Firearms
+created: 2026-03-09T12:15:34.379-04:00
+modified: 2026-03-09T12:15:34.379-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Adventuring Options; Firearms"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Adventuring Options; Firearms
 *Source: Dungeon Master's Guide p. 266* 
 

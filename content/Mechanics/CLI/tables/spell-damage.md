@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spell Damage
+created: 2026-03-09T12:15:34.398-04:00
+modified: 2026-03-09T12:15:34.398-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Spell Damage"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Spell Damage
 *Source: Dungeon Master's Guide p. 283* 
 

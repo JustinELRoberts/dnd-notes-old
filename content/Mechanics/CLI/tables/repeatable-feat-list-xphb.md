@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Repeatable; Feat List
+created: 2026-03-09T12:15:34.403-04:00
+modified: 2026-03-09T12:15:34.403-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Repeatable; Feat List"
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-note
 ---
+
 # Repeatable; Feat List
 *Source: Player's Handbook (2024) p. 199* 
 

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Saving Throws; Proficiency Bonus by Challenge Rating
+created: 2026-03-09T12:15:34.397-04:00
+modified: 2026-03-09T12:15:34.397-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-aliases:
-- "Saving Throws; Proficiency Bonus by Challenge Rating"
+  - ttrpg-cli/compendium/src/5e/mm
+cssclasses: json5e-note
 ---
+
 # Saving Throws; Proficiency Bonus by Challenge Rating
 *Source: Monster Manual p. 8* 
 

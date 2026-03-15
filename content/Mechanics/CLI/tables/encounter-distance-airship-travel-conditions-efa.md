@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Encounter Distance; Airship Travel Conditions
+created: 2026-03-09T12:15:34.413-04:00
+modified: 2026-03-09T12:15:34.413-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-aliases:
-- "Encounter Distance; Airship Travel Conditions"
+  - ttrpg-cli/compendium/src/5e/efa
+cssclasses: json5e-note
 ---
+
 # Encounter Distance; Airship Travel Conditions
 *Source: Eberron: Forge of the Artificer p. 110* 
 

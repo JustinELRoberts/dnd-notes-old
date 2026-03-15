@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Level and Lethality; Trap Save DCs and Attack Bonuses
+created: 2026-03-09T12:15:34.417-04:00
+modified: 2026-03-09T12:15:34.417-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Level and Lethality; Trap Save DCs and Attack Bonuses"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Level and Lethality; Trap Save DCs and Attack Bonuses
 *Source: Xanathar's Guide to Everything p. 116* 
 

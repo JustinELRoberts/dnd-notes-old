@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: "Treasure Hoard: Challenge 0—4"
+created: 2026-03-09T12:15:34.406-04:00
+modified: 2026-03-09T12:15:34.406-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Treasure Hoard: Challenge 0—4"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Treasure Hoard: Challenge 0—4
 *Source: Dungeon Master's Guide p. 133* 
 

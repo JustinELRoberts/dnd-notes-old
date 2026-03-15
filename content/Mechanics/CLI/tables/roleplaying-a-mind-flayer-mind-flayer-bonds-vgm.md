@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Roleplaying a Mind Flayer; Mind Flayer Bonds
+created: 2026-03-09T12:15:34.388-04:00
+modified: 2026-03-09T12:15:34.388-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/vgm
-aliases:
-- "Roleplaying a Mind Flayer; Mind Flayer Bonds"
+  - ttrpg-cli/compendium/src/5e/vgm
+cssclasses: json5e-note
 ---
+
 # Roleplaying a Mind Flayer; Mind Flayer Bonds
 *Source: Volo's Guide to Monsters p. 74* 
 
