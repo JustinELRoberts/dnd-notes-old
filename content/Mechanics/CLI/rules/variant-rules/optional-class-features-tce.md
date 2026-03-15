@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Optional Class Features
+created: 2026-03-09T12:15:34.434-04:00
+modified: 2026-03-09T12:15:34.434-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-aliases:
-- "Optional Class Features"
+  - ttrpg-cli/compendium/src/5e/tce
+cssclasses: json5e-note
 ---
+
 # Optional Class Features
 *Source: Tasha's Cauldron of Everything p. 24* 
 

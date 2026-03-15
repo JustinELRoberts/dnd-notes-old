@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: "Downtime Activity: Running a Business"
+created: 2026-03-09T12:15:34.439-04:00
+modified: 2026-03-09T12:15:34.439-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Downtime Activity: Running a Business"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Downtime Activity: Running a Business
 *Source: Dungeon Master's Guide p. 129* 
 

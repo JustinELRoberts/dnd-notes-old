@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-vehicle
+publish: true
+aliases: Apparatus of Kwalish
+created: 2026-03-09T12:15:33.987-04:00
+modified: 2026-03-09T12:15:33.987-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/vehicle/size/large
-- ttrpg-cli/vehicle/terrain/sea
-- ttrpg-cli/vehicle/type/object
-aliases:
-- "Apparatus of Kwalish"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/vehicle/size/large
+  - ttrpg-cli/vehicle/terrain/sea
+  - ttrpg-cli/vehicle/type/object
+cssclasses: json5e-vehicle
 ---
+
 # Apparatus of Kwalish
 *Source: Dungeon Master's Guide p. 151. Available in the <span title='Systems Reference Document (5.1)'>SRD</span> (as "Apparatus of the Crab")*  
 

@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-hazard
+publish: true
+aliases: Strong Wind
+created: 2026-03-09T12:15:34.099-04:00
+modified: 2026-03-09T12:15:34.099-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/hazard/wth
-aliases:
-- "Strong Wind"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/hazard/wth
+cssclasses: json5e-hazard
 ---
+
 # Strong Wind
 *Weather*  
 

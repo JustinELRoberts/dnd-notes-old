@@ -1,10 +1,11 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
-aliases:
-- "Item Properties"
+publish: true
+aliases: Item Properties
+created: 2026-03-09T12:15:34.476-04:00
+modified: 2026-03-09T12:15:34.476-04:00
+cssclasses: json5e-note
 ---
+
 # Item Properties
 
 ## Attunement

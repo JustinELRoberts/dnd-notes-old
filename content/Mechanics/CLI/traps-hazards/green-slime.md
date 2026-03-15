@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-hazard
+publish: true
+aliases: Green Slime
+created: 2026-03-09T12:15:33.874-04:00
+modified: 2026-03-09T12:15:33.874-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Green Slime"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-hazard
 ---
+
 # Green Slime
 *Generic Hazard*  
 

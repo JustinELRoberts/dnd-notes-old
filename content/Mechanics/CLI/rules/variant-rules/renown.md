@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Renown
+created: 2026-03-09T12:15:34.442-04:00
+modified: 2026-03-09T12:15:34.442-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Renown"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Renown
 *Source: Dungeon Master's Guide p. 22* 
 

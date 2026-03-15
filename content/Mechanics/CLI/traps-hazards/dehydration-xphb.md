@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-hazard
+publish: true
+aliases: Dehydration
+created: 2026-03-09T12:15:34.102-04:00
+modified: 2026-03-09T12:15:34.102-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Dehydration"
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-hazard
 ---
+
 # Dehydration
 *Generic Hazard*  
 

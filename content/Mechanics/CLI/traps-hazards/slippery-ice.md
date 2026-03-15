@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-hazard
+publish: true
+aliases: Slippery Ice
+created: 2026-03-09T12:15:33.947-04:00
+modified: 2026-03-09T12:15:33.947-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/hazard/wld
-aliases:
-- "Slippery Ice"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/hazard/wld
+cssclasses: json5e-hazard
 ---
+
 # Slippery Ice
 *Wilderness Hazard*  
 

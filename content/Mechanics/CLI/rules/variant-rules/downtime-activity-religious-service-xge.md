@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: "Downtime Activity: Religious Service"
+created: 2026-03-09T12:15:34.440-04:00
+modified: 2026-03-09T12:15:34.440-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Downtime Activity: Religious Service"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Downtime Activity: Religious Service
 *Source: Xanathar's Guide to Everything p. 131* 
 

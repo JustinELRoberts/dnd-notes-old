@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: "Downtime Activity: Training to Gain Levels"
+created: 2026-03-09T12:15:34.435-04:00
+modified: 2026-03-09T12:15:34.435-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Downtime Activity: Training to Gain Levels"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Downtime Activity: Training to Gain Levels
 *Source: Dungeon Master's Guide p. 131* 
 

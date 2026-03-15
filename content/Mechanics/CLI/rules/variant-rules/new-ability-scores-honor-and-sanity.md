@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: "New Ability Scores: Honor and Sanity"
+created: 2026-03-09T12:15:34.442-04:00
+modified: 2026-03-09T12:15:34.442-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "New Ability Scores: Honor and Sanity"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # New Ability Scores: Honor and Sanity
 *Source: Dungeon Master's Guide p. 264* 
 

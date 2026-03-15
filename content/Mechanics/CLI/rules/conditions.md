@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Conditions
+created: 2026-03-09T12:15:34.477-04:00
+modified: 2026-03-09T12:15:34.477-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Conditions"
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-note
 ---
+
 # Conditions
 
 ## Blinded

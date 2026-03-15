@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Player Character
+created: 2026-03-09T12:15:34.475-04:00
+modified: 2026-03-09T12:15:34.475-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Player Character"
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-note
 ---
+
 # Player Character
 *Source: Player's Handbook (2024) p. 372. Available in the <span title='Systems Reference Document (5.2)'>SRD</span> and the Free Rules (2024)* 
 

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Planar Effects
+created: 2026-03-09T12:15:34.476-04:00
+modified: 2026-03-09T12:15:34.476-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Planar Effects"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Planar Effects
 *Source: Dungeon Master's Guide p. 50* 
 

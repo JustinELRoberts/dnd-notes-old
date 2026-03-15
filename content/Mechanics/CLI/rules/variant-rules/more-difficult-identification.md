@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: More Difficult Identification
+created: 2026-03-09T12:15:34.444-04:00
+modified: 2026-03-09T12:15:34.444-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "More Difficult Identification"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # More Difficult Identification
 *Source: Dungeon Master's Guide p. 136* 
 

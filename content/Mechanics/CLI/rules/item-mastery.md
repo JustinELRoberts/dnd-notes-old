@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Item Mastery
+created: 2026-03-09T12:15:34.477-04:00
+modified: 2026-03-09T12:15:34.477-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/compendium/src/5e/valdaspire24extras
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Item Mastery"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/compendium/src/5e/valdaspire24extras
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-note
 ---
+
 # Item Mastery
 
 ## Bludgeon

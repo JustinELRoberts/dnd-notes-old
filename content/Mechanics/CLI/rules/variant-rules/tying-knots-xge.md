@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Tying Knots
+created: 2026-03-09T12:15:34.440-04:00
+modified: 2026-03-09T12:15:34.440-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-aliases:
-- "Tying Knots"
+  - ttrpg-cli/compendium/src/5e/xge
+cssclasses: json5e-note
 ---
+
 # Tying Knots
 *Source: Xanathar's Guide to Everything p. 78* 
 

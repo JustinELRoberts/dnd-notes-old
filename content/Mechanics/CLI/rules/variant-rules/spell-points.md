@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Spell Points
+created: 2026-03-09T12:15:34.439-04:00
+modified: 2026-03-09T12:15:34.439-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Spell Points"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Spell Points
 *Source: Dungeon Master's Guide p. 288* 
 

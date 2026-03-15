@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Short Rest
+created: 2026-03-09T12:15:34.443-04:00
+modified: 2026-03-09T12:15:34.443-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Short Rest"
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-note
 ---
+
 # Short Rest
 *Source: Player's Handbook (2024) p. 373. Available in the <span title='Systems Reference Document (5.2)'>SRD</span> and the Free Rules (2024)* 
 

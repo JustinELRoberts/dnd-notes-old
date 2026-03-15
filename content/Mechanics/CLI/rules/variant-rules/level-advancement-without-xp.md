@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Level Advancement without XP
+created: 2026-03-09T12:15:34.436-04:00
+modified: 2026-03-09T12:15:34.436-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Level Advancement without XP"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Level Advancement without XP
 *Source: Dungeon Master's Guide p. 261* 
 

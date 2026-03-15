@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-hazard
+publish: true
+aliases: Rolling Sphere
+created: 2026-03-09T12:15:33.995-04:00
+modified: 2026-03-09T12:15:33.995-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/hazard/mech
-aliases:
-- "Rolling Sphere"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/hazard/mech
+cssclasses: json5e-hazard
 ---
+
 # Rolling Sphere
 *Mechanical Trap*  
 

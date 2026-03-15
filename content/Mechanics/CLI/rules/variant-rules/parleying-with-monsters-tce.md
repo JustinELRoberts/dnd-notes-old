@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Parleying with Monsters
+created: 2026-03-09T12:15:34.475-04:00
+modified: 2026-03-09T12:15:34.475-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-aliases:
-- "Parleying with Monsters"
+  - ttrpg-cli/compendium/src/5e/tce
+cssclasses: json5e-note
 ---
+
 # Parleying with Monsters
 *Source: Tasha's Cauldron of Everything p. 148* 
 

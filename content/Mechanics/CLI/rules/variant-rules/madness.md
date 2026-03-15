@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Madness
+created: 2026-03-09T12:15:34.440-04:00
+modified: 2026-03-09T12:15:34.440-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Madness"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Madness
 *Source: Dungeon Master's Guide p. 258. Available in the <span title='Systems Reference Document (5.1)'>SRD</span>* 
 

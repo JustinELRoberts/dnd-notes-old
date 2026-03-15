@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-hazard
+publish: true
+aliases: Scything Blade Trap
+created: 2026-03-09T12:15:34.058-04:00
+modified: 2026-03-09T12:15:34.058-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/hazard/smpl
-aliases:
-- "Scything Blade Trap"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/hazard/smpl
+cssclasses: json5e-hazard
 ---
+
 # Scything Blade Trap
 *Generic Hazard*  
 

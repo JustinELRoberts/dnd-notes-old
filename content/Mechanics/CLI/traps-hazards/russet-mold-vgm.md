@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-hazard
+publish: true
+aliases: Russet Mold
+created: 2026-03-09T12:15:33.926-04:00
+modified: 2026-03-09T12:15:33.926-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/vgm
-aliases:
-- "Russet Mold"
+  - ttrpg-cli/compendium/src/5e/vgm
+cssclasses: json5e-hazard
 ---
+
 # Russet Mold
 *Generic Hazard*  
 

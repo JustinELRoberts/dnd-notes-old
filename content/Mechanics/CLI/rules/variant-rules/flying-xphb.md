@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Flying
+created: 2026-03-09T12:15:34.443-04:00
+modified: 2026-03-09T12:15:34.443-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Flying"
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-note
 ---
+
 # Flying
 *Source: Player's Handbook (2024) p. 367. Available in the <span title='Systems Reference Document (5.2)'>SRD</span> and the Free Rules (2024)* 
 

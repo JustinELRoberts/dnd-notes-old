@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-hazard
+publish: true
+aliases: Falling Portcullis
+created: 2026-03-09T12:15:33.827-04:00
+modified: 2026-03-09T12:15:33.827-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/hazard/smpl
-aliases:
-- "Falling Portcullis"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/hazard/smpl
+cssclasses: json5e-hazard
 ---
+
 # Falling Portcullis
 *Generic Hazard*  
 

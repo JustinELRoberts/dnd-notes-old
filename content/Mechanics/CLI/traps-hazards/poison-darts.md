@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-hazard
+publish: true
+aliases: Poison Darts
+created: 2026-03-09T12:15:33.891-04:00
+modified: 2026-03-09T12:15:33.891-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/hazard/mech
-aliases:
-- "Poison Darts"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/hazard/mech
+cssclasses: json5e-hazard
 ---
+
 # Poison Darts
 *Mechanical Trap*  
 

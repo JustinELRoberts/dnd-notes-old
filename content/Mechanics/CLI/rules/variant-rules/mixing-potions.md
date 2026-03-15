@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Mixing Potions
+created: 2026-03-09T12:15:34.435-04:00
+modified: 2026-03-09T12:15:34.435-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-aliases:
-- "Mixing Potions"
+  - ttrpg-cli/compendium/src/5e/dmg
+cssclasses: json5e-note
 ---
+
 # Mixing Potions
 *Source: Dungeon Master's Guide p. 140* 
 

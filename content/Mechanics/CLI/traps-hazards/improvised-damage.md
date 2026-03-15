@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-hazard
+publish: true
+aliases: Improvised Damage
+created: 2026-03-09T12:15:34.096-04:00
+modified: 2026-03-09T12:15:34.096-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/hazard/gen
-aliases:
-- "Improvised Damage"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/hazard/gen
+cssclasses: json5e-hazard
 ---
+
 # Improvised Damage
 *Generic Hazard*  
 

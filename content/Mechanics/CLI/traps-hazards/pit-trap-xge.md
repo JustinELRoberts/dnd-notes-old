@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-hazard
+publish: true
+aliases: Pit Trap
+created: 2026-03-09T12:15:34.113-04:00
+modified: 2026-03-09T12:15:34.113-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/hazard/smpl
-aliases:
-- "Pit Trap"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/hazard/smpl
+cssclasses: json5e-hazard
 ---
+
 # Pit Trap
 *Generic Hazard*  
 

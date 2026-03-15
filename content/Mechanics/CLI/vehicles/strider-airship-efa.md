@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-vehicle
+publish: true
+aliases: Strider Airship
+created: 2026-03-09T12:15:33.951-04:00
+modified: 2026-03-09T12:15:33.951-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-- ttrpg-cli/vehicle/terrain/air
-- ttrpg-cli/vehicle/type/elemental-airship
-aliases:
-- "Strider Airship"
+  - ttrpg-cli/compendium/src/5e/efa
+  - ttrpg-cli/vehicle/terrain/air
+  - ttrpg-cli/vehicle/type/elemental-airship
+cssclasses: json5e-vehicle
 ---
+
 # Strider Airship
 *Source: Eberron: Forge of the Artificer p. 109*  
 ![Strider Airship Map](Mechanics/CLI/vehicles/img/strider-airship.webp#right)

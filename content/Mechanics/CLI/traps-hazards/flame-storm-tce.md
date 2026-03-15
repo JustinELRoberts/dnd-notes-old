@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-hazard
+publish: true
+aliases: Flame Storm
+created: 2026-03-09T12:15:33.848-04:00
+modified: 2026-03-09T12:15:33.848-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/hazard/est
-aliases:
-- "Flame Storm"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/hazard/est
+cssclasses: json5e-hazard
 ---
+
 # Flame Storm
 *Eldritch Storm*  
 

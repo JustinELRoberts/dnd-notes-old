@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-hazard
+publish: true
+aliases: Poison Needle
+created: 2026-03-09T12:15:34.029-04:00
+modified: 2026-03-09T12:15:34.029-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/hazard/mech
-aliases:
-- "Poison Needle"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/hazard/mech
+cssclasses: json5e-hazard
 ---
+
 # Poison Needle
 *Mechanical Trap*  
 

@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-hazard
+publish: true
+aliases: Heavy Precipitation
+created: 2026-03-09T12:15:33.817-04:00
+modified: 2026-03-09T12:15:33.817-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/hazard/wth
-aliases:
-- "Heavy Precipitation"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/hazard/wth
+cssclasses: json5e-hazard
 ---
+
 # Heavy Precipitation
 *Weather*  
 

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Sidekicks
+created: 2026-03-09T12:15:34.440-04:00
+modified: 2026-03-09T12:15:34.440-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/esk
-aliases:
-- "Sidekicks"
+  - ttrpg-cli/compendium/src/5e/esk
+cssclasses: json5e-note
 ---
+
 # Sidekicks
 *Source: Essentials Kit p. 63* 
 

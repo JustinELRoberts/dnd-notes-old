@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Alignment
+created: 2026-03-09T12:15:34.442-04:00
+modified: 2026-03-09T12:15:34.442-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Alignment"
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-note
 ---
+
 # Alignment
 *Source: Player's Handbook (2024) p. 360. Available in the <span title='Systems Reference Document (5.2)'>SRD</span> and the Free Rules (2024)* 
 

@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Cone [Area of Effect]
+created: 2026-03-09T12:15:34.444-04:00
+modified: 2026-03-09T12:15:34.444-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Cone [Area of Effect]"
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-note
 ---
+
 # Cone [Area of Effect]
 *Source: Player's Handbook (2024) p. 364. Available in the <span title='Systems Reference Document (5.2)'>SRD</span> and the Free Rules (2024)* 
 

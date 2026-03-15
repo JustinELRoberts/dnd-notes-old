@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Player Characters as Vampires
+created: 2026-03-09T12:15:34.437-04:00
+modified: 2026-03-09T12:15:34.437-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-aliases:
-- "Player Characters as Vampires"
+  - ttrpg-cli/compendium/src/5e/mm
+cssclasses: json5e-note
 ---
+
 # Player Characters as Vampires
 *Source: Monster Manual p. 295, Van Richten's Guide to Ravenloft p. 236* 
 

@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-vehicle
+publish: true
+aliases: Lyrandar Air Cruiser
+created: 2026-03-09T12:15:33.850-04:00
+modified: 2026-03-09T12:15:33.850-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/efa
-- ttrpg-cli/vehicle/terrain/air
-- ttrpg-cli/vehicle/type/elemental-airship
-aliases:
-- "Lyrandar Air Cruiser"
+  - ttrpg-cli/compendium/src/5e/efa
+  - ttrpg-cli/vehicle/terrain/air
+  - ttrpg-cli/vehicle/type/elemental-airship
+cssclasses: json5e-vehicle
 ---
+
 # Lyrandar Air Cruiser
 *Source: Eberron: Forge of the Artificer p. 106*  
 ![](Mechanics/CLI/vehicles/img/lyrandar-air-cruiser.webp#right)

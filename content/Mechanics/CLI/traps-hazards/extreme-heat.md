@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-hazard
+publish: true
+aliases: Extreme Heat
+created: 2026-03-09T12:15:33.985-04:00
+modified: 2026-03-09T12:15:33.985-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/hazard/wth
-aliases:
-- "Extreme Heat"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/hazard/wth
+cssclasses: json5e-hazard
 ---
+
 # Extreme Heat
 *Weather*  
 

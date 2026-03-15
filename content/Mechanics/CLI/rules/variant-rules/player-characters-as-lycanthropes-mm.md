@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Player Characters as Lycanthropes
+created: 2026-03-09T12:15:34.474-04:00
+modified: 2026-03-09T12:15:34.474-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-aliases:
-- "Player Characters as Lycanthropes"
+  - ttrpg-cli/compendium/src/5e/mm
+cssclasses: json5e-note
 ---
+
 # Player Characters as Lycanthropes
 *Source: Monster Manual p. 207, Curse of Strahd p. 242, Waterdeep: Dungeon of the Mad Mage p. 317, Van Richten's Guide to Ravenloft p. 237* 
 

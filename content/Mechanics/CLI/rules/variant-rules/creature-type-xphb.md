@@ -1,12 +1,13 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
+publish: true
+aliases: Creature Type
+created: 2026-03-09T12:15:34.436-04:00
+modified: 2026-03-09T12:15:34.436-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-aliases:
-- "Creature Type"
+  - ttrpg-cli/compendium/src/5e/xphb
+cssclasses: json5e-note
 ---
+
 # Creature Type
 *Source: Player's Handbook (2024) p. 364. Available in the <span title='Systems Reference Document (5.2)'>SRD</span> and the Free Rules (2024)* 
 
