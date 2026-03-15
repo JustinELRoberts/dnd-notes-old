@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Reflection
+created: 2026-03-09T12:15:33.893-04:00
+modified: 2026-03-09T12:15:33.893-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/monster/cr/1-2
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/fey
-aliases:
-- "Reflection"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/monster/cr/1-2
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/fey
+cssclasses: json5e-monster
 ---
+
 # Reflection
 *Source: Tasha's Cauldron of Everything p. 158*  
 ![](Mechanics/CLI/bestiary/fey/img/reflection.webp#center)

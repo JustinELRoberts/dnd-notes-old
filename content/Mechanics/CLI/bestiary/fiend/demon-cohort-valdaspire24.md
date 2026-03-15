@@ -1,17 +1,18 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Demon Cohort
+created: 2026-03-09T12:15:33.892-04:00
+modified: 2026-03-09T12:15:33.892-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/monster/cr/
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/fiend/cohort
-- ttrpg-cli/monster/type/fiend/demon
-- ttrpg-cli/monster/type/fiend/demon-brand-subclass
-aliases:
-- "Demon Cohort"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/monster/cr/
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/fiend/cohort
+  - ttrpg-cli/monster/type/fiend/demon
+  - ttrpg-cli/monster/type/fiend/demon-brand-subclass
+cssclasses: json5e-monster
 ---
+
 # Demon Cohort
 *Source: Valda's Spire of Secrets (2024)*  
 

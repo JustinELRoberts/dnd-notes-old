@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Marilith
+created: 2026-03-09T12:15:34.110-04:00
+modified: 2026-03-09T12:15:34.110-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/16
-- ttrpg-cli/monster/size/large
-- ttrpg-cli/monster/type/fiend/demon
-aliases:
-- "Marilith"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/16
+  - ttrpg-cli/monster/size/large
+  - ttrpg-cli/monster/type/fiend/demon
+cssclasses: json5e-monster
 ---
+
 # Marilith
 *Source: Monster Manual p. 61. Available in the <span title='Systems Reference Document (5.1)'>SRD</span>*  
 ![](Mechanics/CLI/bestiary/fiend/img/marilith.webp#right)

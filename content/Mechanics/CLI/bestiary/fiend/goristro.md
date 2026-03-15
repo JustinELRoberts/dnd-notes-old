@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Goristro
+created: 2026-03-09T12:15:33.909-04:00
+modified: 2026-03-09T12:15:33.909-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/17
-- ttrpg-cli/monster/size/huge
-- ttrpg-cli/monster/type/fiend/demon
-aliases:
-- "Goristro"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/17
+  - ttrpg-cli/monster/size/huge
+  - ttrpg-cli/monster/type/fiend/demon
+cssclasses: json5e-monster
 ---
+
 # Goristro
 *Source: Monster Manual p. 59*  
 ![](Mechanics/CLI/bestiary/fiend/img/goristro.webp#right)

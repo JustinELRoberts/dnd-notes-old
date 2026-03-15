@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Shadow Demon
+created: 2026-03-09T12:15:33.939-04:00
+modified: 2026-03-09T12:15:33.939-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/4
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/fiend/demon
-aliases:
-- "Shadow Demon"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/4
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/fiend/demon
+cssclasses: json5e-monster
 ---
+
 # Shadow Demon
 *Source: Monster Manual p. 64*  
 ![](Mechanics/CLI/bestiary/fiend/img/shadow-demon.webp#right)

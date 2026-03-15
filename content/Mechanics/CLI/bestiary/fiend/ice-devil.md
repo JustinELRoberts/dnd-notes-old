@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Ice Devil
+created: 2026-03-09T12:15:33.954-04:00
+modified: 2026-03-09T12:15:33.954-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/14
-- ttrpg-cli/monster/size/large
-- ttrpg-cli/monster/type/fiend/devil
-aliases:
-- "Ice Devil"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/14
+  - ttrpg-cli/monster/size/large
+  - ttrpg-cli/monster/type/fiend/devil
+cssclasses: json5e-monster
 ---
+
 # Ice Devil
 *Source: Monster Manual p. 75. Available in the <span title='Systems Reference Document (5.1)'>SRD</span>*  
 ![](Mechanics/CLI/bestiary/fiend/img/ice-devil.webp#right)

@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Fey Spirit (Fuming)
+created: 2026-03-09T12:15:33.786-04:00
+modified: 2026-03-09T12:15:33.786-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/monster/cr/
-- ttrpg-cli/monster/size/small
-- ttrpg-cli/monster/type/fey
-aliases:
-- "Fey Spirit (Fuming)"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/monster/cr/
+  - ttrpg-cli/monster/size/small
+  - ttrpg-cli/monster/type/fey
+cssclasses: json5e-monster
 ---
+
 # Fey Spirit (Fuming)
 *Source: Player's Handbook (2024) p. 326*  
 

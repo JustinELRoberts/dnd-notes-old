@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Amnizu
+created: 2026-03-09T12:15:33.911-04:00
+modified: 2026-03-09T12:15:33.911-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/18
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/fiend/devil
-aliases:
-- "Amnizu"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/18
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/fiend/devil
+cssclasses: json5e-monster
 ---
+
 # Amnizu
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 46*  
 ![](Mechanics/CLI/bestiary/fiend/img/amnizu.webp#right)

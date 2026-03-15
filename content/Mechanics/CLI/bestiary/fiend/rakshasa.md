@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Rakshasa
+created: 2026-03-09T12:15:33.793-04:00
+modified: 2026-03-09T12:15:33.793-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/13
-- ttrpg-cli/monster/environment/urban
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/fiend
-aliases:
-- "Rakshasa"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/13
+  - ttrpg-cli/monster/environment/urban
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/fiend
+cssclasses: json5e-monster
 ---
+
 # Rakshasa
 *Source: Monster Manual p. 257. Available in the <span title='Systems Reference Document (5.1)'>SRD</span>*  
 ![](Mechanics/CLI/bestiary/fiend/img/rakshasa.webp#right)

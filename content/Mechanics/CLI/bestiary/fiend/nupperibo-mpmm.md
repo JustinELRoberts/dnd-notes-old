@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Nupperibo
+created: 2026-03-09T12:15:34.053-04:00
+modified: 2026-03-09T12:15:34.053-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/1-2
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/fiend/devil
-aliases:
-- "Nupperibo"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/1-2
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/fiend/devil
+cssclasses: json5e-monster
 ---
+
 # Nupperibo
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 196*  
 ![](Mechanics/CLI/bestiary/fiend/img/nupperibo.webp#right)

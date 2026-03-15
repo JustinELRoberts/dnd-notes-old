@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Merrenoloth
+created: 2026-03-09T12:15:33.785-04:00
+modified: 2026-03-09T12:15:33.785-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/3
-- ttrpg-cli/monster/environment/coastal
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/fiend/yugoloth
-aliases:
-- "Merrenoloth"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/3
+  - ttrpg-cli/monster/environment/coastal
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/fiend/yugoloth
+cssclasses: json5e-monster
 ---
+
 # Merrenoloth
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 180*  
 ![](Mechanics/CLI/bestiary/fiend/img/merrenoloth.webp#right)

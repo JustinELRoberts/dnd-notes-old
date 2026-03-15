@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Night Hag (Coven)
+created: 2026-03-09T12:15:33.915-04:00
+modified: 2026-03-09T12:15:33.915-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/7
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/fiend
-aliases:
-- "Night Hag (Coven)"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/7
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/fiend
+cssclasses: json5e-monster
 ---
+
 # Night Hag (Coven)
 *Source: Monster Manual p. 178. Available in the <span title='Systems Reference Document (5.1)'>SRD</span>*  
 

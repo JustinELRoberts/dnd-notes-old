@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Fomorian
+created: 2026-03-09T12:15:33.993-04:00
+modified: 2026-03-09T12:15:33.993-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/8
-- ttrpg-cli/monster/environment/underdark
-- ttrpg-cli/monster/size/huge
-- ttrpg-cli/monster/type/giant
-aliases:
-- "Fomorian"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/8
+  - ttrpg-cli/monster/environment/underdark
+  - ttrpg-cli/monster/size/huge
+  - ttrpg-cli/monster/type/giant
+cssclasses: json5e-monster
 ---
+
 # Fomorian
 *Source: Monster Manual p. 136*  
 ![](Mechanics/CLI/bestiary/giant/img/fomorian.webp#right)

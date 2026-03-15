@@ -1,9 +1,10 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-note
-- json5e-index
+publish: true
+created: 2026-03-09T12:15:34.141-04:00
+modified: 2026-03-09T12:15:34.141-04:00
+cssclasses: json5e-note json5e-index
 ---
+
 # Index of Giant
 
 - [Cloud Giant Smiling One](./cloud-giant-smiling-one-mpmm.md)

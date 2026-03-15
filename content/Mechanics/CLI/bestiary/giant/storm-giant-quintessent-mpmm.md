@@ -1,19 +1,20 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Storm Giant Quintessent
+created: 2026-03-09T12:15:34.028-04:00
+modified: 2026-03-09T12:15:34.028-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/16
-- ttrpg-cli/monster/environment/coastal
-- ttrpg-cli/monster/environment/desert
-- ttrpg-cli/monster/environment/mountain
-- ttrpg-cli/monster/environment/underwater
-- ttrpg-cli/monster/size/huge
-- ttrpg-cli/monster/type/giant
-aliases:
-- "Storm Giant Quintessent"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/16
+  - ttrpg-cli/monster/environment/coastal
+  - ttrpg-cli/monster/environment/desert
+  - ttrpg-cli/monster/environment/mountain
+  - ttrpg-cli/monster/environment/underwater
+  - ttrpg-cli/monster/size/huge
+  - ttrpg-cli/monster/type/giant
+cssclasses: json5e-monster
 ---
+
 # Storm Giant Quintessent
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 235, Volo's Guide to Monsters p. 151*  
 ![](Mechanics/CLI/bestiary/giant/img/storm-giant-quintessent.webp#right)

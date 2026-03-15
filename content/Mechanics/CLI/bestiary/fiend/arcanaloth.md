@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Arcanaloth
+created: 2026-03-09T12:15:33.798-04:00
+modified: 2026-03-09T12:15:33.798-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/12
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/fiend/yugoloth
-aliases:
-- "Arcanaloth"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/12
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/fiend/yugoloth
+cssclasses: json5e-monster
 ---
+
 # Arcanaloth
 *Source: Monster Manual p. 313*  
 ![](Mechanics/CLI/bestiary/fiend/img/arcanaloth.webp#right)

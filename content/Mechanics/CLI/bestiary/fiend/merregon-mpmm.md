@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Merregon
+created: 2026-03-09T12:15:33.833-04:00
+modified: 2026-03-09T12:15:33.833-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/4
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/fiend/devil
-aliases:
-- "Merregon"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/4
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/fiend/devil
+cssclasses: json5e-monster
 ---
+
 # Merregon
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 179*  
 ![](Mechanics/CLI/bestiary/fiend/img/merregon.webp#right)

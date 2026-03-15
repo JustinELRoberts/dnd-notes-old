@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Larva
+created: 2026-03-09T12:15:34.138-04:00
+modified: 2026-03-09T12:15:34.138-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/monster/cr/0
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/fiend
-aliases:
-- "Larva"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/monster/cr/0
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/fiend
+cssclasses: json5e-monster
 ---
+
 # Larva
 *Source: Dungeon Master's Guide p. 63*  
 

@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Bulezau
+created: 2026-03-09T12:15:34.038-04:00
+modified: 2026-03-09T12:15:34.039-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/3
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/fiend/demon
-aliases:
-- "Bulezau"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/3
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/fiend/demon
+cssclasses: json5e-monster
 ---
+
 # Bulezau
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 67*  
 ![](Mechanics/CLI/bestiary/fiend/img/bulezau.webp#right)

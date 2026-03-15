@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Green Abishai
+created: 2026-03-09T12:15:33.809-04:00
+modified: 2026-03-09T12:15:33.809-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/15
-- ttrpg-cli/monster/environment/urban
-- ttrpg-cli/monster/size/medium
-- ttrpg-cli/monster/type/fiend/devil
-aliases:
-- "Green Abishai"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/15
+  - ttrpg-cli/monster/environment/urban
+  - ttrpg-cli/monster/size/medium
+  - ttrpg-cli/monster/type/fiend/devil
+cssclasses: json5e-monster
 ---
+
 # Green Abishai
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 40*  
 ![](Mechanics/CLI/bestiary/fiend/img/green-abishai.webp#right)

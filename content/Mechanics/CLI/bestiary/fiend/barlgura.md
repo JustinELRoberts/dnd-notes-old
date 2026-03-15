@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Barlgura
+created: 2026-03-09T12:15:34.040-04:00
+modified: 2026-03-09T12:15:34.040-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/5
-- ttrpg-cli/monster/size/large
-- ttrpg-cli/monster/type/fiend/demon
-aliases:
-- "Barlgura"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/5
+  - ttrpg-cli/monster/size/large
+  - ttrpg-cli/monster/type/fiend/demon
+cssclasses: json5e-monster
 ---
+
 # Barlgura
 *Source: Monster Manual p. 56*  
 ![](Mechanics/CLI/bestiary/fiend/img/barlgura.webp#right)

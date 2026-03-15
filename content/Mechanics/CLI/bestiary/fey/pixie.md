@@ -1,16 +1,17 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Pixie
+created: 2026-03-09T12:15:33.865-04:00
+modified: 2026-03-09T12:15:33.865-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mm
-- ttrpg-cli/monster/cr/1-4
-- ttrpg-cli/monster/environment/forest
-- ttrpg-cli/monster/size/tiny
-- ttrpg-cli/monster/type/fey
-aliases:
-- "Pixie"
+  - ttrpg-cli/compendium/src/5e/mm
+  - ttrpg-cli/monster/cr/1-4
+  - ttrpg-cli/monster/environment/forest
+  - ttrpg-cli/monster/size/tiny
+  - ttrpg-cli/monster/type/fey
+cssclasses: json5e-monster
 ---
+
 # Pixie
 *Source: Monster Manual p. 253*  
 ![](Mechanics/CLI/bestiary/fey/img/pixie.webp#right)

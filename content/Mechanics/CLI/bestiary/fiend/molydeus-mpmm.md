@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Molydeus
+created: 2026-03-09T12:15:33.913-04:00
+modified: 2026-03-09T12:15:33.913-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/mpmm
-- ttrpg-cli/monster/cr/21
-- ttrpg-cli/monster/size/huge
-- ttrpg-cli/monster/type/fiend/demon
-aliases:
-- "Molydeus"
+  - ttrpg-cli/compendium/src/5e/mpmm
+  - ttrpg-cli/monster/cr/21
+  - ttrpg-cli/monster/size/huge
+  - ttrpg-cli/monster/type/fiend/demon
+cssclasses: json5e-monster
 ---
+
 # Molydeus
 *Source: Mordenkainen Presents: Monsters of the Multiverse p. 184*  
 ![](Mechanics/CLI/bestiary/fiend/img/molydeus.webp#right)

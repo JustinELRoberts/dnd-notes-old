@@ -1,15 +1,16 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-monster
+publish: true
+aliases: Fey Spirit
+created: 2026-03-09T12:15:33.965-04:00
+modified: 2026-03-09T12:15:33.965-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/monster/cr/
-- ttrpg-cli/monster/size/small
-- ttrpg-cli/monster/type/fey
-aliases:
-- "Fey Spirit"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/monster/cr/
+  - ttrpg-cli/monster/size/small
+  - ttrpg-cli/monster/type/fey
+cssclasses: json5e-monster
 ---
+
 # Fey Spirit
 *Source: Player's Handbook (2024) p. 326*  
 ![](Mechanics/CLI/bestiary/fey/img/fey-spirit.webp#center)
