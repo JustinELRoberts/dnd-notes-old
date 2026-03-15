@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Replicate Magic Item
+created: 2026-03-09T12:15:34.041-04:00
+modified: 2026-03-09T12:15:34.041-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/optional-feature/ai
-aliases:
-- "Replicate Magic Item"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/optional-feature/ai
+cssclasses: json5e-feat
 ---
+
 # Replicate Magic Item 
 
 

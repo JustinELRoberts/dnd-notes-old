@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-object
+publish: true
+aliases: Siege Tower
+created: 2026-03-09T12:15:33.871-04:00
+modified: 2026-03-09T12:15:33.871-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/object/size/gargantuan
-- ttrpg-cli/object/type/siege-weapon
-aliases:
-- "Siege Tower"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/object/size/gargantuan
+  - ttrpg-cli/object/type/siege-weapon
+cssclasses: json5e-object
 ---
+
 # Siege Tower
 *Source: Dungeon Master's Guide p. 256* 
 

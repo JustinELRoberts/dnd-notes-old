@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Eldritch Mind
+created: 2026-03-09T12:15:34.092-04:00
+modified: 2026-03-09T12:15:34.093-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/optional-feature/ei
-aliases:
-- "Eldritch Mind"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/optional-feature/ei
+cssclasses: json5e-feat
 ---
+
 # Eldritch Mind 
 
 

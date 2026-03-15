@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Mage Hand Knack
+created: 2026-03-09T12:15:33.786-04:00
+modified: 2026-03-09T12:15:33.786-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/optional-feature/t
-aliases:
-- "Mage Hand Knack"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/optional-feature/t
+cssclasses: json5e-feat
 ---
+
 # Mage Hand Knack 
 
 

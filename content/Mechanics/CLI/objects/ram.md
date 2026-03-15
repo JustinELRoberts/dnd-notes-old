@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-object
+publish: true
+aliases: Ram
+created: 2026-03-09T12:15:33.939-04:00
+modified: 2026-03-09T12:15:33.939-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/object/size/large
-- ttrpg-cli/object/type/siege-weapon
-aliases:
-- "Ram"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/object/size/large
+  - ttrpg-cli/object/type/siege-weapon
+cssclasses: json5e-object
 ---
+
 # Ram
 *Source: Dungeon Master's Guide p. 255* 
 

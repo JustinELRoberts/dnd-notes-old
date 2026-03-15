@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Grasping Arrow
+created: 2026-03-09T12:15:34.055-04:00
+modified: 2026-03-09T12:15:34.055-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/optional-feature/as
-aliases:
-- "Grasping Arrow"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/optional-feature/as
+cssclasses: json5e-feat
 ---
+
 # Grasping Arrow 
 
 

@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-object
+publish: true
+aliases: Cannon
+created: 2026-03-09T12:15:33.853-04:00
+modified: 2026-03-09T12:15:33.853-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/object/size/large
-- ttrpg-cli/object/type/siege-weapon
-aliases:
-- "Cannon"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/object/size/large
+  - ttrpg-cli/object/type/siege-weapon
+cssclasses: json5e-object
 ---
+
 # Cannon
 *Source: Dungeon Master's Guide p. 255* 
 

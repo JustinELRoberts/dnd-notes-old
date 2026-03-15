@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Visions of Distant Realms
+created: 2026-03-09T12:15:34.041-04:00
+modified: 2026-03-09T12:15:34.041-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/optional-feature/ei
-aliases:
-- "Visions of Distant Realms"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/optional-feature/ei
+cssclasses: json5e-feat
 ---
+
 # Visions of Distant Realms 
 
 

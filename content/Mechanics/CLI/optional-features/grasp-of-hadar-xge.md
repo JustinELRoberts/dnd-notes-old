@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Grasp of Hadar
+created: 2026-03-09T12:15:34.088-04:00
+modified: 2026-03-09T12:15:34.088-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/optional-feature/ei
-aliases:
-- "Grasp of Hadar"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/optional-feature/ei
+cssclasses: json5e-feat
 ---
+
 # Grasp of Hadar 
 
 

@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Improved Pact Weapon
+created: 2026-03-09T12:15:34.125-04:00
+modified: 2026-03-09T12:15:34.125-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/optional-feature/ei
-aliases:
-- "Improved Pact Weapon"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/optional-feature/ei
+cssclasses: json5e-feat
 ---
+
 # Improved Pact Weapon 
 
 

@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Precision Explosives
+created: 2026-03-09T12:15:34.018-04:00
+modified: 2026-03-09T12:15:34.018-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/optional-feature/do
-aliases:
-- "Precision Explosives"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/optional-feature/do
+cssclasses: json5e-feat
 ---
+
 # Precision Explosives 
 
 

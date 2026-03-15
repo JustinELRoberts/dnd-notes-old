@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Paint Bomb
+created: 2026-03-09T12:15:34.109-04:00
+modified: 2026-03-09T12:15:34.109-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/optional-feature/bf
-aliases:
-- "Paint Bomb"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/optional-feature/bf
+cssclasses: json5e-feat
 ---
+
 # Paint Bomb 
 
 

@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Superior Technique
+created: 2026-03-09T12:15:33.965-04:00
+modified: 2026-03-09T12:15:33.965-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/optional-feature/fs-f
-aliases:
-- "Superior Technique"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/optional-feature/fs-f
+cssclasses: json5e-feat
 ---
+
 # Superior Technique 
 
 

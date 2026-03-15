@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Explosive Cantrip
+created: 2026-03-09T12:15:34.131-04:00
+modified: 2026-03-09T12:15:34.131-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/optional-feature/t
-aliases:
-- "Explosive Cantrip"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/optional-feature/t
+cssclasses: json5e-feat
 ---
+
 # Explosive Cantrip 
 
 

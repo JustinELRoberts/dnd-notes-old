@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Slow
+created: 2026-03-09T12:15:34.134-04:00
+modified: 2026-03-09T12:15:34.134-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/optional-feature/mp
-aliases:
-- "Slow"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/optional-feature/mp
+cssclasses: json5e-feat
 ---
+
 # Slow 
 
 

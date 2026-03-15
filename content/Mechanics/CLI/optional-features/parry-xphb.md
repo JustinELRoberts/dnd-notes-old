@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Parry
+created: 2026-03-09T12:15:34.051-04:00
+modified: 2026-03-09T12:15:34.051-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/optional-feature/mv-b
-aliases:
-- "Parry"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/optional-feature/mv-b
+cssclasses: json5e-feat
 ---
+
 # Parry 
 
 

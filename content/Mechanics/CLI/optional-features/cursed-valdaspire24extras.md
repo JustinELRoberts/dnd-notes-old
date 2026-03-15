@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Cursed
+created: 2026-03-09T12:15:34.130-04:00
+modified: 2026-03-09T12:15:34.130-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24extras
-- ttrpg-cli/optional-feature/s
-aliases:
-- "Cursed"
+  - ttrpg-cli/compendium/src/5e/valdaspire24extras
+  - ttrpg-cli/optional-feature/s
+cssclasses: json5e-feat
 ---
+
 # Cursed 
 
 

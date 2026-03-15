@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Bull Rush
+created: 2026-03-09T12:15:33.917-04:00
+modified: 2026-03-09T12:15:33.918-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24extras
-- ttrpg-cli/optional-feature/mv-v
-aliases:
-- "Bull Rush"
+  - ttrpg-cli/compendium/src/5e/valdaspire24extras
+  - ttrpg-cli/optional-feature/mv-v
+cssclasses: json5e-feat
 ---
+
 # Bull Rush 
 
 

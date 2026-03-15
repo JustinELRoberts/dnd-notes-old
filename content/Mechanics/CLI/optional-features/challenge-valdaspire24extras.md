@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Challenge
+created: 2026-03-09T12:15:33.991-04:00
+modified: 2026-03-09T12:15:33.991-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24extras
-- ttrpg-cli/optional-feature/mv-v
-aliases:
-- "Challenge"
+  - ttrpg-cli/compendium/src/5e/valdaspire24extras
+  - ttrpg-cli/optional-feature/mv-v
+cssclasses: json5e-feat
 ---
+
 # Challenge 
 
 

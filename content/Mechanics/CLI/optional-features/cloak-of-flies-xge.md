@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Cloak of Flies
+created: 2026-03-09T12:15:34.096-04:00
+modified: 2026-03-09T12:15:34.096-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xge
-- ttrpg-cli/optional-feature/ei
-aliases:
-- "Cloak of Flies"
+  - ttrpg-cli/compendium/src/5e/xge
+  - ttrpg-cli/optional-feature/ei
+cssclasses: json5e-feat
 ---
+
 # Cloak of Flies 
 
 

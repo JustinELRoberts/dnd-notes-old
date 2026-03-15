@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Dual Hex
+created: 2026-03-09T12:15:33.839-04:00
+modified: 2026-03-09T12:15:33.839-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/optional-feature/gh
-aliases:
-- "Dual Hex"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/optional-feature/gh
+cssclasses: json5e-feat
 ---
+
 # Dual Hex 
 
 

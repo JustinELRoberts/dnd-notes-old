@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Seeking Spell
+created: 2026-03-09T12:15:33.894-04:00
+modified: 2026-03-09T12:15:33.894-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/optional-feature/mm
-aliases:
-- "Seeking Spell"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/optional-feature/mm
+cssclasses: json5e-feat
 ---
+
 # Seeking Spell 
 
 

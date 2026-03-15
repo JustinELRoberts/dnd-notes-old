@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Topple
+created: 2026-03-09T12:15:34.010-04:00
+modified: 2026-03-09T12:15:34.010-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/optional-feature/mp
-aliases:
-- "Topple"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/optional-feature/mp
+cssclasses: json5e-feat
 ---
+
 # Topple 
 
 

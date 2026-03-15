@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Tactical Assessment
+created: 2026-03-09T12:15:34.120-04:00
+modified: 2026-03-09T12:15:34.120-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/optional-feature/mv-b
-aliases:
-- "Tactical Assessment"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/optional-feature/mv-b
+cssclasses: json5e-feat
 ---
+
 # Tactical Assessment 
 
 

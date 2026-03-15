@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Bond of the Talisman
+created: 2026-03-09T12:15:33.812-04:00
+modified: 2026-03-09T12:15:33.812-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/optional-feature/ei
-aliases:
-- "Bond of the Talisman"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/optional-feature/ei
+cssclasses: json5e-feat
 ---
+
 # Bond of the Talisman 
 
 

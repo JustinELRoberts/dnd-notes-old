@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Blitz
+created: 2026-03-09T12:15:33.857-04:00
+modified: 2026-03-09T12:15:33.857-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24
-- ttrpg-cli/optional-feature/mv-wm
-aliases:
-- "Blitz"
+  - ttrpg-cli/compendium/src/5e/valdaspire24
+  - ttrpg-cli/optional-feature/mv-wm
+cssclasses: json5e-feat
 ---
+
 # Blitz 
 
 

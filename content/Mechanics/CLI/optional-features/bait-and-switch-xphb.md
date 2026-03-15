@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Bait and Switch
+created: 2026-03-09T12:15:34.050-04:00
+modified: 2026-03-09T12:15:34.050-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/optional-feature/mv-b
-aliases:
-- "Bait and Switch"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/optional-feature/mv-b
+cssclasses: json5e-feat
 ---
+
 # Bait and Switch 
 
 

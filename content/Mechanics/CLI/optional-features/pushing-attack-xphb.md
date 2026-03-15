@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Pushing Attack
+created: 2026-03-09T12:15:33.987-04:00
+modified: 2026-03-09T12:15:33.987-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/xphb
-- ttrpg-cli/optional-feature/mv-b
-aliases:
-- "Pushing Attack"
+  - ttrpg-cli/compendium/src/5e/xphb
+  - ttrpg-cli/optional-feature/mv-b
+cssclasses: json5e-feat
 ---
+
 # Pushing Attack 
 
 

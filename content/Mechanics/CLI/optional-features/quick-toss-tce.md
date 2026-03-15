@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Quick Toss
+created: 2026-03-09T12:15:34.133-04:00
+modified: 2026-03-09T12:15:34.133-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/optional-feature/mv-b
-aliases:
-- "Quick Toss"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/optional-feature/mv-b
+cssclasses: json5e-feat
 ---
+
 # Quick Toss 
 
 

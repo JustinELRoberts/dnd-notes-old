@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Hill Rune
+created: 2026-03-09T12:15:34.030-04:00
+modified: 2026-03-09T12:15:34.030-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/optional-feature/rn
-aliases:
-- "Hill Rune"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/optional-feature/rn
+cssclasses: json5e-feat
 ---
+
 # Hill Rune 
 
 

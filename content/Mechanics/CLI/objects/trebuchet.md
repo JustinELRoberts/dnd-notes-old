@@ -1,14 +1,15 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-object
+publish: true
+aliases: Trebuchet
+created: 2026-03-09T12:15:33.945-04:00
+modified: 2026-03-09T12:15:33.945-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/dmg
-- ttrpg-cli/object/size/huge
-- ttrpg-cli/object/type/siege-weapon
-aliases:
-- "Trebuchet"
+  - ttrpg-cli/compendium/src/5e/dmg
+  - ttrpg-cli/object/size/huge
+  - ttrpg-cli/object/type/siege-weapon
+cssclasses: json5e-object
 ---
+
 # Trebuchet
 *Source: Dungeon Master's Guide p. 256* 
 

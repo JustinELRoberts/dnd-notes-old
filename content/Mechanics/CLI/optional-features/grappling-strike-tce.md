@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Grappling Strike
+created: 2026-03-09T12:15:33.775-04:00
+modified: 2026-03-09T12:15:33.775-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/tce
-- ttrpg-cli/optional-feature/mv-b
-aliases:
-- "Grappling Strike"
+  - ttrpg-cli/compendium/src/5e/tce
+  - ttrpg-cli/optional-feature/mv-b
+cssclasses: json5e-feat
 ---
+
 # Grappling Strike 
 
 

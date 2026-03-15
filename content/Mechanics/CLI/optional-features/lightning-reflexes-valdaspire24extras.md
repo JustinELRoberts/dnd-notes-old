@@ -1,13 +1,14 @@
 ---
-obsidianUIMode: preview
-cssclasses:
-- json5e-feat
+publish: true
+aliases: Lightning Reflexes
+created: 2026-03-09T12:15:33.803-04:00
+modified: 2026-03-09T12:15:33.803-04:00
 tags:
-- ttrpg-cli/compendium/src/5e/valdaspire24extras
-- ttrpg-cli/optional-feature/mv-v
-aliases:
-- "Lightning Reflexes"
+  - ttrpg-cli/compendium/src/5e/valdaspire24extras
+  - ttrpg-cli/optional-feature/mv-v
+cssclasses: json5e-feat
 ---
+
 # Lightning Reflexes 
 
 
